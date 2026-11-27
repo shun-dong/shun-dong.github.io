@@ -19,17 +19,19 @@
   <meta name="author" content="采薇">
   <meta name="keywords" content="">
   
-    <meta name="description" content=".# 类structure:类inductive:递归定义类class:类型类:方法 构造主义数学Lean（以及 Coq 等）本身只是“形式化数学的工具&#x2F;平台”，它的底层逻辑“天然支持”构造性逻辑，但——  Lean 内部确实默认使用构造主义（你写出来的函数、证明都要求是具体的&#x2F;可以检查的对象）。 Lean 也可以引入经典公理（如排中律），此时系统本身逻辑就“升格”为经典逻辑环">
+    <meta name="description" content="理论依赖类型论[[Curry-Howard-Lambek Correspondence]]构造主义数学Lean（以及 Coq 等）本身只是“形式化数学的工具&#x2F;平台”，它的底层逻辑“天然支持”构造性逻辑，但——  Lean 内部确实默认使用构造主义（你写出来的函数、证明都要求是具体的&#x2F;可以检查的对象）。 Lean 也可以引入经典公理（如排中律），此时系统本身逻辑就“升格”为经典逻">
 <meta property="og:type" content="article">
 <meta property="og:title" content="LEAN">
 <meta property="og:url" content="http://kaelvio.com/LEAN/index.html">
 <meta property="og:site_name" content="采薇的博客">
-<meta property="og:description" content=".# 类structure:类inductive:递归定义类class:类型类:方法 构造主义数学Lean（以及 Coq 等）本身只是“形式化数学的工具&#x2F;平台”，它的底层逻辑“天然支持”构造性逻辑，但——  Lean 内部确实默认使用构造主义（你写出来的函数、证明都要求是具体的&#x2F;可以检查的对象）。 Lean 也可以引入经典公理（如排中律），此时系统本身逻辑就“升格”为经典逻辑环">
+<meta property="og:description" content="理论依赖类型论[[Curry-Howard-Lambek Correspondence]]构造主义数学Lean（以及 Coq 等）本身只是“形式化数学的工具&#x2F;平台”，它的底层逻辑“天然支持”构造性逻辑，但——  Lean 内部确实默认使用构造主义（你写出来的函数、证明都要求是具体的&#x2F;可以检查的对象）。 Lean 也可以引入经典公理（如排中律），此时系统本身逻辑就“升格”为经典逻">
 <meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="http://kaelvio.com/images/Pasted_image_20261112114356.png">
 <meta property="article:published_time" content="2026-11-01T10:13:48.254Z">
-<meta property="article:modified_time" content="2026-10-31T18:10:56.519Z">
+<meta property="article:modified_time" content="2026-11-18T12:23:46.192Z">
 <meta property="article:author" content="采薇">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="http://kaelvio.com/images/Pasted_image_20261112114356.png">
   
   
   
@@ -234,7 +236,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          2k 字
+          3.3k 字
         
       </span>
     
@@ -245,7 +247,7 @@
         
         
         
-          18 分钟
+          28 分钟
         
       </span>
     
@@ -287,7 +289,7 @@
               <p id="updated-time" class="note note-info" style="">
                 
                   
-                    本文最后更新于 2026年11月1日 凌晨
+                    本文最后更新于 2026年11月18日 晚上
                   
                 
               </p>
@@ -295,8 +297,7 @@
             
               <div class="markdown-body">
                 
-                <p>.# 类<br>structure:类<br>inductive:递归定义类<br>class:类型类:方法</p>
-<h1 id=""><a href="#" class="headerlink" title=""></a><a href="/%E6%9E%84%E9%80%A0%E4%B8%BB%E4%B9%89%E6%95%B0%E5%AD%A6/" title="构造主义数学">构造主义数学</a></h1><p><strong>Lean（以及 Coq 等）本身只是“形式化数学的工具&#x2F;平台”，它的底层逻辑“天然支持”构造性逻辑，但</strong>——</p>
+                <h2 id="理论"><a href="#理论" class="headerlink" title="理论"></a>理论</h2><h3 id=""><a href="#" class="headerlink" title=""></a><a href="/%E4%BE%9D%E8%B5%96%E7%B1%BB%E5%9E%8B%E8%AE%BA/" title="依赖类型论">依赖类型论</a></h3><h3 id="Curry-Howard-Lambek-Correspondence"><a href="#Curry-Howard-Lambek-Correspondence" class="headerlink" title="[[Curry-Howard-Lambek Correspondence]]"></a>[[Curry-Howard-Lambek Correspondence]]</h3><h3 id="-1"><a href="#-1" class="headerlink" title=""></a><a href="/%E6%9E%84%E9%80%A0%E4%B8%BB%E4%B9%89%E6%95%B0%E5%AD%A6/" title="构造主义数学">构造主义数学</a></h3><p><strong>Lean（以及 Coq 等）本身只是“形式化数学的工具&#x2F;平台”，它的底层逻辑“天然支持”构造性逻辑，但</strong>——</p>
 <ul>
 <li><strong>Lean 内部确实默认使用构造主义</strong>（你写出来的函数、证明都要求是具体的&#x2F;可以检查的对象）。</li>
 <li><strong>Lean 也可以引入经典公理（如排中律）</strong>，此时系统本身逻辑就“升格”为经典逻辑环境，且用户可以自由选择是否采用构造&#x2F;经典逻辑。<ul>
@@ -306,21 +307,86 @@
 </li>
 </ul>
 <p>因此，<strong>Lean 是构造性基础的，但对经典逻辑“兼容并蓄”，可以按需切换</strong>。</p>
-<h1 id="命名空间"><a href="#命名空间" class="headerlink" title="命名空间"></a>命名空间</h1><p>用 <code>A.a</code> 访问类型空间中的对象<br><code>open A</code> 后可以直接使用 <code>a</code><br><code>namespace A</code> 后可以直接使用 <code>a</code>, 并且定义的东西也会挂在 <code>A</code> 下面</p>
-<h2 id="import"><a href="#import" class="headerlink" title="import"></a>import</h2><p><code>import</code> 一个具体的 <code>.lean</code> 文件, 以点分割文件名, 例如 <code>MyProject.Algebra.Basic</code> 对应 <code>MyProjec/Algebra/Basic.lean</code><br><code>import</code> 具有传递性, 可以利用这一点汇总</p>
+<h2 id="命名空间"><a href="#命名空间" class="headerlink" title="命名空间"></a>命名空间</h2><p>用 <code>A.a</code> 访问类型空间中的对象<br><code>open A</code> 后可以直接使用 <code>a</code><br><code>namespace A</code> 后可以直接使用 <code>a</code>, 并且定义的东西也会挂在 <code>A</code> 下面</p>
+<h3 id="import"><a href="#import" class="headerlink" title="import"></a>import</h3><p><code>import</code> 一个具体的 <code>.lean</code> 文件, 以点分割文件名, 例如 <code>MyProject.Algebra.Basic</code> 对应 <code>MyProjec/Algebra/Basic.lean</code><br><code>import</code> 具有传递性, 可以利用这一点汇总</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs lean">-- MyProject/Algebra.lean<br>import MyProject.Algebra.Basic<br>import MyProject.Algebra.Subgroups<br>import MyProject.Algebra.Homomorphisms<br></code></pre></td></tr></table></figure>
 
 <p><code>import</code> 并不会增加前缀, 前缀还是由命名空间决定的, 并且普通全局实例被导入后，就可以参与实例合成，不需要 <code>open</code> 实例所属的命名空间。</p>
-<h2 id="类型构造器的命名空间"><a href="#类型构造器的命名空间" class="headerlink" title="类型构造器的命名空间"></a>类型构造器的命名空间</h2><p>类型构造器会自动绑定对应的命名空间<br>若 <code>a</code> 的类型以 <code>A</code> 为构造器,  则 <code>a.f</code> 会查找 命名空间 <code>A</code> 中的函数, 并把 <code>a</code> 放在第一个合适的位置</p>
+<h3 id="类型构造器的命名空间"><a href="#类型构造器的命名空间" class="headerlink" title="类型构造器的命名空间"></a>类型构造器的命名空间</h3><p>类型构造器会自动绑定对应的命名空间<br>若 <code>a</code> 的类型以 <code>A</code> 为构造器,  则 <code>a.f</code> 会查找 命名空间 <code>A</code> 中的函数, 并把 <code>a</code> 放在第一个合适的位置</p>
 <p>先定义再打开避免重复</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><code class="hljs lean">structure Point where<br>  x : Nat<br>  y : Nat<br><br>namespace Point<br><br>def shiftX (amount : Nat) (p : Point) : Point :=<br>  &#123; p with x := p.x + amount &#125;<br><br>end Point<br><br>example (p : Point) (n : Nat) :<br>    p.shiftX n = Point.shiftX n p := by<br>  rfl<br></code></pre></td></tr></table></figure>
 
 
 
-<h2 id="自动判断前缀"><a href="#自动判断前缀" class="headerlink" title="自动判断前缀"></a>自动判断前缀</h2><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><code class="hljs lean">def mirror &#123;α : Type u&#125; : Tree α → Tree α<br>  | .leaf a =&gt; .leaf a<br>  | .node l r =&gt; .node (mirror r) (mirror l)<br>  <br>def addOne (n : ℕ) : ℕ := .foo n<br></code></pre></td></tr></table></figure>
-<h2 id="section"><a href="#section" class="headerlink" title="section"></a>section</h2><p>section 不是命名空间, 常用于引入参数</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><code class="hljs lean">section useful<br>variable &#123;α β γ : Type&#125;<br>variable (g : β → γ) (f : α → β) (h : α → α)<br>variable (x : α)<br>def compose := g (f x)<br>def doTwice := h (h x)<br>def doThrice := h (h (h x))<br>end useful<br><br>#check compose -- &#123;α β γ : Type&#125; → (β → γ) → (α → β) → α → γ<br></code></pre></td></tr></table></figure>
-<h1 id="归纳类型"><a href="#归纳类型" class="headerlink" title="归纳类型"></a>归纳类型</h1><p>定义 </p>
+<h3 id="自动判断前缀"><a href="#自动判断前缀" class="headerlink" title="自动判断前缀"></a>自动判断前缀</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><code class="hljs lean">def mirror &#123;α : Type u&#125; : Tree α → Tree α<br>  | .leaf a =&gt; .leaf a<br>  | .node l r =&gt; .node (mirror r) (mirror l)<br>  <br>def addOne (n : ℕ) : ℕ := .foo n<br></code></pre></td></tr></table></figure>
+<h3 id="Variable-Section"><a href="#Variable-Section" class="headerlink" title="Variable &amp; Section"></a>Variable &amp; Section</h3><p>section 不是命名空间, 常用于引入参数</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><code class="hljs lean">section useful<br>variable &#123;α β γ : Type&#125;<br>variable (g : β → γ) (f : α → β) (h : α → α)<br>variable (x : α)<br>def compose := g (f x)<br>def doTwice := h (h x)<br>def doThrice := h (h (h x))<br>end useful<br><br>##check compose -- &#123;α β γ : Type&#125; → (β → γ) → (α → β) → α → γ<br></code></pre></td></tr></table></figure>
+
+<h3 id="Module"><a href="#Module" class="headerlink" title="Module"></a>Module</h3><p>控制文件之间的依赖、声明可见性和导出, 在文件开头使用 <code>module</code> 声明</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs lean">module<br><br>def internalValue : Nat := 10<br><br>public def answer : Nat := 42<br><br>@[expose] public def double (n : Nat) : Nat :=<br>  n * 2<br></code></pre></td></tr></table></figure>
+
+<table>
+<thead>
+<tr>
+<th>语法</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>def f := ...</code></td>
+<td>默认仅在当前模块可见</td>
+</tr>
+<tr>
+<td><code>public def f := ...</code></td>
+<td>对导入者公开名称和类型</td>
+</tr>
+<tr>
+<td><code>@[expose] public def f := ...</code></td>
+<td>也允许导入者展开定义体</td>
+</tr>
+<tr>
+<td><code>public section</code></td>
+<td>将一组声明设为公开</td>
+</tr>
+</tbody></table>
+<p>支持更细致的导入</p>
+<table>
+<thead>
+<tr>
+<th>语法</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>import A</code></td>
+<td>当前模块使用 A 的公开信息，不向下游转发</td>
+</tr>
+<tr>
+<td><code>public import B</code></td>
+<td>导入 B，并将 B 的公开信息转发给下游</td>
+</tr>
+<tr>
+<td><code>import all C</code></td>
+<td>导入 C 的公开与私有信息</td>
+</tr>
+<tr>
+<td><code>meta import D</code></td>
+<td>在元编程阶段使用 D</td>
+</tr>
+</tbody></table>
+<h2 id="函数类型"><a href="#函数类型" class="headerlink" title="函数类型"></a>函数类型</h2><a href="/%CE%BB-calculus/" title="λ-calculus">λ-calculus</a>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs lean">(λ x : Nat =&gt; x + 5) 10<br>##check (λ x  =&gt; x + 1 : Nat → Nat)<br></code></pre></td></tr></table></figure>
+<p>x: bound variable</p>
+<p>def<br>let : Lean also allows you to introduce “local” definitions using the <code>let</code> keyword. The expression <code>let a := t1; t2</code> is definitionally equal to the result of replacing every occurrence of <code>a</code> in <code>t2</code> by <code>t1</code>.</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><code class="hljs lean">variable (x : α)<br>def  f :=  x + x<br><br><br><br>namespace Foo<br>  def a : Nat := 5<br>  def f (x : Nat) : Nat := x + 7<br>end Foo<br><br></code></pre></td></tr></table></figure>
+
+<h3 id="Implicit-Arguments"><a href="#Implicit-Arguments" class="headerlink" title="Implicit Arguments"></a>Implicit Arguments</h3><p><code>def bs : Lst Nat := Lst.cons _ 5 (Lst.nil _)</code><br><code>def Lst.cons &#123;α : Type u&#125; (a : α) (as : Lst α) : Lst α := List.cons a as</code></p>
+<p>Lean 为了类型推断和后续泛化方便，在你没有指定具体类型参数时，用 <code>?m.n</code> 这种形式“占位”。</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><code class="hljs lean">##check (ident)<br>-- @ident ?m.403 → ?m.403<br>##check ident<br>-- ident.&#123;u&#125; &#123;α : Type u&#125; (x : α) : α<br>##check @ident<br>-- @ident : &#123;α : Type u_1&#125; → α → α<br></code></pre></td></tr></table></figure>
+<p>括号减少 “signature 损耗&#x2F;粉饰” i.e. <code>(ident)</code> 的括号阻止了 Lean 自动展开 <code>ident</code> 的定义，因此只显示其未实例化的类型, Lean 仅检查 <strong>部分应用</strong> 的 <code>ident</code>（未提供隐式参数 <code>α</code>），因此类型暂时无法确定<br> @ident（显式化所有隐式参数）</p>
+<figure class="highlight less"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs less">#<span class="hljs-selector-id">#check</span> (List.nil)<br><span class="hljs-selector-tag">--</span> <span class="hljs-selector-attr">[]</span> : <span class="hljs-selector-tag">List</span> ?<span class="hljs-selector-tag">m</span><span class="hljs-selector-class">.2</span><br>#<span class="hljs-selector-id">#check</span> (List.<span class="hljs-attribute">nil </span>: List Nat)<br><span class="hljs-selector-tag">--</span> <span class="hljs-selector-attr">[]</span> : <span class="hljs-selector-tag">List</span> <span class="hljs-selector-tag">Nat</span><br></code></pre></td></tr></table></figure>
+<p>The process of instantiating these “holes,” or “placeholders,” in a term is often known as <em>elaboration</em>.细化</p>
+<h2 id="归纳类型"><a href="#归纳类型" class="headerlink" title="归纳类型"></a>归纳类型</h2><p>定义 </p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs lean">inductive Vec (α : Type) : Nat → Type where<br>  | nil  : Vec α 0<br>  | cons : &#123;n : Nat&#125; → α → Vec α n → Vec α (n + 1)<br></code></pre></td></tr></table></figure>
 
 <p>构造子</p>
@@ -337,7 +403,7 @@
 
 <p>而用 <code>indution</code> 则可以用到归纳假设</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><code class="hljs lean">induction n with<br>| zero =&gt;<br>    ...<br>| succ k ih =&gt;<br>    ...<br></code></pre></td></tr></table></figure>
-<h1 id="sigma-types"><a href="#sigma-types" class="headerlink" title="sigma types"></a>sigma types</h1><p>structures, typeclasses and sigma&#x2F;record types are the same thing semantically, but typeclasses have a special role in automation and interface design\</p>
+<h2 id="sigma-types"><a href="#sigma-types" class="headerlink" title="sigma types"></a>sigma types</h2><p>structures, typeclasses and sigma&#x2F;record types are the same thing semantically, but typeclasses have a special role in automation and interface design\</p>
 <h3 id="structure"><a href="#structure" class="headerlink" title="structure"></a>structure</h3><p>Sigma 类型（dependent pair），其项是依赖对, 对应逻辑中的存在命题.<br>Lean 语法是 <code>Σ x : A, B x</code> 或 <code>Sigma A B</code>.</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs lean">def S : Type := Σ n : ℕ, Fin n → ℝ<br>-- 解释：一个自然数 n，加上一个数组（函数）从 Fin n 到 ℝ<br><br>-- 构造一项<br>def example : S := ⟨3, λ i, 2.0 * ↑i⟩<br><br>-- 取出字段<br>def len : ℕ := example.1<br>def data : Fin len → ℝ := example.2<br></code></pre></td></tr></table></figure>
 
@@ -347,34 +413,210 @@
 
 
 <h3 id="typeclass（class）"><a href="#typeclass（class）" class="headerlink" title="typeclass（class）"></a>typeclass（class）</h3><p>用 class 关键字声明一个类型类，Lean 自动把它视作结构体, 而用 <code>instance</code> 声明的实例, 可以用方括号 <code>[G : MyGroup G]</code> 或者 <code>[MyGroup G]</code> 让 Lean 自动找实例, 用 <code>def</code> 声明的则不会<br>不过同一个环境有两个实例是可能报错的</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br></pre></td><td class="code"><pre><code class="hljs lean">class MyGroup (G : Type) where<br>  op : G → G → G<br>  one  : G<br>  inv  : G → G<br>  op_assoc : ∀ a b c : G, op (op a b) c = op a (op b c)<br>  one_op   : ∀ a : G, op one a = a<br>  op_one   : ∀ a : G, op a one = a<br>  op_inv   : ∀ a : G, op a (inv a) = one<br><br>instance int_mygroup : MyGroup ℤ :=<br>&#123; op := fun a b =&gt; a + b,<br>  one := 0,<br>  inv := fun x =&gt; -x,<br>  op_assoc := by<br>    intro a b c<br>    exact add_assoc _ _ _,<br>  one_op := by<br>    intro a<br>    exact zero_add _,<br>  op_one := by<br>    intro a<br>    exact add_zero _,<br>  op_inv := by<br>    intro a<br>    exact add_neg_cancel _ &#125;<br><br>-- 使用时 Lean 支持自动填充 typeclass instance<br>def double [MyGroup G] (a : G) : G := MyGroup.op a a<br><br>-- 下面可以直接 double 3，因为 ℤ 有实例<br>#eval double 3      -- Lean 会自动填入 int_mygroup<br></code></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br></pre></td><td class="code"><pre><code class="hljs lean">class MyGroup (G : Type) where<br>  op : G → G → G<br>  one  : G<br>  inv  : G → G<br>  op_assoc : ∀ a b c : G, op (op a b) c = op a (op b c)<br>  one_op   : ∀ a : G, op one a = a<br>  op_one   : ∀ a : G, op a one = a<br>  op_inv   : ∀ a : G, op a (inv a) = one<br><br>instance int_mygroup : MyGroup ℤ :=<br>&#123; op := fun a b =&gt; a + b,<br>  one := 0,<br>  inv := fun x =&gt; -x,<br>  op_assoc := by<br>    intro a b c<br>    exact add_assoc _ _ _,<br>  one_op := by<br>    intro a<br>    exact zero_add _,<br>  op_one := by<br>    intro a<br>    exact add_zero _,<br>  op_inv := by<br>    intro a<br>    exact add_neg_cancel _ &#125;<br><br>-- 使用时 Lean 支持自动填充 typeclass instance<br>def double [MyGroup G] (a : G) : G := MyGroup.op a a<br><br>-- 下面可以直接 double 3，因为 ℤ 有实例<br>##eval double 3      -- Lean 会自动填入 int_mygroup<br></code></pre></td></tr></table></figure>
 
 <p>实际上也可以把归纳类型注册成类型类</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><code class="hljs lean">class inductive Decidable (p : Prop) where<br>  /-- Proves that `p` is decidable by supplying a proof of `¬p` -/<br>  | isFalse (h : Not p) : Decidable p<br>  /-- Proves that `p` is decidable by supplying a proof of `p` -/<br>  | isTrue (h : p) : Decidable p<br></code></pre></td></tr></table></figure>
-<h2 id="组合与继承"><a href="#组合与继承" class="headerlink" title="组合与继承"></a>组合与继承</h2><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs lean">class MarkedGroup (G : Type u) extends Group G where<br>  mark : G<br>  <br>def inverseMark &#123;G : Type u&#125; [MarkedGroup G] : G :=<br>  (MarkedGroup.mark : G)⁻¹<br>  <br>example &#123;G : Type u&#125; [MarkedGroup G] : Group G :=<br>  inferInstance<br></code></pre></td></tr></table></figure>
-<h2 id="类型转换"><a href="#类型转换" class="headerlink" title="类型转换"></a>类型转换</h2><p>lean 的类型转换是靠类型类实现的</p>
+<h3 id="组合与继承"><a href="#组合与继承" class="headerlink" title="组合与继承"></a>组合与继承</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs lean">class MarkedGroup (G : Type u) extends Group G where<br>  mark : G<br>  <br>def inverseMark &#123;G : Type u&#125; [MarkedGroup G] : G :=<br>  (MarkedGroup.mark : G)⁻¹<br>  <br>example &#123;G : Type u&#125; [MarkedGroup G] : Group G :=<br>  inferInstance<br></code></pre></td></tr></table></figure>
+<h3 id="类型转换"><a href="#类型转换" class="headerlink" title="类型转换"></a>类型转换</h3><p>lean 的类型转换是靠类型类实现的</p>
 <figure class="highlight angelscript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs angelscript"><span class="hljs-keyword">class</span> <span class="hljs-symbol">Coe</span> (α : <span class="hljs-symbol">Sort</span> <span class="hljs-symbol">u</span>) (β : <span class="hljs-symbol">Sort</span> <span class="hljs-symbol">v</span>) <span class="hljs-symbol">where</span><br>  <span class="hljs-symbol">coe</span> : α → β<br></code></pre></td></tr></table></figure>
 
 <p>注册相应的实例后 lean 可以自动识别需要转换的地方, 也可以手动使用 <code>↑x</code> 或者 <code>(x : Nat)</code></p>
 <p>类似的还有 <code>CoeSort</code> 与 <code>CoeFun</code></p>
 <p>例如可以有 <code>H : Subgroup G</code>, <code>x : H</code></p>
-<h2 id="可判定性"><a href="#可判定性" class="headerlink" title="可判定性"></a>可判定性</h2><p>不是所有命题都可以在现有公理体系下证明或证否, 因此不一定能转成布尔值, 但有些是明确可以的, 例如 <code>3 &lt; 5</code>, 我们可以提前将这样的例子注册, 以便分类讨论</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><code class="hljs lean">class inductive Decidable (p : Prop) where<br>  /-- Proves that `p` is decidable by supplying a proof of `¬p` -/<br>  | isFalse (h : Not p) : Decidable p<br>  /-- Proves that `p` is decidable by supplying a proof of `p` -/<br>  | isTrue (h : p) : Decidable p<br>  <br>def Decidable.decide (p : Prop) [h : Decidable p] : Bool :=<br>  h.casesOn (fun _ =&gt; false) (fun _ =&gt; true)<br>  <br>#eval decide (3 = 3) -- true<br></code></pre></td></tr></table></figure>
-<h1 id="函数类型"><a href="#函数类型" class="headerlink" title="函数类型"></a>函数类型</h1><a href="/%CE%BB-calculus/" title="λ-calculus">λ-calculus</a>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs lean">(λ x : Nat =&gt; x + 5) 10<br>#check (λ x  =&gt; x + 1 : Nat → Nat)<br></code></pre></td></tr></table></figure>
-<p>x: bound variable</p>
-<p>def<br>let : Lean also allows you to introduce “local” definitions using the <code>let</code> keyword. The expression <code>let a := t1; t2</code> is definitionally equal to the result of replacing every occurrence of <code>a</code> in <code>t2</code> by <code>t1</code>.</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><code class="hljs lean">variable (x : α)<br>def  f :=  x + x<br><br><br><br>namespace Foo<br>  def a : Nat := 5<br>  def f (x : Nat) : Nat := x + 7<br>end Foo<br><br></code></pre></td></tr></table></figure>
+<h3 id="可判定性"><a href="#可判定性" class="headerlink" title="可判定性"></a>可判定性</h3><p>不是所有命题都可以在现有公理体系下证明或证否, 因此不一定能转成布尔值, 但有些是明确可以的, 例如 <code>3 &lt; 5</code>, 我们可以提前将这样的例子注册, 以便分类讨论</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><code class="hljs lean">class inductive Decidable (p : Prop) where<br>  /-- Proves that `p` is decidable by supplying a proof of `¬p` -/<br>  | isFalse (h : Not p) : Decidable p<br>  /-- Proves that `p` is decidable by supplying a proof of `p` -/<br>  | isTrue (h : p) : Decidable p<br>  <br>def Decidable.decide (p : Prop) [h : Decidable p] : Bool :=<br>  h.casesOn (fun _ =&gt; false) (fun _ =&gt; true)<br>  <br>##eval decide (3 = 3) -- true<br></code></pre></td></tr></table></figure>
+<h2 id="Mathlib’s-Value"><a href="#Mathlib’s-Value" class="headerlink" title="Mathlib’s Value"></a>Mathlib’s Value</h2><p><a target="_blank" rel="noopener" href="https://mathlib.org/contribute/values.html">mathlib’s value</a></p>
+<ul>
+<li>Trust: Mathematical notions on paper are not always immediately transcribable to Lean code in a straightforward way.</li>
+<li>Open source</li>
+<li>Maintainability: “zero <code>sorry</code>s is a starting point, not an end point”</li>
+<li>Generality<ul>
+<li>General definitions</li>
+<li>Weak hypotheses</li>
+<li>Strong conclusions</li>
+</ul>
+</li>
+<li>Classical not constructive</li>
+<li>Downstream projects: migration hints</li>
+<li>Accessibility for non-formalists: human-readable comments (aka “doc strings”)</li>
+</ul>
+<h2 id="Naming-Conventions"><a href="#Naming-Conventions" class="headerlink" title="Naming Conventions"></a>Naming Conventions</h2><p><a target="_blank" rel="noopener" href="https://mathlib.org/contribute/naming.html">Mathlib naming conventions</a></p>
+<p>Declaration names use American English spelling</p>
+<p>In mathlib, we almost always use <code>≤</code> and <code>&lt;</code> instead of <code>≥</code> and <code>&gt;</code>. But in name we may use <code>le</code>&#x2F;<code>lt</code> and <code>ge</code>&#x2F;<code>gt</code>.</p>
+<p>Coercions are named after the underlying function. </p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs lean">-- Named after `Subtype.val`<br>theorem Subtype.val_injective &#123;p : α → Prop&#125; : ((↑) : &#123;a : α // p a&#125; → α).Injective := sorry<br></code></pre></td></tr></table></figure>
 
-<h2 id="Implicit-Arguments"><a href="#Implicit-Arguments" class="headerlink" title="Implicit Arguments"></a>Implicit Arguments</h2><p><code>def bs : Lst Nat := Lst.cons _ 5 (Lst.nil _)</code><br><code>def Lst.cons &#123;α : Type u&#125; (a : α) (as : Lst α) : Lst α := List.cons a as</code></p>
-<p>Lean 为了类型推断和后续泛化方便，在你没有指定具体类型参数时，用 <code>?m.n</code> 这种形式“占位”。</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><code class="hljs lean">#check (ident)<br>-- @ident ?m.403 → ?m.403<br>#check ident<br>-- ident.&#123;u&#125; &#123;α : Type u&#125; (x : α) : α<br>#check @ident<br>-- @ident : &#123;α : Type u_1&#125; → α → α<br></code></pre></td></tr></table></figure>
-<p>括号减少 “signature 损耗&#x2F;粉饰” i.e. <code>(ident)</code> 的括号阻止了 Lean 自动展开 <code>ident</code> 的定义，因此只显示其未实例化的类型, Lean 仅检查 <strong>部分应用</strong> 的 <code>ident</code>（未提供隐式参数 <code>α</code>），因此类型暂时无法确定<br> @ident（显式化所有隐式参数）</p>
-<figure class="highlight less"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs less"><span class="hljs-selector-id">#check</span> (List.nil)<br><span class="hljs-selector-tag">--</span> <span class="hljs-selector-attr">[]</span> : <span class="hljs-selector-tag">List</span> ?<span class="hljs-selector-tag">m</span><span class="hljs-selector-class">.2</span><br><span class="hljs-selector-id">#check</span> (List.<span class="hljs-attribute">nil </span>: List Nat)<br><span class="hljs-selector-tag">--</span> <span class="hljs-selector-attr">[]</span> : <span class="hljs-selector-tag">List</span> <span class="hljs-selector-tag">Nat</span><br></code></pre></td></tr></table></figure>
-<p>The process of instantiating these “holes,” or “placeholders,” in a term is often known as <em>elaboration</em>.细化</p>
-<h1 id="Curry-Howard-Lambek-Correspondence"><a href="#Curry-Howard-Lambek-Correspondence" class="headerlink" title="[[Curry-Howard-Lambek Correspondence]]"></a>[[Curry-Howard-Lambek Correspondence]]</h1><p> </p>
-<h1 id="Calculational-Proofs"><a href="#Calculational-Proofs" class="headerlink" title="Calculational Proofs"></a>Calculational Proofs</h1><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs lean">import Mathlib.Data.Nat.Basic<br><br>theorem nat_ineq (a b : ℕ) : a^2 + b^2 ≥ a * b := by<br>  calc<br>    a^2 + b^2<br>      = (a - b)^2 + 2 * a * b := by ring<br>  _ ≥ 0 + 2 * a * b           := by gcongr; apply sq_nonneg<br>  _ ≥ 0 + a * b               := by gcongr; linarith<br>  _ = a * b                   := by ring<br></code></pre></td></tr></table></figure>
-<h1 id="证明策略-tactic"><a href="#证明策略-tactic" class="headerlink" title="证明策略(tactic)"></a>证明策略(tactic)</h1><p>We will describe proofs that consist of sequences of tactics as “tactic-style” proofs, to contrast with the ways of writing proof terms we have seen so far, which we will call “term-style” proofs. Each style has its own advantages and disadvantages. For example, tactic-style proofs can be harder to read, because they require the reader to predict or guess the results of each instruction. But they can also be shorter and easier to write. Moreover, tactics offer a gateway to using Lean’s automation, since automated procedures are themselves tactics.</p>
+<h3 id="Capitalization"><a href="#Capitalization" class="headerlink" title="Capitalization"></a>Capitalization</h3><p><code>.lean</code> files in mathlib should generally be named in <code>UpperCamelCase</code><br>Metaprogrammings like tactic use <code>snake_case</code><br>(Namespace) usually use <code>UpperCamelCase</code></p>
+<ol>
+<li><code>Sort</code>s: <code>UpperCamelCase</code></li>
+<li>Terms of <code>Prop</code>s: <code>snake_case</code></li>
+<li>Terms of <code>Type</code>s: <code>lowerCamelCase</code></li>
+<li>Functions are named the same way as their return values</li>
+<li>When something named with <code>UpperCamelCase</code> is part of something named with <code>snake_case</code>, it is referenced in <code>lowerCamelCase</code>. e.g. <code>NeZero</code> -&gt; <code>neZero_iff</code></li>
+</ol>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs lean">structure OneHom (M : Type _) (N : Type _) [One M] [One N] where<br>  toFun : M → N<br>  map_one&#x27; : toFun 1 = 1<br><br>class CoeIsOneHom [One M] [One N] : Prop where<br>  coe_one : (↑(1 : M) : N) = 1<br><br>theorem map_one [OneHomClass F M N] (f : F) : f 1 = 1 := sorry<br></code></pre></td></tr></table></figure>
+
+<h3 id="Theorem-Names"><a href="#Theorem-Names" class="headerlink" title="Theorem Names"></a>Theorem Names</h3><h4 id="Axiomatic-names"><a href="#Axiomatic-names" class="headerlink" title="Axiomatic names"></a>Axiomatic names</h4><ul>
+<li><code>def</code> (for unfolding a definition)</li>
+<li><code>intro</code> (for introduction rule)</li>
+<li><code>elim</code> (for elimination rule)</li>
+<li><code>refl</code></li>
+<li><code>irrefl</code></li>
+<li><code>symm</code></li>
+<li><code>trans</code></li>
+<li><code>antisymm</code></li>
+<li><code>asymm</code></li>
+<li><code>congr</code></li>
+<li><code>comm</code></li>
+<li><code>assoc</code></li>
+<li><code>inj</code> (injective)<br>…</li>
+</ul>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><code class="hljs lean">import Mathlib.Logic.Basic<br><br>##check And.intro<br>##check And.elim<br>##check Or.intro_left<br>##check Or.intro_right<br>##check Or.elim<br><br>import Mathlib.Algebra.Group.Basic<br><br>##check mul_comm<br>##check mul_assoc<br></code></pre></td></tr></table></figure>
+<p>实际上这两种都用有, 但是我更倾向于使用点的</p>
+<h4 id="Descriptive-names"><a href="#Descriptive-names" class="headerlink" title="Descriptive names"></a>Descriptive names</h4><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs lean">import Mathlib.Algebra.Ring.Basic<br>open Nat<br>##check succ_ne_zero<br>##check mul_zero<br>##check mul_one<br>##check @sub_add_eq_add_sub<br>##check @le_iff_lt_or_eq<br></code></pre></td></tr></table></figure>
+
+<p>When merely describing the conclusion is not enough to distinguish the theorem, add the necessary assumptions to its name.</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs lean">##check lt_of_succ_le -- Nat.lt_of_succ_le &#123;n m : ℕ&#125; (h : n.succ ≤ m) : n &lt; m<br></code></pre></td></tr></table></figure>
+
+<p>When referring to a namespaced definition in a lemma name not in the same namespace, </p>
+<ul>
+<li>if the definition name is unambiguous without its namespace, the definition should have its namespace removed;</li>
+<li>else, the namespace is prepended back to it in <code>lowerCamelCase</code>.</li>
+</ul>
+<h3 id="Naming-of-Structural-Lemmas"><a href="#Naming-of-Structural-Lemmas" class="headerlink" title="Naming of Structural Lemmas"></a>Naming of Structural Lemmas</h3><p>Extensionality:<br><code>... → f = g</code> should be named <code>.ext</code>, and labelled with the <code>@[ext]</code> attribute.<br><code>f = g ↔ ...</code> should be named <code>.ext_iff</code></p>
+<p>Induction and Recursion Principles:<br>Consider return of <code>motive</code></p>
+<ul>
+<li>is <code>Prop</code>: <code>.induction</code></li>
+<li>is <code>Type</code> or general <code>Sort</code>: <code>.rec</code><br>Motive eliminates into</li>
+<li>value first: use <code>on</code></li>
+<li>constructions first: no <code>on</code></li>
+</ul>
+<p>Prop-valued Functions:</p>
+<ul>
+<li>adj.: direct e.g. <code>Normal H</code></li>
+<li>n.: use <code>Is</code> or <code>Has</code> e.g. <code>IsTopologicalRing R</code>, <code>HasLimit F</code><br>Notice that this rule is not suit for type-valued functions. e.g. <code>TopologicalSpace R</code></li>
+</ul>
+<p>Unexpanded and Expanded Forms of Functions:<br><code>f</code> and <code>fun x =&gt; f x</code> are definitionally equal, but they are different in strategy search (e.g. <code>rw</code>, <code>fun_prop</code> or <code>apply?</code>), so there are 2 APIs in this case.</p>
+<ul>
+<li>unexpanded: direct </li>
+<li>expanded: use <code>fun_</code><br>They are both labelled with the <code>@[fun_prop]</code> attribute<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs lean">theorem Continuous.mul (hf : Continuous f) (hg : Continuous g) : Continuous (f * g)<br><br>theorem Continuous.fun_mul (hf : Continuous f) (hg : Continuous g) : Continuous fun x ↦ f x * g x<br></code></pre></td></tr></table></figure></li>
+</ul>
+<p>Function of Application:</p>
+<ul>
+<li>concrete function with concrete argument: direct </li>
+<li>concrete function without concrete argument: use <code>_apply</code></li>
+<li>free variable function: use <code>map_</code><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><code class="hljs lean">-- A concrete function with a concrete argument<br>lemma Rat.inv_zero : (0 : Rat)⁻¹ = 0 := ...<br><br>-- A concrete binary function with one concrete argument<br>lemma Int.mul_zero (a : Int) : a * 0 = 0 := ...<br>lemma Int.zero_mul (a : Int) : 0 * a = 0 := ...<br><br>-- A concrete morphism with a free argument<br>lemma AddEquiv.piUnique_apply &#123;ι : Type*&#125; (M : ι → Type*) [(j : ι) → Add (M j)]<br>    [Unique ι] (f : (i : ι) → M i) : piUnique M f = f default := ...<br><br>-- A free morphism with a concrete argument<br>lemma map_add (f : Int →+ Int) (a b : Int) : f (a + b) = f a + f b := ...<br></code></pre></td></tr></table></figure></li>
+</ul>
+<p>Group with Zero:<br>lean use the convention that $0^&#123;&#45;1&#125;&#61;0$</p>
+<ul>
+<li>Lemmas involving <code>*</code>, <code>1</code>, …: direct</li>
+<li>Lemmas involving <code>+</code>, <code>0</code>, …: direct</li>
+<li>Lemmas mixing both: use suffix <code>₀</code><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs lean">lemma inv_eq_self &#123;G : Type*&#125; [Group G] [IsMulTorsionFree G] &#123;a : G&#125; : a⁻¹ = a ↔ a = 1<br><br>lemma inv_eq_self₀ &#123;K : Type*&#125; [DivisionRing K] &#123;a : K&#125; : a⁻¹ = a ↔ a = -1 ∨ a = 0 ∨ a = 1<br></code></pre></td></tr></table></figure></li>
+</ul>
+<h2 id="Documentation-Comment"><a href="#Documentation-Comment" class="headerlink" title="Documentation Comment"></a>Documentation Comment</h2><p>The comments in a <code>.lean</code> file support markdown with extended latex support.</p>
+<ul>
+<li>using single dollar signs <code>$ ... $</code> to render math inline,</li>
+<li>using double dollar signs <code>$$ ... $$</code> to render math in “display mode”, or</li>
+<li>using environments <code>\begin&#123;*&#125; ... \end&#123;*&#125;</code>.</li>
+</ul>
+<p>Use code environment with fully-qualified name for lean item. e.g. <code>finset.card_pos</code> instead of just <code>card_pos</code></p>
+<p>Use <code>[display name][key]</code> to cite from a <code>.bib</code> file. e.g. <code>See [Grundlagen der Geometrie][hilbert1999] for an alternative axiomatization.</code></p>
+<h3 id="Header-comment"><a href="#Header-comment" class="headerlink" title="Header comment"></a>Header comment</h3><p>Use <code>/-! ... -/</code> at the beginning of a <code>.lean</code> file (after imports) or section or namespace for comments about it</p>
+<p>At the beginning of the file, the mandatory title of the file is a first level header. It is followed by a summary of the content of the file; the other sections, with second level headers are (in this order):</p>
+<ul>
+<li><em>Main definitions</em> (optional, can be covered in the summary)</li>
+<li><em>Main statements</em> (optional, can be covered in the summary)</li>
+<li><em>Notation</em> (omitted only if no notation is introduced in this file)</li>
+<li><em>Implementation notes</em> (description of important design decisions or interface features, including use of type classes and <code>simp</code> canonical form for new definitions)</li>
+<li><em>References</em> (references to textbooks or papers, or Wikipedia pages)</li>
+<li><em>Tags</em> (a list of keywords that could be useful when doing text search in mathlib to find where something is covered)</li>
+</ul>
+<p>Third-level headers <code>###</code> should be used for titles inside sectioning comments.</p>
+<h3 id="Doc-Strings"><a href="#Doc-Strings" class="headerlink" title="Doc Strings"></a>Doc Strings</h3><p>Use <code>/-- ... -/</code> before the object.<br>Named theorems, such as the <strong>mean value theorem</strong> should be bold faced.</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs lean">/-- If `q ≠ 0`, the `p`-adic norm of a rational `q` is `p ^ (-padicValRat p q)`.<br>If `q = 0`, the `p`-adic norm of `q` is `0`. -/<br>def padicNorm (p : ℕ) (q : ℚ) : ℚ :=<br>  if q = 0 then 0 else (p : ℚ) ^ (-padicValRat p q)<br></code></pre></td></tr></table></figure>
+
+<h2 id="Structure-of-Mathlib"><a href="#Structure-of-Mathlib" class="headerlink" title="Structure of  Mathlib"></a>Structure of  Mathlib</h2><p><a target="_blank" rel="noopener" href="https://github.com/Crispher/MathlibExplorer">Crispher&#x2F;MathlibExplorer: Visualizing the network of math theories.</a></p>
+<p><img src="/images/Pasted_image_20261112114356.png" srcset="/img/loading.gif" lazyload alt="Pasted image 20261112114356.png"><br>点的大小表明引用数, 依赖关系中被依赖的节点在左边</p>
+<table>
+<thead>
+<tr>
+<th>模块</th>
+<th>负责什么</th>
+<th>主要基础与去向</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Logic</code>、<code>Data</code>、<code>Order</code></td>
+<td>逻辑与函数、集合与数系、有限容器、序与格</td>
+<td>提供跨领域接口；三者内部也相互衔接</td>
+</tr>
+<tr>
+<td><code>Algebra</code></td>
+<td>运算结构、同态、标量作用、模、多项式等通用接口</td>
+<td>广泛支撑其余数学；其中也有与其他领域组合的较高层文件</td>
+</tr>
+<tr>
+<td><code>GroupTheory</code>、<code>RingTheory</code>、<code>FieldTheory</code></td>
+<td>群的结构、理想与局部化、域扩张与 Galois 理论</td>
+<td>在代数接口上发展结构理论，并与线性代数交织</td>
+</tr>
+<tr>
+<td><code>LinearAlgebra</code></td>
+<td>线性映射、子模、基、维数、矩阵、张量积</td>
+<td>建立于模与有限支撑函数等基础上；连接代数、分析、几何和表示论</td>
+</tr>
+<tr>
+<td><code>Topology</code></td>
+<td>拓扑、连续性、一致结构、度量、紧性</td>
+<td>集合、序、滤子是重要基础；与代数结合产生拓扑群、拓扑模等</td>
+</tr>
+<tr>
+<td><code>Analysis</code></td>
+<td>赋范空间、微积分、特殊函数、泛函与 Fourier 分析</td>
+<td>汇合拓扑、线性代数和数系；涉及积分的部分复用测度论</td>
+</tr>
+<tr>
+<td><code>MeasureTheory</code>、<code>Probability</code></td>
+<td>可测空间、测度、积分、随机变量、独立性等</td>
+<td>测度论结合序、拓扑与分析；概率论建立在测度论之上</td>
+</tr>
+<tr>
+<td><code>CategoryTheory</code></td>
+<td>范畴、函子、自然变换、极限、伴随、层等</td>
+<td>基本范畴论较早建立；通过具体范畴与代数、拓扑连接，服务于几何与同调</td>
+</tr>
+<tr>
+<td><code>Geometry</code>、<code>AlgebraicGeometry</code>、<code>AlgebraicTopology</code>、<code>Condensed</code></td>
+<td>几何与多种交叉理论</td>
+<td>微分几何汇合分析和拓扑；代数几何汇合环论、拓扑和范畴论；后两者尤其复用范畴工具</td>
+</tr>
+<tr>
+<td><code>NumberTheory</code>、<code>RepresentationTheory</code>、<code>Dynamics</code></td>
+<td>数论、表示与动力系统</td>
+<td>分别结合代数与分析、群与模、拓扑与测度；这些领域各有多条构建路线</td>
+</tr>
+<tr>
+<td><code>Combinatorics</code>、<code>Computability</code>、<code>ModelTheory</code>、<code>SetTheory</code>、<code>InformationTheory</code></td>
+<td>离散数学、逻辑专题与信息论</td>
+<td>按专题调用有限数据、逻辑、代数，或概率与测度工具</td>
+</tr>
+<tr>
+<td><code>Tactic</code>、<code>Lean</code>、<code>Util</code>、<code>Control</code>、<code>Std</code> 等</td>
+<td>自动化证明、元编程与工程辅助</td>
+<td>贯穿数学模块；部分策略本身也需要数学理论</td>
+</tr>
+</tbody></table>
+<p>图中最值得注意的是：</p>
+<ul>
+<li><strong>代数具有很广的支撑面。</strong> <code>Algebra → RingTheory</code> 有 441 条直接连接，<code>Algebra → LinearAlgebra</code> 有 161 条。</li>
+<li><strong>分析是多个基础汇合的地方。</strong> <code>Topology → Analysis</code> 有 225 条，<code>LinearAlgebra → Analysis</code> 有 69 条。</li>
+<li><strong>范畴论是一条可独立发展的抽象主线。</strong> 它直接供给代数拓扑、代数几何和凝聚数学，分别有 65、37、34 条跨目录连接；并非所有数学分支都要先经过完整的范畴论。</li>
+<li><strong>目录之间可以双向依赖。</strong> <code>Analysis → MeasureTheory</code> 有 74 条，反向有 78 条：测度论使用分析工具，而卷积等分析专题又使用积分。这不形成文件级循环，因为两端是不同的文件。</li>
+<li><strong>采用从抽象到具体的顺序</strong>. 比如分析中先建立赋范空间, 而不是实数上的分析</li>
+</ul>
+<p> </p>
+<h2 id="证明策略-tactic"><a href="#证明策略-tactic" class="headerlink" title="证明策略 (tactic)"></a>证明策略 (tactic)</h2><p>We will describe proofs that consist of sequences of tactics as “tactic-style” proofs, to contrast with the ways of writing proof terms we have seen so far, which we will call “term-style” proofs. Each style has its own advantages and disadvantages. For example, tactic-style proofs can be harder to read, because they require the reader to predict or guess the results of each instruction. But they can also be shorter and easier to write. Moreover, tactics offer a gateway to using Lean’s automation, since automated procedures are themselves tactics.</p>
 <p><a target="_blank" rel="noopener" href="https://adam.math.hhu.de/#/">Natural Number Game</a><br><a href="images/lean4game-g_leanprover-community_nng4-2025_7_11.json">lean4game-g_leanprover-community_nng4-2025_7_11.json</a></p>
 <p>实际上本来就有这些参数, 只是lean可以结合上下文自动推断<br>默认作用在goal上, 可以用at 指定对象, ⊢指当前目标<br>注意名称中都是是下划线</p>
 <p>rfl</p>
@@ -425,16 +667,22 @@
 <ul>
 <li><input disabled="" type="checkbox"> 设计语言避免不必要的转换：eg存在命题，蕴含与条件</li>
 </ul>
-<h1 id="元编程"><a href="#元编程" class="headerlink" title="元编程"></a>元编程</h1><p>宏</p>
+<p>Calculational Proofs</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs lean">import Mathlib.Data.Nat.Basic<br><br>theorem nat_ineq (a b : ℕ) : a^2 + b^2 ≥ a * b := by<br>  calc<br>    a^2 + b^2<br>      = (a - b)^2 + 2 * a * b := by ring<br>  _ ≥ 0 + 2 * a * b           := by gcongr; apply sq_nonneg<br>  _ ≥ 0 + a * b               := by gcongr; linarith<br>  _ = a * b                   := by ring<br></code></pre></td></tr></table></figure>
+
+
+<h2 id="元编程"><a href="#元编程" class="headerlink" title="元编程"></a>元编程</h2><p>宏</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs lean">macro &quot;simp_add&quot; : tactic =&gt; `(tactic|(<br>  simp only [add_assoc, add_left_comm, add_comm]))<br></code></pre></td></tr></table></figure>
 
-<h1 id="Lean4Align"><a href="#Lean4Align" class="headerlink" title="Lean4Align"></a>Lean4Align</h1><p>[[type_conversion]]</p>
-<p>Sets &amp; Functions</p>
-<p>Elementary Algebra</p>
-<p>[[Group Theory]]</p>
-<p>Ring Theory</p>
-<p>Field Theory</p>
-<p>Matrix Theory</p>
+<h2 id="Math-conventions"><a href="#Math-conventions" class="headerlink" title="Math conventions"></a>Math conventions</h2><ol>
+<li>[[type_conversion]]</li>
+<li>Sets &amp; Functions</li>
+<li>Elementary Algebra</li>
+<li>[[Group Theory]]</li>
+<li>Ring Theory</li>
+<li>Field Theory</li>
+<li>Matrix Theory</li>
+</ol>
 
                 
               </div>
@@ -471,7 +719,7 @@
       
         <div class="license-meta-item license-meta-date">
           <div>更新于</div>
-          <div>2026年11月1日</div>
+          <div>2026年11月18日</div>
         </div>
       
       

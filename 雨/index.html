@@ -19,15 +19,15 @@
   <meta name="author" content="采薇">
   <meta name="keywords" content="">
   
-    <meta name="description" content="Search, read, maintain and iterate the user&#39;s Obsidian Note vault. 包含知识库的通用概念和格式, 以及三种具体任务的规范">
+    <meta name="description" content="Maintain and iterate Kaelvio&#39;s personal knowledge base.">
 <meta property="og:type" content="article">
 <meta property="og:title" content="雨">
 <meta property="og:url" content="http://kaelvio.com/%E9%9B%A8/index.html">
 <meta property="og:site_name" content="采薇的博客">
-<meta property="og:description" content="Search, read, maintain and iterate the user&#39;s Obsidian Note vault. 包含知识库的通用概念和格式, 以及三种具体任务的规范">
+<meta property="og:description" content="Maintain and iterate Kaelvio&#39;s personal knowledge base.">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-10-13T11:35:50.964Z">
-<meta property="article:modified_time" content="2026-10-31T18:10:56.553Z">
+<meta property="article:modified_time" content="2026-11-25T17:14:15.686Z">
 <meta property="article:author" content="采薇">
 <meta name="twitter:card" content="summary_large_image">
   
@@ -234,7 +234,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          1.8k 字
+          2.3k 字
         
       </span>
     
@@ -245,7 +245,7 @@
         
         
         
-          15 分钟
+          20 分钟
         
       </span>
     
@@ -287,7 +287,7 @@
               <p id="updated-time" class="note note-info" style="">
                 
                   
-                    本文最后更新于 2026年11月1日 凌晨
+                    本文最后更新于 2026年11月26日 凌晨
                   
                 
               </p>
@@ -295,52 +295,53 @@
             
               <div class="markdown-body">
                 
-                <h2 id="通用概念"><a href="#通用概念" class="headerlink" title="通用概念"></a>通用概念</h2><h3 id="项目-project"><a href="#项目-project" class="headerlink" title="项目 (project)"></a>项目 (project)</h3><p>笔记针对某一核心对象, 本身可以看作为了理解或构建的迷你项目, 而工程项目往往以文档来整理和管理, 本质统一.<br>以 [[Markdown]] 文件的形式通过 Obsidian 统一管理, 通过 [[projecter]] 以 <code>README.md</code> 的形式分发到工程目录.</p>
-<p>判断是否应在一篇笔记中记录的依据是集中程度, 类似 wiki, 整个笔记库没有用文件夹划分领域的结构, 比如不应该在<a href="/%E7%8E%AF%E8%AE%BA/" title="环论">环论</a>中包含所有环论的知识, 而是应该在该笔记中包括环论的一些基础的通用的信息, 并在[[多项式环]]等单独的笔记写出具体的性质, 然后在两篇笔记适当的位置放 wiki 链接</p>
-<p>&#x2F; 现在的 [[AI]] 工具大部分还是聚焦于项目级的, 像 <a href="/openclaw/" title="openclaw">openclaw</a> 引入复杂的跨项目记忆反而会影响效果, 全局调控还是要由人来做.</p>
-<h3 id="雨循环-rain-iteration-rain-iteration"><a href="#雨循环-rain-iteration-rain-iteration" class="headerlink" title="雨循环 (rain iteration, rain, iteration)"></a>雨循环 (rain iteration, rain, iteration)</h3><p>名字源于[[《雨世界》]], 存在者本能. 指的是<a href="%E6%88%91">[采薇]</a>自我迭代, 和外界交互这一系列特殊的项目, 类似于主函数 (main), 体现了项目这个概念的广泛与统一.</p>
-<p>雨循环的标志在生活中自然产生, 每个标志所属的一段时间称为一个雨循环, 雨循环的时间长度不定, 几天到半个月.</p>
-<h3 id="原则"><a href="#原则" class="headerlink" title="原则"></a>原则</h3><ol start="0">
+                <h2 id="禅"><a href="#禅" class="headerlink" title="禅"></a>禅</h2><ol start="0">
 <li>内容至上, 保持简洁</li>
-<li>删除冗余结构, 但不要删掉有意义的信息, 保持清晰. </li>
-<li>整理不是搬运. 不要把其他笔记整段复制过来制造重复, 要概括、融入、改写为目标笔记自身的历史或结构. </li>
-<li>操作前要先调查相关笔记, 尤其是被整理对象的反链、正向链接、关键词出现位置和明显历史节点.</li>
+<li>先充分调查思考再行动</li>
 </ol>
-<h2 id="格式"><a href="#格式" class="headerlink" title="格式"></a>格式</h2><p>记录采用 Obsidian Markdown 格式, 支持 Callout 块和 mermaid 画图.<br>对数学的笔记在此基础上有更细节的要求, 参考 <a href="/Mathdown/" title="Mathdown">Mathdown</a> skill.</p>
-<h3 id="结构"><a href="#结构" class="headerlink" title="结构"></a>结构</h3><p>文件位置视可见性 (是否公开) 而定, 分别是 <code>Note/Public</code>, <code>Note/Flow</code>, <code>Note/Private</code>.</p>
-<p>主标题为项目名称</p>
-<p>可以有的结构, 并不强制</p>
+<h2 id="笔记库结构"><a href="#笔记库结构" class="headerlink" title="笔记库结构"></a>笔记库结构</h2><p>每篇笔记针对某一核心对象, 本身可以看作为了理解或构建的迷你项目, 工程项目往往以文档来整理和管理, 本质统一.<br>以 [[Markdown]] 文件的形式通过 Obsidian 统一管理, 通过 [[projecter]] 以 <code>README.md</code> 的形式分发到工程目录, 笔记标题为项目名称, 一般依然是简洁的名词</p>
+<p>判断是否应在一篇笔记中记录的依据是集中程度, 类似 wiki, 整个笔记库没有用文件夹划分领域的结构<br>在记录过程中, 每篇笔记篇幅适中, 比如不应该在<a href="/%E7%8E%AF%E8%AE%BA/" title="环论">环论</a>中包含所有环论的知识, 而是应该在该笔记中包括环论的一些基础的通用的信息, 并在[[多项式环]]等单独的笔记写出具体的性质, 然后在两篇笔记适当的位置放 wiki 链接</p>
+<p>文件位置视可见性 (是否公开) 而定, 分别是 <code>Note/Public</code>, <code>Note/Flow</code>, <code>Note/Private</code>.<br><code>Note/README.md</code> 用于汇总信息, 主要是待办.</p>
+<p>对于新加的内容, 应该首先考虑整合进已有内容而不是新增篇目或者机械地在原有篇目后附加</p>
+<h2 id="雨循环-rain-iteration-rain-iteration"><a href="#雨循环-rain-iteration-rain-iteration" class="headerlink" title="雨循环 (rain iteration, rain, iteration)"></a>雨循环 (rain iteration, rain, iteration)</h2><p>名字源于[[《雨世界》]] ~ 存在者本能. 将<a href="%E6%88%91">[采薇]</a>自我迭代, 和外界交互看成一系列特殊的项目, 类似于主函数 (main)</p>
+<p>每个雨循环有一个标志, 是精神世界的某种事物, 在生活中自然产生, 每个标志所属的一段时间称为一个雨循环, 标志也可以循环开始后确定<br>雨循环的时间长度不定, 几天到半个月.<br>雨循环笔记的标题格式为 <code>雨循环&#123;序号&#125; &#123;标志&#125;</code>, 位于 <code>Note/Private</code>.</p>
+<p>具有时效性的内容记录在当前雨循环笔记中<br>为了聚焦, 雨循环笔记也适当转述其他笔记的内容, 并标注 <code>&lt;[[&#123;来源&#125;]]</code>, 其他笔记中也可以标注 <code>&gt;[[&#123;对应雨循环&#125;]]</code><br>对于待办, 如果当前内容被转述在某个雨循环笔记, 需要把状态改为 <code>-</code> 以避免活跃任务重复统计<br>如果来源&#x2F;去向用文字写出并且是链接的话也可以不用再标注</p>
+<p>例如, 在某个雨循环中, 某些与具体项目相关的内容也记录在关注时的雨循环笔记中, 并可以用 <code>&lt;[[&#123;具体篇目&#125;]]</code> 标注, 而在对应笔记中可以标注 <code>&gt;[[&#123;关注的雨循环&#125;]]...</code><br>结束某个雨循环后,  将与具体项目有关的内容整理到相应篇目, 在雨循环笔记中标注 <code>&lt;[[&#123;具体篇目&#125;]]</code>, 在相应篇目中整理笔记并标注 <code>&gt;[[&#123;关注的雨循环&#125;]]...</code>; 对于需要继续在新的雨循环中关注的内容, 在旧的雨循环笔记中标注 <code>&gt;[[&#123;新的雨循环&#125;]]</code>, 在新的雨循环中包括 <code>&lt;[[&#123;旧的雨循环&#125;]]</code></p>
+<figure class="highlight markdown"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br></pre></td><td class="code"><pre><code class="hljs markdown">---雨循环(n-1) xx.md<br><span class="hljs-bullet">-</span> [x] 关于 A 的任务的准备 &gt;[[A]]<br><span class="hljs-bullet">-</span> [-] 关于 A 的任务 &lt;[[A]]&gt;[[雨循环n xx]]<br><span class="hljs-bullet">-</span> [-] 任务 B &gt;[[雨循环n xx]]<br><span class="hljs-bullet">-</span> [ ] 任务 C, 对后面不是很重要<br><br>---A.md<br><span class="hljs-section"># Process</span><br><span class="hljs-bullet">-</span> [-] 关于 A 的另一工作 &gt;[[雨循环n xx]]<br>这里可以记录也可以不记录, 因为还在进行<br><span class="hljs-section"># Source</span><br><span class="hljs-bullet">-</span> 关于 A 的任务的准备 &lt;[[雨循环(n-1) xx]]<br>这里可以记录关于 A 的任务也可以不记录, 因为还在进行<br><br>---雨循环n xx.md<br><span class="hljs-bullet">-</span> [ ] 任务 A &lt;[[A]], [[雨循环(n-1) xx]]<br>这里可以记录[[雨循环(n-1) xx]]也可以不记录, 因为是中间过程<br><span class="hljs-bullet">-</span> [ ] 任务 B &lt;[[雨循环(n-1) xx]]<br><span class="hljs-bullet">-</span> [ ] 关于 A 的另一工作 &lt;[[A]]<br></code></pre></td></tr></table></figure>
+
+<h2 id="文章结构"><a href="#文章结构" class="headerlink" title="文章结构"></a>文章结构</h2><p>文稿 YAML 头: 文稿的元数据, 如别名, 类别<br>一般包含用英文填写的 name 和 description, 这统一了统一 skill 和 工程文档, 后续通常不再设置摘要等标题, description 中可以用 wiki 链接或 Latex 公式等简单的 markdown 语法</p>
+<p>每篇正文一般从二级标题开始<br>可以有的标题结构 (并不强制):</p>
 <ul>
-<li>文稿 YAML 头: 文稿的元数据, 如别名, 可见性, 在工程项目文件中的位置等, 包含 name 和 description 以统一 skill 和 工程文档, 后续通常不再设置摘要等标题, description 中可以用 wiki 链接或 Latex 公式等简单的 m:arkdown 语法</li>
 <li>进程 或 Process 标题: 待办, 零散笔记</li>
 <li>正文</li>
-<li>资源 或 Source 标题: 文稿历史, 来源, 参考与致谢</li>
+<li>资源 或 Source 标题: 文稿历史, 来源, 参考与致谢; 相应 AI 对话的链接(作为这个对话的 project)</li>
 </ul>
-<p>由于实物发展的渐进性并借鉴工程上的方法, 历史部分采用三位版本号进行管理, 每个版本作为资源一节的小标题. 同时这也暗示不只是增加内容, 也会有修改和精简. 首位为具有标志性的阶段序号(iteration), 中位为规划进行的阶段序号(stage), 末位为着手处理的阶段序号(wave). 在工程目录中这体现为 <a href="/git/" title="git">git</a> 逻辑, 在笔记中则为该板块.</p>
-<p>每篇正文只能从二级标题开始<br>标题层级不易过深, 避免为了结构整齐而凑的没有内容的标题</p>
-<p>初次出现的如果已经(或者将要)有其他笔记需要用 wiki 链接, 避免机械罗列, 需要说明联系, 必要时补充对应笔记中的信息, 但不是搬运大量段落</p>
-<h3 id="符号"><a href="#符号" class="headerlink" title="符号"></a>符号</h3><p>一篇完整的笔记不应该包含除了通用的标点和符号 以及 详细说明且必要的局部符号 以外的符号, 但是可以在完成的过程中适当使用符号, 并且允许这种未完成的状态保持相当长的时间:</p>
+<p>一般选取若干中心对象作为正文的小标题<br>若一个标题下的内容太多, 则需要适当重新划分标题</p>
+<p>避免为了结构整齐而凑的没有内容的标题, 每个标题下的内容不易过于空洞, 标题层级不易过深</p>
+<p>但注意零散的有价值的内容依然值得保留, 如果正文没有合适的内容就置于 Process 一节</p>
+<h2 id="历史"><a href="#历史" class="headerlink" title="历史"></a>历史</h2><p>由于事物发展的渐进性并借鉴工程上的方法, 笔记的历史部分采用三位版本号进行管理, 整体作为一个有序列表, 从 0 开始索引. 同时这也暗示不只是增加内容, 也会有修改和精简. 首位为具有标志性的阶段序号(iteration), 中位为规划进行的阶段序号(stage), 末位为着手处理的阶段序号(wave).<br>虽然 wave 是数字标号的, 但其实是可以存在并发的</p>
+<p>对于 AI agent 来说推荐每个 wave 对应一个 session, 以保持清晰与可并发<br>不过在目前的机制下用 <code>fork</code> 可能会导致多个历史文件, 一个比较好的办法是用新的对话 + 信息传递摘要 + agent 自行读取历史</p>
+<h2 id="段落风格"><a href="#段落风格" class="headerlink" title="段落风格"></a>段落风格</h2><p>每个小标题下选取若干适当小中心点, 每段围绕一个<br>每段之前用一个空行分隔, 每段内部适当换行, 不要求是完整句子</p>
+<p>段落内可以使用无序列表 <code>- </code>表示并列的枚举, 有序列表 <code>1. </code> 表示有明确顺序的枚举<br>在有序列表中若需对枚举项注释而非新的枚举项, 应该写成下一个层级的无序项<br>这同时可以和待办结合, 形成 <code>- [ ] </code> 和 <code>1. [ ] </code><br>但这不是说要采取思维导图大纲式的写作方法, 一般没有复杂的缩进层级, 需要有明确意图的使用</p>
+<h2 id="语言"><a href="#语言" class="headerlink" title="语言"></a>语言</h2><p>允许因为编写者不同等因素导致不同段落语言不同<br>在使用某种语言时如果遇到某个词汇通用习惯是用另一语言时, 应该用更通用的语言, 比如用 token 而非 词元,  如果该词汇较难, 则用括号标注一些细节, 比如 RAG (retrieval-augmented generation, 检索增强生成), 如果某一语言是译自其他语言, 比如专业术语, 用括号标注原始词汇, 比如, 主理想整环 (principle ideal domain, PID)<br>统一用英文标点及其规则</p>
+<h2 id="符号"><a href="#符号" class="headerlink" title="符号"></a>符号</h2><p>记录采用 Obsidian Markdown 格式, 支持 Callout 块,  mermaid 画图和简单的 html(不优先使用)<br>对数学的笔记在此基础上有更细节的要求, 参考 <a href="/Mathdown/" title="Mathdown">Mathdown</a> skill.</p>
+<p>一篇完整的笔记不应该包含除了通用的标点和符号 以及 详细说明且必要的局部符号 以外的符号, 但是可以在完成的过程中适当使用符号, 并且允许这种未完成的状态保持相当长的时间:</p>
 <ul>
 <li><code>/ 不确定的内容</code></li>
 <li><code>? 疑问</code></li>
-<li><code>- [ ] (用于行首) 后续或许需要完成的</code> 在较为完整的笔记中尽量只在 Process 节出现这种待办</li>
 </ul>
-<h3 id="语言"><a href="#语言" class="headerlink" title="语言"></a>语言</h3><p>允许因为编写者不同等因素导致不同段落语言不同<br>在使用某种语言时如果遇到某个词汇通用习惯是用另一语言时, 应该用更通用的语言, 比如用 token 而非 词元,  如果该词汇较难, 则用括号标注一些细节, 比如 RAG (retrieval-augmented generation, 检索增强生成), 如果某一语言是译自其他语言, 比如专业术语, 用括号标注原始词汇, 比如, 主理想整环 (principle ideal domain, PID)<br>统一用英文标点及其规则</p>
-<h3 id="雨循环笔记"><a href="#雨循环笔记" class="headerlink" title="雨循环笔记"></a>雨循环笔记</h3><p>标题包含循环序号, 标志(精神世界的某种事物), 即 <code>雨循环&#123;序号&#125; &#123;标志&#125;</code>, 标志可以循环开始后确定, 位于 <code>Note/Private</code>.</p>
-<p>具有时效性的内容记录在当前雨循环中, 包括与外界规定相关的和当前关注的. 在雨循环结束后, 将新循环继续关注的移到新循环, 还没有在一般项目的相应篇目记录的相关的待办和笔记移到相应篇目, 仅留下对该循环的记录和零散的笔记, 待办.</p>
-<h3 id="Note-README-md"><a href="#Note-README-md" class="headerlink" title="Note/README.md"></a><code>Note/README.md</code></h3><p>汇总信息, 主要是待办.</p>
-<h2 id="使用"><a href="#使用" class="headerlink" title="使用"></a>使用</h2><p>在撰写和修改笔记时遵循其中的规范, 若用户要求执行具体的整理任务则阅读细则, 不是每次都有整理任务, 一次整理任务通常只执行其中一种, 或至多组合其中一到两种. 用户的笔记永远是最宝贵的, 不要默认执行整理；先根据用户当前请求选择对应 reference, 再开始操作. </p>
-<ul>
-<li>用户要“找哪些笔记值得整理”“筛选候选笔记”“看看接下来整理什么”时, 使用 <code>references/find-candidates.md</code>. </li>
-<li>用户指定某篇普通项目&#x2F;主题笔记并要求“整理”“重构”“合并相关内容”时, 使用 <code>references/organize-note.md</code>. </li>
-<li>用户指定某个雨循环并要求“结束”“归档”“移到各项目笔记”时, 使用 <code>references/archive-rain-cycle.md</code>.</li>
+<p><code>- [ ] (用于行首) 后续或许需要完成的</code> 在较为完整的笔记中尽量只在 Process 节出现这种待办. 括号中有以下状态<br>    - 空格, 表示还没开始做的待办<br>    - <code>/</code>, 表示进行中的待办<br>    - <code>x</code>, 表示已经完成的待办<br>    - <code>-</code>, 表示已经取消或者无法完成的待办<br>在末尾可以添加对全局的重要程度, 注意不是对当前笔记的主体的重要程度, 主线(主业要求的)⏫(若有严格的时间限制🔺), 附加(对主业或整体有帮助,但非必须)🔼, 支线(不知道具体作用的)🔽<br>对于现阶段无法完成的任务, 则带有 <code>#LATER</code> 标签</p>
+<p>初次出现的如果已经(或者将要)有其他笔记需要用 wiki 链接, 避免机械罗列, 需要说明联系, 必要时补充对应笔记中的信息, 但不是搬运大量段落</p>
+<h1 id="rain-CLI"><a href="#rain-CLI" class="headerlink" title="rain CLI"></a><code>rain</code> CLI</h1><p>可以通过 CLI 读取或检索笔记，在遇到搜索需求比较模糊的时候考虑通过 <code>search</code> 语义搜索</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs bash">rain [--public | --flow | --private] [--json] &lt;<span class="hljs-built_in">command</span>&gt; ...<br><br>rain diff (NOTE | --all) [--skill | --readme]<br><br>rain list<br>rain search RAG_QUERY [--<span class="hljs-built_in">limit</span> N]<br>rain <span class="hljs-built_in">read</span> NOTE<br>rain grep [-n] [-i] [-l] [-C N] PATTERN (NOTES | --all)<br></code></pre></td></tr></table></figure>
+<h1 id="Source"><a href="#Source" class="headerlink" title="Source"></a>Source</h1><p>历史<br>0. 在2024年前, 尝试过各种任务和思想管理的方法, 但大多过于严格, 没有可操作性.</p>
+<ol>
+<li>2024年暑假, 引入雨循环的机制, 从最初的琐碎记录不断完善.<ul>
+<li>以前的笔记往往用 log 标记 进程 或 Process 一节, 用 References 或 Acknowledgment 标记 参考 或 Source 一节</li>
 </ul>
-<p>如果用户同时要求筛选并整理, 可以先用候选筛选 reference 选出目标, 再对选中的少数笔记使用一般整理 reference.<br>如果用户同时要求雨循环归档和整理目标项目笔记, 可以先归档, 再只整理被归档内容影响到的目标笔记. </p>
-<h2 id="rain-CLI"><a href="#rain-CLI" class="headerlink" title="rain CLI"></a><code>rain</code> CLI</h2><p>可以通过 CLI 读取或检索笔记，在遇到搜索需求比较模糊的时候考虑通过 <code>search</code> 语义搜索</p>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs bash">rain [--public | --flow | --private] [--json] &lt;<span class="hljs-built_in">command</span>&gt; ...<br><br>rain diff (NOTE | --all) [--skill | --readme]<br>rain list<br>rain search RAG_QUERY [--<span class="hljs-built_in">limit</span> N]<br>rain <span class="hljs-built_in">read</span> NOTE<br>rain grep [-n] [-i] [-l] [-C N] PATTERN (NOTES | --all)<br></code></pre></td></tr></table></figure>
-<h2 id="资源"><a href="#资源" class="headerlink" title="资源"></a>资源</h2><h3 id="v0"><a href="#v0" class="headerlink" title="v0"></a>v0</h3><p>在2024年前, 尝试过各种任务和思想管理的方法, 但大多过于严格, 没有可操作性.</p>
-<h3 id="v1"><a href="#v1" class="headerlink" title="v1"></a>v1</h3><p>2024年暑假, 引入雨循环的机制, 从最初的琐碎记录不断完善.<br>以前的笔记往往用 log 标记 进程 或 Process 一节, 用 References 或 Acknowledgment 标记 参考 或 Source 一节</p>
-<h3 id="v2"><a href="#v2" class="headerlink" title="v2"></a>v2</h3><p>2026年, 至此 Obsidian 的文件结构, 电脑的文件管理稳定下来了, 形成了综合统一的方案.</p>
+</li>
+<li>2026年, 至此 Obsidian 的文件结构, 电脑的文件管理稳定下来了, 形成了综合统一的方案.</li>
+</ol>
 
                 
               </div>
@@ -377,7 +378,7 @@
       
         <div class="license-meta-item license-meta-date">
           <div>更新于</div>
-          <div>2026年11月1日</div>
+          <div>2026年11月26日</div>
         </div>
       
       

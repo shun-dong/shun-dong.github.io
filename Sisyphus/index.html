@@ -19,20 +19,20 @@
   <meta name="author" content="采薇">
   <meta name="keywords" content="">
   
-    <meta name="description" content="理解 我们必须认为西西弗斯是幸福的.@[[加缪]]  灵感来自于 oh-my-opencode 有一个永远工作的主 agen t叫 Sisyphus, 但真正永远不能停下, 目前适合担任这个工作的反而是用户本身.[[AI]] 只是暂时地工作, 将用户留在时间长河. prompts engineering为通用目的训练的语言模型, 如果不给出范畴, 可能出现错位 context engineerin">
+    <meta name="description" content="我们必须认为西西弗斯是幸福的.@[[加缪]]  Sisyphus 一词灵感来自于 oh-my-opencode 有一个永远工作的主 agen t叫 Sisyphus, 但真正永远不能停下, 目前适合担任这个工作的反而是用户本身.[[AI]] 只是暂时地工作, 将用户留在时间长河. 语言模型没有现实意义下的主体性, 需要外部验证, 约束 actor critic ~强化学习先计划(+写测试)再执行">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Sisyphus">
 <meta property="og:url" content="http://kaelvio.com/Sisyphus/index.html">
 <meta property="og:site_name" content="采薇的博客">
-<meta property="og:description" content="理解 我们必须认为西西弗斯是幸福的.@[[加缪]]  灵感来自于 oh-my-opencode 有一个永远工作的主 agen t叫 Sisyphus, 但真正永远不能停下, 目前适合担任这个工作的反而是用户本身.[[AI]] 只是暂时地工作, 将用户留在时间长河. prompts engineering为通用目的训练的语言模型, 如果不给出范畴, 可能出现错位 context engineerin">
+<meta property="og:description" content="我们必须认为西西弗斯是幸福的.@[[加缪]]  Sisyphus 一词灵感来自于 oh-my-opencode 有一个永远工作的主 agen t叫 Sisyphus, 但真正永远不能停下, 目前适合担任这个工作的反而是用户本身.[[AI]] 只是暂时地工作, 将用户留在时间长河. 语言模型没有现实意义下的主体性, 需要外部验证, 约束 actor critic ~强化学习先计划(+写测试)再执行">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="http://kaelvio.com/images/oai_Unrolling_the_Codex_agent_loop_Snapshot_1_desktop-light.svg">
 <meta property="og:image" content="http://kaelvio.com/images/Pasted_image_20260301162326.png">
+<meta property="og:image" content="http://kaelvio.com/images/oai_Unrolling_the_Codex_agent_loop_Snapshot_1_desktop-light.svg">
 <meta property="article:published_time" content="2026-10-13T11:35:48.586Z">
-<meta property="article:modified_time" content="2026-06-17T13:46:17.000Z">
+<meta property="article:modified_time" content="2026-11-22T08:27:30.978Z">
 <meta property="article:author" content="采薇">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="http://kaelvio.com/images/oai_Unrolling_the_Codex_agent_loop_Snapshot_1_desktop-light.svg">
+<meta name="twitter:image" content="http://kaelvio.com/images/Pasted_image_20260301162326.png">
   
   
   
@@ -237,7 +237,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          2.4k 字
+          3.9k 字
         
       </span>
     
@@ -248,7 +248,7 @@
         
         
         
-          21 分钟
+          33 分钟
         
       </span>
     
@@ -290,7 +290,7 @@
               <p id="updated-time" class="note note-info" style="">
                 
                   
-                    本文最后更新于 2026年6月17日 晚上
+                    本文最后更新于 2026年11月22日 下午
                   
                 
               </p>
@@ -298,31 +298,22 @@
             
               <div class="markdown-body">
                 
-                <h1 id="理解"><a href="#理解" class="headerlink" title="理解"></a>理解</h1><blockquote>
+                <blockquote>
 <p>我们必须认为西西弗斯是幸福的.<br>@[[加缪]]</p>
 </blockquote>
-<p>灵感来自于 oh-my-opencode 有一个永远工作的主 agen t叫 Sisyphus, 但真正永远不能停下, 目前适合担任这个工作的反而是用户本身.<br>[[AI]] 只是暂时地工作, 将用户留在时间长河.</p>
-<h1 id="prompts-engineering"><a href="#prompts-engineering" class="headerlink" title="prompts engineering"></a>prompts engineering</h1><p>为通用目的训练的语言模型, 如果不给出范畴, 可能出现错位</p>
-<h1 id="context-engineering"><a href="#context-engineering" class="headerlink" title="context engineering"></a>context engineering</h1><p>无论多强的模型在上下文过长时都会显著变笨</p>
-<p>在经过失败的尝试后总结经验并回到失败前的上下文<br>让助手在对话开头称呼用户名以检查上下文窗口是否爆炸</p>
-<h2 id="上下文拼接"><a href="#上下文拼接" class="headerlink" title="上下文拼接"></a>上下文拼接</h2><p>术语上我统一叫一次模型的输出为一次返回(response)<br>一个客户端输入和下次客户端输入前的模型输入叫一轮对话(turn)</p>
-<p><a target="_blank" rel="noopener" href="https://openai.com/zh-Hans-CN/index/unrolling-the-codex-agent-loop/">https://openai.com/zh-Hans-CN/index/unrolling-the-codex-agent-loop/</a><br><img src="/images/oai_Unrolling_the_Codex_agent_loop_Snapshot_1_desktop-light.svg" srcset="/img/loading.gif" lazyload alt="oai_Unrolling_the_Codex_agent_loop_Snapshot_1_desktop-light.svg"></p>
-<p><a target="_blank" rel="noopener" href="https://api-docs.deepseek.com/zh-cn/guides/thinking_mode#%E5%A4%9A%E8%BD%AE%E5%AF%B9%E8%AF%9D%E6%8B%BC%E6%8E%A5">思考模式 | DeepSeek API Docs</a><br>初始输入包含工具列表和提示词<br>若不包含工具, 则后续输入不用拼接思考内容, 包含工具则需要<br>返回有三种类型, 思考, 回答和工具<br>若没有工具则结束本轮对话, 有则客户端获取输入后再次输入</p>
-<h2 id="KV-cache"><a href="#KV-cache" class="headerlink" title="KV-cache"></a>KV-cache</h2><p>在可能的情况下，我们通过向 <em>input</em> 追加一条<code>新</code>消息（而非修改之前的消息）来处理对话中发生的配置更改.</p>
-<h2 id="skill"><a href="#skill" class="headerlink" title="skill"></a>skill</h2><p>渐进式披露机制</p>
-<ol>
-<li>描述</li>
-<li>按需加载-&gt;指令</li>
-<li>按需加载-&gt;资源: reference script</li>
-</ol>
-<p>文件结构</p>
-<figure class="highlight livescript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs livescript">.claude<span class="hljs-string">\skills\name</span><br>├──SKILL.md   元数据中包含name, description<br>├──references<span class="hljs-string">\</span><br>└──scripts<span class="hljs-string">\</span><br></code></pre></td></tr></table></figure>
-<h1 id="harness-engineering"><a href="#harness-engineering" class="headerlink" title="harness engineering"></a>harness engineering</h1><p>语言模型没有现实意义下的主体性, 需要外部验证, 约束</p>
+<p>Sisyphus 一词灵感来自于 oh-my-opencode 有一个永远工作的主 agen t叫 Sisyphus, 但真正永远不能停下, 目前适合担任这个工作的反而是用户本身.<br>[[AI]] 只是暂时地工作, 将用户留在时间长河.</p>
+<p>语言模型没有现实意义下的主体性, 需要外部验证, 约束</p>
 <p>actor critic ~<a href="/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0/" title="强化学习">强化学习</a><br>先计划(+写测试)再执行<br>犯错&#x2F;一定量的工作后将经验写入skill<br>子agent, 隔离上下文</p>
 <p>rm重命名, 防止误伤重要文件</p>
-<h2 id="沙盒"><a href="#沙盒" class="headerlink" title="沙盒"></a>沙盒</h2><h2 id="MCP"><a href="#MCP" class="headerlink" title="[[MCP]]"></a>[[MCP]]</h2><h2 id="RAG"><a href="#RAG" class="headerlink" title="RAG"></a>RAG</h2><p>Retrieval-Augmented Generation<br>把知识分段（比如一段是一个小节文本、条目、FAQ）、每段生成向量（embeddings）并入库（向量数据库&#x2F;全文检索库）,  把用户问题也做向量, 在知识库的向量中“相似性检索”，查找最相关的一小撮段落&#x2F;文档片段</p>
-<h1 id="ask-many"><a href="#ask-many" class="headerlink" title="ask many"></a>ask many</h1><p>这套机制的有效性类似于双评制，同时接收三个以上AI的返回，阅读第一二个，如果一样，则采用，如果不一样，就看第三个</p>
-<h1 id="vibing-projects"><a href="#vibing-projects" class="headerlink" title="vibing projects"></a>vibing projects</h1><h2 id="torrent"><a href="#torrent" class="headerlink" title="[[torrent]]"></a>[[torrent]]</h2><p>你在一个 Godot 项目里协助开发<br>项目当前情况：</p>
+<h2 id="Process"><a href="#Process" class="headerlink" title="Process"></a>Process</h2><p>或许AI的记忆并不比人差, 只是缺乏持续, 有效的遗忘机制</p>
+<ul>
+<li><input disabled="" type="checkbox"> 或许可以在每个对话后引入一个抄写的小模型, 按照一定规则整理上下文(不一定是线性压缩) 🔼</li>
+</ul>
+<p>接下来可以vibecoding的项目</p>
+<ul>
+<li>[&#x2F;] 采薇邮箱，先搓个大概，聊聊 ⏫</li>
+</ul>
+<h3 id="torrent"><a href="#torrent" class="headerlink" title="[[torrent]]"></a>[[torrent]]</h3><p>你在一个 Godot 项目里协助开发<br>项目当前情况：</p>
 <ul>
 <li>人物敌人死亡存档等基础原型已经搭建</li>
 <li>现在优先推进可玩原型，正式美术后补</li>
@@ -349,7 +340,8 @@
 <p>规划week2 wave4<br>增加物品和装备界面, 按tab可以打开<br>上面, {部位}&lt;-{装备图标, 下面是装备名}<br>图标先随便选一个第三方素材</p>
 <p>在避难所房间加一个回响商人, 对话可以打开商店界面<br>先要更新room.csv, 然后补全item.csv中的斗笠, 在这个房间随便放个第三方人物素材, 这个商人卖斗笠, 用固定业为货币</p>
 <p>写代码时用适当的抽象与继承, 保证后续开发的可复用性<br>素材的替代关系要放进documents&#x2F;asset-plan.md</p>
-<h2 id="AI-ask-many"><a href="#AI-ask-many" class="headerlink" title="[[AI#ask many]]"></a>[[AI#ask many]]</h2><p>description: ask many ai to get a comprehensive answer<br>mode: primary<br>model: bailian-coding-plan&#x2F;kimi-k2.5<br>temperature: 0.3<br>permission:<br>  edit: deny<br>  bash: ask<br>  webfetch: allow<br>  exa-websearch: allow<br>  task:<br>    ask-*: allow</p>
+<h3 id="AI-ask-many"><a href="#AI-ask-many" class="headerlink" title="[[AI#ask many]]"></a>[[AI#ask many]]</h3><p>这套机制的有效性类似于双评制，同时接收三个以上AI的返回，阅读第一二个，如果一样，则采用，如果不一样，就看第三个</p>
+<p>description: ask many ai to get a comprehensive answer<br>mode: primary<br>model: bailian-coding-plan&#x2F;kimi-k2.5<br>temperature: 0.3<br>permission:<br>  edit: deny<br>  bash: ask<br>  webfetch: allow<br>  exa-websearch: allow<br>  task:<br>    ask-*: allow</p>
 <p>You are an AI agent focusing on using “task” tool to assign user’s question to subagents.</p>
 <ul>
 <li><p>subagent_type: The subagents begining with “ask-“ are designed to this condition. Assign multiple agents simultaneously. If user did not mention models explicitly, select refer to these useful groups:</p>
@@ -365,7 +357,7 @@
 </li>
 </ul>
 <p>After subagents answer, give a brief summary, focusing on difference of the answers.</p>
-<h2 id="opencode"><a href="#opencode" class="headerlink" title="opencode"></a>opencode</h2><p>这些任务实际上已被放弃</p>
+<h3 id="opencode"><a href="#opencode" class="headerlink" title="opencode"></a>opencode</h3><p>这些任务实际上已被放弃</p>
 <ul>
 <li>project-todo<ul>
 <li>原理: 在 {项目根目录}&#x2F;.opencode&#x2F;todo&#x2F;{session_name}.md 下存储todo list, 并与数据库同步</li>
@@ -411,19 +403,119 @@
 </ul>
 <p>用户隔离？按照session名匹配todo？terminator agent+plugin？</p>
 <p>现在我希望开发两个opencode插件（用户自定义hook）以优化todo机制，注意保持简洁，两个应该都比较小</p>
-<p><img src="/images/Pasted_image_20260301162326.png" srcset="/img/loading.gif" lazyload alt="Pasted image 20260301162326.png"></p>
-<h1 id="Claude-code"><a href="#Claude-code" class="headerlink" title="Claude code"></a>Claude code</h1><p>[[Anthropic]] 是一家有宗教氛围的公司, 其先后提出 [[MCP]], [[AI#skill]] 等工具使用规范, 并发布 Claude code 这一 CLI(command line interface, 命令行交互), 并形成了具有相当规模的生态系统.<br><a target="_blank" rel="noopener" href="https://github.com/shareAI-lab/learn-claude-code">shareAI-lab&#x2F;learn-claude-code: Bash is all you need - A nano Claude Code–like agent, built from 0 to 1</a> 该项目对于理解其原理有极大帮助. </p>
-<p>尽管本身技术并不复杂, 且有众多同类的<a href="/%E5%BC%80%E6%BA%90/" title="开源">开源</a>项目, 如 codex, gemini cli, [[opencode]], 但 Claude code 从未真正开源, 且该公司一定程度上站在开源者的对立面. 在2026年3月31日, 因为 npm 打包时泄露 source map, 源代码被逆向在 [[github]] 传播, 但该公司以 [[DMCA]] 为由下架了大量开源项目. </p>
-<p><a target="_blank" rel="noopener" href="https://github.com/paoloanzn">paoloanzn (Paolo Anzani)</a> 在2026年3月31日泄露的源码的基础上打开了一些测试功能并禁用了该公司的审查, 我在此基础上打开了 auto-mode 的功能并微调, 最终呈现为 [[fcode]]. 目前准备长期使用 fcode, 专注于实践, 不囿于形式. </p>
+<p><img src="/images/Pasted_image_20260301162326.png" srcset="/img/loading.gif" lazyload alt="700"></p>
+<h1 id="Prompt-Context-Engineering"><a href="#Prompt-Context-Engineering" class="headerlink" title="Prompt &amp; Context Engineering"></a>Prompt &amp; Context Engineering</h1><p>这也是最开始大家做的 agent 方面的优化</p>
+<h2 id="Agent-Loop"><a href="#Agent-Loop" class="headerlink" title="Agent Loop"></a>Agent Loop</h2><p>术语上我统一叫一次模型的输出为一次返回(response)<br>一个客户端输入和下次客户端输入前的模型输入叫一轮对话(turn)</p>
+<p><a target="_blank" rel="noopener" href="https://openai.com/zh-Hans-CN/index/unrolling-the-codex-agent-loop/">https://openai.com/zh-Hans-CN/index/unrolling-the-codex-agent-loop/</a><br><img src="/images/oai_Unrolling_the_Codex_agent_loop_Snapshot_1_desktop-light.svg" srcset="/img/loading.gif" lazyload alt="oai_Unrolling_the_Codex_agent_loop_Snapshot_1_desktop-light.svg"></p>
+<p>初始输入包含工具列表和提示词, 如果用户有编写 <code>AGENTS.md</code> 也会注入, 类似于给 agent 读的 <code>README.md</code> 包括一些规范等</p>
+<p>若不包含工具, 则后续输入不用拼接思考内容, 包含工具则需要. <a target="_blank" rel="noopener" href="https://api-docs.deepseek.com/zh-cn/guides/thinking_mode#%E5%A4%9A%E8%BD%AE%E5%AF%B9%E8%AF%9D%E6%8B%BC%E6%8E%A5">思考模式 | DeepSeek API Docs</a><br>返回有三种类型, 思考, 回答和工具<br>若没有工具则结束本轮对话, 有则客户端获取输入后再次输入</p>
+<h2 id="Context-Compact"><a href="#Context-Compact" class="headerlink" title="Context &amp; Compact"></a>Context &amp; Compact</h2><p>为通用目的训练的语言模型, 如果不给出范畴, 可能出现错位</p>
+<p>模型的上下文窗口存在限制<br>无论多强的模型在上下文过长时都会显著变笨<br>可以让助手在对话开头称呼用户名以检查上下文窗口是否爆炸</p>
+<p>注意到 $$Attention&#40;Q,K,V&#41;&#61;softmax &#40;&#92;frac&#123;QK^T&#125;&#123;&#92;sqrt &#123;d&#95;k&#125;&#125;&#41;V$$<br>$&#92;implies$ KV-cache</p>
+<blockquote>
+<p>在可能的情况下，我们通过向 <em>input</em> 追加一条<code>新</code>消息（而非修改之前的消息）来处理对话中发生的配置更改.</p>
+</blockquote>
+<h2 id="Rewind-History"><a href="#Rewind-History" class="headerlink" title="Rewind &amp; History"></a>Rewind &amp; History</h2><p>大部分的 agent 有回到之前的对话节点的功能<br>这使得历史是树状的而非线性的</p>
+<p>部分 agent 还可以同步还原被修改的文件<br>不过这其实是有限制的, 部分影响是不可逆的</p>
+<p>在经过失败的尝试后总结经验并回到失败前的上下文, 这样可以有效精简上下文</p>
+<h2 id="skill"><a href="#skill" class="headerlink" title="skill"></a>skill</h2><p>渐进式披露机制</p>
 <ol>
-<li>现在范式趋于稳定, 更新版本反而可能会遇到不兼容的问题</li>
-<li>自主可控, 安全</li>
-<li>对于此版本的cc, 网上有大量资料</li>
+<li>描述</li>
+<li>按需加载-&gt;指令</li>
+<li>按需加载-&gt;资源: reference script</li>
 </ol>
-<h1 id="opencode-1"><a href="#opencode-1" class="headerlink" title="opencode"></a>opencode</h1><p>以开源和美观著称的 AI cli 工具, 有著名的社区插件 oh-my-opencode, 通过主 agent 调度子 agent 以及一套完整的流程实现了长时间自主运行的能力, 但也有工作流过于冗杂带来的高消耗和混乱问题. </p>
+<p>文件结构</p>
+<figure class="highlight livescript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs livescript">.agent<span class="hljs-string">\skills\name</span><br>├──SKILL.md   元数据中包含name, description<br>├──references<span class="hljs-string">\</span><br>└──scripts<span class="hljs-string">\</span><br></code></pre></td></tr></table></figure>
+
+<h1 id="Harness-Engineering"><a href="#Harness-Engineering" class="headerlink" title="Harness Engineering"></a>Harness Engineering</h1><p>harness 本意指 挽具, 在这里指围绕模型搭建的外部框架</p>
+<h2 id="Security-Boundary"><a href="#Security-Boundary" class="headerlink" title="Security &amp; Boundary"></a>Security &amp; Boundary</h2><p>Sandbox 是从系统上对 agent 整体进行限制, 通常可以配置读, 写, 网络的范围, 比虚拟机轻量</p>
+<p>Permission 按照工具处理请求, 有时候会允许通过 permission 获取 Sandbox 之外的临时访问权限<br>目前 claude code 和 codex 有自动批准的功能, 独立评估模型会自动评估风险, 并允许低风险工具调用</p>
+<p>Git worktree 允许同一仓库同时拥有多个工作目录. 各工作目录拥有自己的文件状态、<code>HEAD</code> 和暂存区, 同时共享提交对象和大部分仓库元数据.<br>因此多个 agent 可以分别修改不同工作目录, 减少直接覆盖彼此文件的情况<br>但这同时也需要处理合并等版本管理的问题</p>
+<p>在任务的探索阶段, 可以先限制一个较小的权限 (Plan Mode, 只读), 执行时再增加权限</p>
+<h2 id="Goal-Human-in-the-Loop"><a href="#Goal-Human-in-the-Loop" class="headerlink" title="Goal &amp; Human in the Loop"></a>Goal &amp; Human in the Loop</h2><p>Goal 模式即设定一个外部的任务, 在一轮结束时若这个任务没被完成则继续这个任务,<br>现在厂家倾向于训练时让 AI 把每一轮当成一个 Goal</p>
+<p>但是这其实和人类反馈有 trade off<br>Human in the Loop 包含人类反馈<br>提问工具可以一定程度缓解, 即可以选择不中断轮次的情况下请求反馈</p>
+<h2 id="Muti-agents"><a href="#Muti-agents" class="headerlink" title="Muti-agents"></a>Muti-agents</h2><p>用户可以指派多个 agent (通常称为 session), 而每个 agent 又可以派生 subagent, 这些参与者间可以相互通信</p>
+<p>通信一般分为 steer 和 follow up, 前者会打断工具调用循环, 而后者会等到 turn 的结束</p>
+<p>派生的作用有二, 有任务上的分配,<br>即使上层有能力自己完成这样任务这也是有益的, 这能够将次要内容拆分出上下文, 让下层只返回结果和重要信息, 保持上层的上下文干净, 没有过多的细节<br>不过注意这样的委派不是无损的, 比如如果下层发现问题但与其被委派的任务无关可能会忽略问题<br>这样的情况在人委派 agent 的时候也可能存在, 比如用户让 agent 修 bug, 但是可能真正的原因是方向错了</p>
+<p>还有认知上的补充<br>包括所谓的判断用户的意图, 在刚刚那个例子中, 若 agent 判断出用户实际上是方向出错了可以提示用户<br>这两种实际上存在一定程度的 trade off, 严格遵循指令可能反而没有判断意图上的效果, 目前 gpt 系列的模型有这个问题</p>
+<h2 id="检索"><a href="#检索" class="headerlink" title="检索"></a>检索</h2><p>Retrieval-Augmented Generation<br>把知识分段（比如一段是一个小节文本、条目、FAQ）、每段生成向量（embeddings）, 这通常是每个 token 生成向量, 然后池化<br>把用户问题也做向量, 在知识库的向量中“相似性检索”，查找最相关的一小撮段落&#x2F;文档片段</p>
+<p>最近以来, 直接使用文本匹配的方法更为流行, 这个方法不用提前准备, 更为迅速<br>但是有些场景还是需要语义搜索, 比如数学</p>
+<p>lean search 在 RAG 的基础上加上 reranker 精排</p>
+<h2 id="CLI"><a href="#CLI" class="headerlink" title="CLI"></a>CLI</h2><table>
+<thead>
+<tr>
+<th>对象</th>
+<th>主要职责</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Terminal</td>
+<td>提供文本输入输出界面</td>
+</tr>
+<tr>
+<td>Shell, 如 PowerShell、Bash</td>
+<td>解析命令, 处理管道和重定向, 启动程序</td>
+</tr>
+<tr>
+<td>CLI 程序, 如 Git、ripgrep</td>
+<td>按命令行参数执行具体功能</td>
+</tr>
+<tr>
+<td>AI CLI, 如 Codex CLI、Pi</td>
+<td>以命令行形式提供 agent 交互入口</td>
+</tr>
+</tbody></table>
+<p>“Bash is all you need” 的精髓是 agent 本身也生活在终端中, 于是赋予终端能力除了赋予了常用终端命令的能力外也可以实现自我调用或者调用其他 agent<br>并且终端的命令天然可组合, 大部分命令在训练集也有出现</p>
+<h2 id="MCP"><a href="#MCP" class="headerlink" title="MCP"></a><a target="_blank" rel="noopener" href="https://github.com/modelcontextprotocol/servers">MCP</a></h2><p>Model Context Protocol servers标准化大语言模型（LLMs）与外部工具、数据源的集成方式<br>比传统api更灵活，通用的function call</p>
+<p>mcp 也更适合一些跨多端的工具, 比如调用一个服务器上的服务</p>
+<p>有时候因为需要提供的关于工具接口的信息更多且默认加载会更废 token，cli 或许更节约. </p>
+<p>LLM$&#92;xleftrightarrow&#123;host&#x2F;client&#125;$server$&#92;longleftrightarrow$Local&#x2F;remote service<br>[[MCPpractice]]</p>
+<p>sever示例, 可以使用AI生成server</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br></pre></td><td class="code"><pre><code class="hljs python"><span class="hljs-keyword">import</span> os<br><span class="hljs-keyword">from</span> mcp.server.fastmcp <span class="hljs-keyword">import</span> FastMCP<br><br>mcp = FastMCP(<span class="hljs-string">&quot;manage tasks&quot;</span>)<br>tasks_folder = os.environ.get(<span class="hljs-string">&quot;TASKS_FOLDER&quot;</span>, <span class="hljs-string">&quot;./Function&quot;</span>)<br>user = os.environ.get(<span class="hljs-string">&quot;USER_NAME&quot;</span>, <span class="hljs-string">&quot;采薇&quot;</span>)<br>assistant = os.environ.get(<span class="hljs-string">&quot;ASSISTANT_NAME&quot;</span>, <span class="hljs-string">&quot;山海&quot;</span>)<br><span class="hljs-meta">@mcp.tool()</span><br><span class="hljs-keyword">def</span> <span class="hljs-title function_">get_tasks</span>(<span class="hljs-params">role:<span class="hljs-built_in">str</span></span>):<br>    <span class="hljs-string">&quot;&quot;&quot;</span><br><span class="hljs-string">    Get the list of tasks for the user or assistant.</span><br><span class="hljs-string">    &quot;&quot;&quot;</span><br>    path = os.path.join(tasks_folder, <span class="hljs-built_in">globals</span>()[role] + <span class="hljs-string">&quot;.md&quot;</span>)<br>    <span class="hljs-keyword">with</span> <span class="hljs-built_in">open</span>(path, <span class="hljs-string">&quot;r&quot;</span>, encoding=<span class="hljs-string">&quot;utf-8&quot;</span>) <span class="hljs-keyword">as</span> file:<br>        <span class="hljs-keyword">return</span> file.read()<br>mcp.run()<br></code></pre></td></tr></table></figure>
+
+<p>配置文件</p>
+<figure class="highlight json"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs json"><span class="hljs-punctuation">&#123;</span><br>    <span class="hljs-attr">&quot;command&quot;</span> <span class="hljs-punctuation">:</span><span class="hljs-string">&quot;c:\\Users\\liuSu\\Projects\\MCPpractice\\env\\Scripts\\python.exe&quot;</span><span class="hljs-punctuation">,</span><br>    <span class="hljs-attr">&quot;args&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">&quot;C:\\Users\\liuSu\\Projects\\MCPpractice\\tasks.py&quot;</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span><br>    <span class="hljs-attr">&quot;env&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">&#123;</span><br>        <span class="hljs-attr">&quot;TASKS_FOLDER&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;C:\\Users\\liuSu\\iCloudDrive\\iCloud~md~obsidian\\Note\\Function&quot;</span><span class="hljs-punctuation">,</span><br>        <span class="hljs-attr">&quot;USER_NAME&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;采薇&quot;</span><span class="hljs-punctuation">,</span><br>        <span class="hljs-attr">&quot;ASSISTANT_NAME&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;山海&quot;</span><br>    <span class="hljs-punctuation">&#125;</span><br><span class="hljs-punctuation">&#125;</span><br></code></pre></td></tr></table></figure>
+
+<h2 id="Hook"><a href="#Hook" class="headerlink" title="Hook"></a>Hook</h2><p>用户可以在 agent 适当阶段加入额外的处理, 以达到类似插件的效果<br>实际上除了最核心的 agent loop, 其余都可以通过这样的方式实现, 比如 pi agent</p>
+<table>
+<thead>
+<tr>
+<th>事件</th>
+<th>触发时机与用途</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>before_agent_start</code></td>
+<td>一次运行开始前, 注入消息或修改系统提示</td>
+</tr>
+<tr>
+<td><code>context</code></td>
+<td>每次模型调用前, 调整送入模型的消息</td>
+</tr>
+<tr>
+<td><code>tool_call</code></td>
+<td>工具执行前, 检查、修改参数或阻止调用</td>
+</tr>
+<tr>
+<td><code>tool_result</code></td>
+<td>工具执行后, 调整返回内容</td>
+</tr>
+<tr>
+<td><code>agent_before_settle</code></td>
+<td>即将结束自动运行时, 可补充消息并请求继续</td>
+</tr>
+<tr>
+<td><code>agent_settled</code></td>
+<td>自动运行已经结束, 用于通知或更新状态</td>
+</tr>
+</tbody></table>
+<h1 id="主流-agent"><a href="#主流-agent" class="headerlink" title="主流 agent"></a>主流 agent</h1><h2 id="Claude-code"><a href="#Claude-code" class="headerlink" title="Claude code"></a>Claude code</h2><p>[[Anthropic]] 是一家有宗教氛围的公司, 其先后提出 [[MCP]], [[AI#skill]] 等工具使用规范, 并发布 Claude code 这一 CLI(command line interface, 命令行交互), 并形成了具有相当规模的生态系统.<br><a target="_blank" rel="noopener" href="https://github.com/shareAI-lab/learn-claude-code">shareAI-lab&#x2F;learn-claude-code: Bash is all you need - A nano Claude Code–like agent, built from 0 to 1</a> 该项目对于理解其原理有极大帮助. </p>
+<p>尽管本身技术并不复杂, 且有众多同类的<a href="/%E5%BC%80%E6%BA%90/" title="开源">开源</a>项目, 如 codex, gemini cli, [[opencode]], 但 Claude code 从未真正开源, 且该公司一定程度上站在开源者的对立面. 在2026年3月31日, 因为 npm 打包时泄露 source map, 源代码被逆向在 [[github]] 传播, 但该公司以 [[DMCA]] 为由下架了大量开源项目. </p>
+<h2 id="opencode-1"><a href="#opencode-1" class="headerlink" title="opencode"></a>opencode</h2><p>以开源和美观著称的 AI cli 工具, 有著名的社区插件 oh-my-opencode, 通过主 agent 调度子 agent 以及一套完整的流程实现了长时间自主运行的能力, 但也有工作流过于冗杂带来的高消耗和混乱问题. </p>
 <p>由于 AI 工具的发展, 众多开发者提出 issue 和 pull request, 远超出项目组的审查能力, 导致诸如 todo read 工具被无通知地禁用的问题, 实际上阻碍了这个项目的发展.</p>
-<h1 id="history"><a href="#history" class="headerlink" title="history"></a>history</h1><h2 id="0"><a href="#0" class="headerlink" title="0."></a>0.</h2><p>2025年开始各个AI大多实现了工具调用, 但一开始流程还不完善, 同时仍然有用 JASON schema, AI + IDE 的. 在这一时期我做了一些 agentic 的项目, <a target="_blank" rel="noopener" href="https://github.com/shun-dong/obsidian-assistant-shanhai9000">shun-dong&#x2F;obsidian-assistant-shanhai9000</a>, <a target="_blank" rel="noopener" href="https://github.com/shun-dong/Robust_Prover">shun-dong&#x2F;Robust_Prover</a>, 但其能力完全被现在通用的 cli 工具涵盖.<br>而后 AI CLI 兴起, 模型专门优化, 使得这一方式成为主流.</p>
-<h2 id="1"><a href="#1" class="headerlink" title="1."></a>1.</h2><p>雨循环35期间对 AI CLI 工具的探索，以 opencode 为主。</p>
+<h2 id="Pi"><a href="#Pi" class="headerlink" title="Pi"></a>Pi</h2><h2 id="Codex"><a href="#Codex" class="headerlink" title="Codex"></a>Codex</h2><h2 id="Deepseek-Herness"><a href="#Deepseek-Herness" class="headerlink" title="Deepseek Herness"></a>Deepseek Herness</h2><h1 id="Source"><a href="#Source" class="headerlink" title="Source"></a>Source</h1><p>This note refers to <a target="_blank" rel="noopener" href="https://www.xiaogenban1993.com/blog/26.02/vibe_coding_tools">26.02 | vibe_coding_tools</a></p>
+<p>2025年开始各个AI大多实现了工具调用, 但一开始流程还不完善, 同时仍然有用 JASON schema, AI + IDE 的. 在这一时期我做了一些 agentic 的项目, <a target="_blank" rel="noopener" href="https://github.com/shun-dong/obsidian-assistant-shanhai9000">shun-dong&#x2F;obsidian-assistant-shanhai9000</a>, <a target="_blank" rel="noopener" href="https://github.com/shun-dong/Robust_Prover">shun-dong&#x2F;Robust_Prover</a>, 但其能力完全被现在通用的 cli 工具涵盖.<br>而后 AI CLI 兴起, 模型专门优化, 使得这一方式成为主流.</p>
+<p>雨循环35期间对 AI CLI 工具的探索，以 opencode 为主。</p>
 <p><strong>已完成：</strong></p>
 <ul>
 <li><input checked="" disabled="" type="checkbox"> 学习docker并创建隔离环境用于ai开发 🔼 ✅ 2026-03-01</li>
@@ -435,9 +527,13 @@
 <li><input checked="" disabled="" type="checkbox"> 上下文窗口爆了，我回滚了一下版本，检查一下这个版本的工作流有没有被篡改，readme有没有泄露个人信息 ✅ 2026-02-16</li>
 </ul>
 <p><strong>经验：</strong><br>说实话现在还是得看着ai，因为不知道什么时候上下文窗口超了。有没有解决方法 &#x2F; 叫名字。并且AI改了什么还是要大概看一下 &#x2F; 让AI复述需求，详述更改</p>
-<p>而后转向 claude code，并在源码泄露后基于其构建了 [[fcode]]。</p>
-<h1 id="reference-26-02-vibe-coding-tools"><a href="#reference-26-02-vibe-coding-tools" class="headerlink" title="reference 26.02 | vibe_coding_tools"></a>reference <a target="_blank" rel="noopener" href="https://www.xiaogenban1993.com/blog/26.02/vibe_coding_tools">26.02 | vibe_coding_tools</a></h1><hr>
-<p>[[Sisyphus+]]</p>
+<p><a target="_blank" rel="noopener" href="https://github.com/paoloanzn">paoloanzn (Paolo Anzani)</a> 在2026年3月31日泄露的源码的基础上打开了一些测试功能并禁用了该公司的审查, 我在此基础上打开了 - [ ] -mode 的功能并微调, 最终呈现为 [[fcode]].</p>
+<ol>
+<li>现在范式趋于稳定, 更新版本反而可能会遇到不兼容的问题</li>
+<li>自主可控, 安全</li>
+<li>对于此版本的cc, 网上有大量资料</li>
+</ol>
+<p>See more in [[Sisyphus+]]</p>
 
                 
               </div>
@@ -474,7 +570,7 @@
       
         <div class="license-meta-item license-meta-date">
           <div>更新于</div>
-          <div>2026年6月17日</div>
+          <div>2026年11月22日</div>
         </div>
       
       

@@ -1,0 +1,800 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-CN" data-default-color-scheme=auto>
+
+
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel="apple-touch-icon" sizes="76x76" href="/img/only.ico">
+  <link rel="icon" href="/img/only.ico">
+  
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+  <meta name="theme-color" content="#2f4154">
+  <meta name="author" content="采薇">
+  <meta name="keywords" content="">
+  
+    <meta name="description" content="AbsoluteAn absolute is a (hyper)quadratic form. Cayley-Klein geometry uses an absolute to define projective measurements of lengths and angles. It construction isometries by invariant projective trans">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cayley-Klein_Geometry">
+<meta property="og:url" content="http://kaelvio.com/Cayley-Klein_Geometry/index.html">
+<meta property="og:site_name" content="采薇的博客">
+<meta property="og:description" content="AbsoluteAn absolute is a (hyper)quadratic form. Cayley-Klein geometry uses an absolute to define projective measurements of lengths and angles. It construction isometries by invariant projective trans">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-10-27T16:02:22.943Z">
+<meta property="article:modified_time" content="2026-11-06T07:34:17.151Z">
+<meta property="article:author" content="采薇">
+<meta name="twitter:card" content="summary_large_image">
+  
+  
+  
+  <title>Cayley-Klein_Geometry - 采薇的博客</title>
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
+
+
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/github-markdown-css/4.0.0/github-markdown.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/hint.css/2.7.0/hint.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.css" />
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1749284_5i9bdhy70f8.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1736178_k526ubmyhba.css">
+
+
+<link  rel="stylesheet" href="/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="/css/highlight-dark.css" />
+  
+
+
+
+
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    Fluid.ctx = Object.assign({}, Fluid.ctx)
+    var CONFIG = {"hostname":"kaelvio.com","root":"/","version":"1.9.8","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+
+    if (CONFIG.web_analytics.follow_dnt) {
+      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
+    }
+  </script>
+  <script  src="/js/utils.js" ></script>
+  <script  src="/js/color-schema.js" ></script>
+  
+
+
+  
+<meta name="generator" content="Hexo 7.3.0"></head>
+
+
+<body>
+  
+
+  <header>
+    
+
+<div class="header-inner" style="height: 70vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <strong>采薇的博客</strong>
+    </a>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
+
+    <!-- Collapsible content -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/" target="_self">
+                <i class="iconfont icon-home-fill"></i>
+                <span>主页Home</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/archives/" target="_self">
+                <i class="iconfont icon-archive-fill"></i>
+                <span>归档Archive</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/playground/" target="_self">
+                <i class="iconfont icon-exp-fill"></i>
+                <span>演示playground</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/artwork/" target="_self">
+                <i class="iconfont icon-brush"></i>
+                <span>画廊artwork</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/about/" target="_self">
+                <i class="iconfont icon-user-fill"></i>
+                <span>关于采薇Kaelvio</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/links/" target="_self">
+                <i class="iconfont icon-link-fill"></i>
+                <span>友链links</span>
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  
+
+<div id="banner" class="banner" parallax=true
+     style="background: url('/img/default.png') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle" data-typed-text="Cayley-Klein_Geometry"></span>
+          
+        </div>
+
+        
+          
+  <div class="mt-3">
+    
+    
+      <span class="post-meta">
+        <i class="iconfont icon-date-fill" aria-hidden="true"></i>
+        <time datetime="2026-10-28 00:02" pubdate>
+          2026年10月28日 凌晨
+        </time>
+      </span>
+    
+  </div>
+
+  <div class="mt-1">
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-chart"></i>
+        
+          1.7k 字
+        
+      </span>
+    
+
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-clock-fill"></i>
+        
+        
+        
+          14 分钟
+        
+      </span>
+    
+
+    
+    
+  </div>
+
+
+        
+      </div>
+
+      
+    </div>
+  </div>
+</div>
+
+</div>
+
+  </header>
+
+  <main>
+    
+      
+
+<div class="container-fluid nopadding-x">
+  <div class="row nomargin-x">
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+
+    </div>
+
+    <div class="col-lg-8 nopadding-x-md">
+      <div class="container nopadding-x-md" id="board-ctn">
+        <div id="board">
+          <article class="post-content mx-auto">
+            <h1 id="seo-header">Cayley-Klein_Geometry</h1>
+            
+              <p id="updated-time" class="note note-info" style="">
+                
+                  
+                    本文最后更新于 2026年11月6日 下午
+                  
+                
+              </p>
+            
+            
+              <div class="markdown-body">
+                
+                <h2 id="Absolute"><a href="#Absolute" class="headerlink" title="Absolute"></a>Absolute</h2><p>An <strong>absolute</strong> is a (hyper)quadratic form. Cayley-Klein geometry uses an absolute to define projective measurements of lengths and angles. It construction isometries by invariant projective transformation of the absolute. </p>
+<h2 id="Length"><a href="#Length" class="headerlink" title="Length"></a>Length</h2><p>On an oriented interval, invariance under the connected absolute-preserving group makes signed length a function of the cross-ratio. Additivity and continuity give $f&#40;st&#41;&#61;f&#40;s&#41;&#43;f&#40;t&#41;$, hence<br>$$&#10;&#92;ell&#40;P,Q&#41;&#61;k&#92;,&#92;operatorname&#123;Log&#125;&#92;chi&#40;P,Q;&#92;xi,&#92;eta&#41;.&#10;$$</p>
+<p>^eq-ck-log-measurement</p>
+<p>The logarithm is local or taken on a covering space. Swapping $&#92;xi,&#92;eta$ inverts $&#92;chi$ and reverses signed length. Ordinary distances require a real domain and, in the elliptic case, the shortest arc.</p>
+<p>The constant $k$ selects a length scale and makes the logarithm real-valued after multiplication. With the endpoint orders used below, scale $R&#62;0$ corresponds to $k&#61;R&#x2F;&#40;2i&#41;$ in elliptic geometry and $k&#61;R&#x2F;2$ in hyperbolic geometry.</p>
+<h2 id="Angles-and-Orthogonality"><a href="#Angles-and-Orthogonality" class="headerlink" title="Angles and Orthogonality"></a>Angles and Orthogonality</h2><p>Let $r,s$ meet at an actual point $P$. The two complex isotropic lines $u,v&#92;in&#92;left&#60; r,s &#92;right&#62;$ through $P$ are the tangent lines from $P$ to the absolute. In the pencil of lines through $P$, with a suitable order of $u,v$:<br>$$&#10;&#92;angle&#40;r,s&#41;&#92;equiv&#10;&#92;frac1&#123;2i&#125;&#92;operatorname&#123;Log&#125;&#92;chi&#40;r,s;u,v&#41;&#92;pmod&#92;pi,&#10;&#92;qquad&#10;r&#92;perp s&#92; &#92;Longleftrightarrow&#92; &#92;chi&#40;r,s;u,v&#41;&#61;&#45;1.&#10;$$</p>
+<p>^eq-ck-angle</p>
+<p>Equivalently, if<br>$$&#10;r&#61;&#92;mathbb P&#92;langle p,a&#92;rangle,&#92;qquad&#10;s&#61;&#92;mathbb P&#92;langle p,b&#92;rangle,&#92;qquad a,b&#92;in p^&#92;perp,&#10;$$<br>then $r&#92;perp s$ exactly when $B&#40;a,b&#41;&#61;0$. In the projective plane, this is conjugacy of the lines under the absolute polarity.</p>
+<h2 id="Elliptic-Geometry"><a href="#Elliptic-Geometry" class="headerlink" title="Elliptic Geometry"></a>Elliptic Geometry</h2><p>Assume $B$ is positive definite. The absolute has no real points; the actual space is all of $&#92;mathbb P&#40;V&#41;$.</p>
+<blockquote>
+<p>[!proposition]<br>The elliptic distance of scale $R$ is<br>$$&#10;d&#95;&#123;&#92;mathrm&#123;ell&#125;&#125;&#40;&#91;p&#93;,&#91;q&#93;&#41;&#10;&#61;R&#92;arccos&#92;frac&#123;|B&#40;p,q&#41;|&#125;&#10;&#123;&#92;sqrt&#123;B&#40;p,p&#41;B&#40;q,q&#41;&#125;&#125;.&#10;$$<br>Its values lie in $&#91;0,&#92;pi R&#x2F;2&#93;$.</p>
+</blockquote>
+<p>^prop-ck-elliptic-distance</p>
+<p>$Proof.$ Choose unit representatives with $B&#40;p,q&#41;&#92;ge0$, and write<br>$$&#10;q&#61;&#92;cos&#92;theta&#92;,p&#43;&#92;sin&#92;theta&#92;,e,&#92;qquad&#10;B&#40;p,e&#41;&#61;0,&#92;quad B&#40;e,e&#41;&#61;1,&#92;quad 0&#92;le&#92;theta&#92;le&#92;pi&#x2F;2.&#10;$$<br>In the coordinate $z&#92;mapsto&#91;p&#43;ze&#93;$, the points $P,Q$ have coordinates $0,&#92;tan&#92;theta$, and the absolute points are $&#45;i,i$. Therefore<br>$$&#10;&#92;chi&#40;0,&#92;tan&#92;theta;&#45;i,i&#41;&#10;&#61;&#92;frac&#123;1&#43;i&#92;tan&#92;theta&#125;&#123;1&#45;i&#92;tan&#92;theta&#125;&#10;&#61;e^&#123;2i&#92;theta&#125;.&#10;$$<br>The choice $k&#61;R&#x2F;&#40;2i&#41;$ gives length $R&#92;theta$. The absolute value in the formula accounts for the identification of opposite unit vectors. Endpoint cases follow by limits.</p>
+<p>$&#92;blacksquare$</p>
+<h2 id="Hyperbolic-Geometry"><a href="#Hyperbolic-Geometry" class="headerlink" title="Hyperbolic Geometry"></a>Hyperbolic Geometry</h2><p>Take<br>$$&#10;B&#40;x,y&#41;&#61;x&#95;0y&#95;0&#45;&#92;sum&#95;&#123;j&#61;1&#125;^n x&#95;jy&#95;j.&#10;$$<br>The domain $B&#40;x,x&#41;&#62;0$ is the Klein ball $&#92;|x&#92;|&#60;1$ in the chart $&#91;1:x&#93;$. Use representatives on the same sheet, $p&#95;0,q&#95;0&#62;0$.</p>
+<blockquote>
+<p>[!proposition]<br>The hyperbolic distance of scale $R$ is<br>$$&#10;d&#95;&#123;&#92;mathrm&#123;hyp&#125;&#125;&#40;&#91;p&#93;,&#91;q&#93;&#41;&#10;&#61;R&#92;operatorname&#123;arcosh&#125;&#10;&#92;frac&#123;B&#40;p,q&#41;&#125;&#123;&#92;sqrt&#123;B&#40;p,p&#41;B&#40;q,q&#41;&#125;&#125;.&#10;$$</p>
+</blockquote>
+<p>^prop-ck-hyperbolic-distance</p>
+<p>$Proof.$ Normalize $B&#40;p,p&#41;&#61;B&#40;q,q&#41;&#61;1$ and write<br>$$&#10;q&#61;&#92;cosh s&#92;,p&#43;&#92;sinh s&#92;,e,&#92;qquad&#10;B&#40;p,e&#41;&#61;0,&#92;quad B&#40;e,e&#41;&#61;&#45;1,&#92;quad s&#92;ge0.&#10;$$<br>The coordinate $z&#92;mapsto&#91;p&#43;ze&#93;$ gives $P&#61;0$, $Q&#61;&#92;tanh s$, and absolute endpoints $1,&#45;1$.<br>$$&#10;&#92;chi&#40;0,&#92;tanh s;1,&#45;1&#41;&#10;&#61;&#92;frac&#123;1&#43;&#92;tanh s&#125;&#123;1&#45;&#92;tanh s&#125;&#61;e^&#123;2s&#125;.&#10;$$<br>Taking $k&#61;R&#x2F;2$ gives $d&#61;Rs$. Equivalently, for either ordering of the two endpoints,<br>$$&#10;d&#95;&#123;&#92;mathrm&#123;hyp&#125;&#125;&#40;P,Q&#41;&#10;&#61;&#92;frac R2&#92;left|&#92;log&#92;chi&#40;P,Q;&#92;xi,&#92;eta&#41;&#92;right|.&#10;$$</p>
+<p>$&#92;blacksquare$</p>
+<p>Absolute boundary points are at infinite hyperbolic distance.</p>
+<h2 id="Euclidean-Geometry-as-a-Rescaled-Limit"><a href="#Euclidean-Geometry-as-a-Rescaled-Limit" class="headerlink" title="Euclidean Geometry as a Rescaled Limit"></a>Euclidean Geometry as a Rescaled Limit</h2><p>Set<br>$$&#10;B&#95;&#92;varepsilon&#40;&#40;x&#95;0,x&#41;,&#40;y&#95;0,y&#41;&#41;&#10;&#61;x&#95;0y&#95;0&#43;&#92;varepsilon&#92;,x&#92;cdot y.&#10;$$<br>For fixed affine points $&#91;1:x&#93;,&#91;1:y&#93;$, put<br>$$&#10;C&#95;&#92;varepsilon&#10;&#61;&#92;frac&#123;1&#43;&#92;varepsilon x&#92;cdot y&#125;&#10;&#123;&#92;sqrt&#123;&#40;1&#43;&#92;varepsilon&#92;|x&#92;|^2&#41;&#40;1&#43;&#92;varepsilon&#92;|y&#92;|^2&#41;&#125;&#125;.&#10;$$</p>
+<blockquote>
+<p>[!proposition]<br>For sufficiently small nonzero $&#92;varepsilon$, choose scale $R&#95;&#92;varepsilon&#61;|&#92;varepsilon|^&#123;&#45;1&#x2F;2&#125;$. Then<br>$$&#10;d&#95;&#92;varepsilon&#40;x,y&#41;&#61;&#10;&#92;begin&#123;cases&#125;&#10;&#92;varepsilon^&#123;&#45;1&#x2F;2&#125;&#92;arccos C&#95;&#92;varepsilon,&#38;&#92;varepsilon&#62;0,&#92;&#92;&#10;&#40;&#45;&#92;varepsilon&#41;^&#123;&#45;1&#x2F;2&#125;&#92;operatorname&#123;arcosh&#125;C&#95;&#92;varepsilon,&#38;&#92;varepsilon&#60;0&#10;&#92;end&#123;cases&#125;&#10;&#92;quad&#92;longrightarrow&#92;quad &#92;|x&#45;y&#92;|.&#10;$$</p>
+</blockquote>
+<p>^prop-ck-euclidean-limit</p>
+<p>$Proof.$ Expanding at $&#92;varepsilon&#61;0$ gives<br>$$&#10;C&#95;&#92;varepsilon&#10;&#61;1&#45;&#92;frac&#123;&#92;varepsilon&#125;&#123;2&#125;&#92;|x&#45;y&#92;|^2&#43;O&#40;&#92;varepsilon^2&#41;.&#10;$$<br>Use $&#92;arccos&#40;1&#45;t&#41;&#92;sim&#92;sqrt&#123;2t&#125;$ and $&#92;operatorname&#123;arcosh&#125;&#40;1&#43;t&#41;&#92;sim&#92;sqrt&#123;2t&#125;$ as $t&#92;downarrow0$. Coincident points have distance zero throughout.</p>
+<p>$&#92;blacksquare$</p>
+<p>In the logarithmic formula, the corresponding coefficients are<br>$$&#10;k&#95;&#92;varepsilon&#61;&#10;&#92;begin&#123;cases&#125;&#10;&#92;dfrac1&#123;2i&#92;sqrt&#123;&#92;varepsilon&#125;&#125;,&#38;&#92;varepsilon&#62;0,&#92;&#92;&#91;4pt&#93;&#10;&#92;dfrac1&#123;2&#92;sqrt&#123;&#45;&#92;varepsilon&#125;&#125;,&#38;&#92;varepsilon&#60;0.&#10;&#92;end&#123;cases&#125;&#10;$$</p>
+<p>^eq-ck-euclidean-log-scale</p>
+<p>The limiting form $x&#95;0^2$ alone gives coincident absolute endpoints and $&#92;chi&#61;1$.</p>
+<blockquote>
+<p>[!definition] Euclidean Absolute<br>The Euclidean absolute retains the direction quadric:<br>$$&#10;Q&#95;0:&#92; x&#95;0^2&#61;0,&#92;qquad&#10;H&#95;&#92;infty:&#92; x&#95;0&#61;0,&#92;qquad&#10;Q&#95;&#92;infty:&#92; x&#95;1^2&#43;&#92;cdots&#43;x&#95;n^2&#61;0&#10;&#92;quad&#92;text&#123;in &#125;H&#95;&#92;infty.&#10;$$</p>
+</blockquote>
+<p>^def-ck-euclidean-absolute</p>
+<p>Indeed, for every $&#92;varepsilon&#92;ne0$, $&#92;mathcal Q&#95;&#92;varepsilon&#92;cap H&#95;&#92;infty&#61;Q&#95;&#92;infty$: restricting the equation to $H&#95;&#92;infty$ and cancelling $&#92;varepsilon$ preserves data lost by direct substitution $&#92;varepsilon&#61;0$.</p>
+<p>For finite points, $&#40;1,x&#41;&#45;&#40;1,y&#41;&#61;&#40;0,x&#45;y&#41;$ lies in the direction space, whose quadratic form gives $&#92;|x&#45;y&#92;|^2$. Two affine lines, including skew lines, have orthogonal directions exactly when their points at infinity are conjugate with respect to $Q&#95;&#92;infty$. For $n&#61;2$, $Q&#95;&#92;infty$ consists of the circular points $&#91;0:1:i&#93;$ and $&#91;0:1:&#45;i&#93;$.</p>
+<h2 id="General-Absolutes"><a href="#General-Absolutes" class="headerlink" title="General Absolutes"></a>General Absolutes</h2><p>Other nondegenerate signatures lead to further Cayley-Klein geometries after selecting actual point and line domains. Degeneracy requires additional quadratic data on successive radicals.[^BC24]</p>
+<blockquote>
+<p>[!definition] General Absolute<br>Choose a flag<br>$$&#10;V&#61;V&#95;0&#92;supsetneq V&#95;1&#92;supsetneq&#92;cdots&#92;supsetneq V&#95;m&#92;supsetneq V&#95;&#123;m&#43;1&#125;&#61;0&#10;$$<br>and, on each $V&#95;i$, a symmetric form $B&#95;i$ with $&#92;operatorname&#123;rad&#125;B&#95;i&#61;V&#95;&#123;i&#43;1&#125;$. Put $q&#95;i&#40;x&#41;&#61;B&#95;i&#40;x,x&#41;$, $Q&#95;i&#61;&#92;&#123;q&#95;i&#61;0&#92;&#125;&#92;subset&#92;mathbb P&#40;V&#95;i&#41;$, and $T&#95;i&#61;&#92;mathbb P&#40;V&#95;&#123;i&#43;1&#125;&#41;$. These data form<br>$$&#10;&#92;Omega:&#92;quad Q&#95;0&#92;supset T&#95;0&#92;supset Q&#95;1&#92;supset T&#95;1&#92;supset&#92;cdots&#92;supset Q&#95;m.&#10;$$<br>The quadratic forms are retained up to nonzero scale, even when their real zero sets are empty.</p>
+</blockquote>
+<p>^def-ck-general-absolute</p>
+<p>The restriction of $q&#95;i$ to $V&#95;&#123;i&#43;1&#125;$ is zero. The next form $q&#95;&#123;i&#43;1&#125;$ is extra data specifying geometry in directions invisible to $q&#95;i$; it is not determined by $Q&#95;i$.</p>
+<p>To realize the flag by a degeneration, choose $V&#95;i&#61;E&#95;i&#92;oplus V&#95;&#123;i&#43;1&#125;$ and let $b&#95;i&#61;B&#95;i|&#95;&#123;E&#95;i&#125;$, which is nondegenerate. The block family<br>$$&#10;q&#95;&#92;varepsilon&#40;v&#95;0&#43;&#92;cdots&#43;v&#95;m&#41;&#10;&#61;&#92;sum&#95;&#123;i&#61;0&#125;^m&#92;varepsilon^i b&#95;i&#40;v&#95;i,v&#95;i&#41;,&#10;&#92;qquad v&#95;i&#92;in E&#95;i,&#10;$$<br>is nondegenerate for $&#92;varepsilon&#92;ne0$, and<br>$$&#10;&#92;left.&#92;varepsilon^&#123;&#45;i&#125;q&#95;&#92;varepsilon&#92;right|&#95;&#123;V&#95;i&#125;&#10;&#92;longrightarrow q&#95;i.&#10;$$</p>
+<p>^eq-ck-flag-degeneration</p>
+<p>Thus successive $Q&#95;i$ are the limits of restrictions after cancelling their common powers of $&#92;varepsilon$. The final quadric $Q&#95;0$ alone does not recover the family or its higher layers.</p>
+<p>On each level, distinct absolute endpoints give logarithmic measurements as in [[#^eq-ck-log-measurement]]. On an admissible parabolic line, choose the sign and representatives so that $B&#95;i&#40;x,x&#41;&#61;B&#95;i&#40;y,y&#41;&#61;B&#95;i&#40;x,y&#41;&#61;1$ and $x&#45;y&#92;in V&#95;&#123;i&#43;1&#125;$; the next form supplies the measurement $&#92;sqrt&#123;|B&#95;&#123;i&#43;1&#125;&#40;x&#45;y,x&#45;y&#41;|&#125;$. Measurements on pencils of subspaces similarly define angles.</p>
+<p>For example, the same first form $q&#95;0&#61;x&#95;0^2$ can be completed by $q&#95;1&#61;&#92;sum x&#95;j^2$ for Euclidean geometry, or by an indefinite $q&#95;1$ for a pseudo-Euclidean geometry. If $q&#95;1$ is also degenerate, further levels are needed. In general, the resulting measurements may be restricted, complex, or zero between distinct points; they need not define a metric in the usual sense.</p>
+<p>Projectivities preserving the whole absolute are similarities. In Euclidean geometry they may rescale lengths; isometries are those that also preserve the chosen length scale.</p>
+<h2 id="Source"><a href="#Source" class="headerlink" title="Source"></a>Source</h2><p>The elliptic, hyperbolic, and Euclidean constructions  follow Chapter 13 of <em>Lectures on Geometry</em>.[^BC24]</p>
+<p>[^BC24]: Lucian Bădescu and Ettore Carletti, <em>Lectures on Geometry</em>, UNITEXT 158, Springer, 2024, Chapter 13, pp. 451-483; especially §§13.2, 13.3.4, and 13.4. <a target="_blank" rel="noopener" href="https://doi.org/10.1007/978-3-031-51414-2_13">DOI</a>.</p>
+
+                
+              </div>
+            
+            <hr/>
+            <div>
+              <div class="post-metas my-3">
+  
+  
+</div>
+
+
+              
+  
+
+  <div class="license-box my-3">
+    <div class="license-title">
+      <div>Cayley-Klein_Geometry</div>
+      <div>http://kaelvio.com/Cayley-Klein_Geometry/</div>
+    </div>
+    <div class="license-meta">
+      
+        <div class="license-meta-item">
+          <div>作者</div>
+          <div>采薇</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>发布于</div>
+          <div>2026年10月28日</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>更新于</div>
+          <div>2026年11月6日</div>
+        </div>
+      
+      
+        <div class="license-meta-item">
+          <div>许可协议</div>
+          <div>
+            
+              
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="BY - 署名">
+                    <i class="iconfont icon-cc-by"></i>
+                  </span>
+                </a>
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="NC - 非商业性使用">
+                    <i class="iconfont icon-cc-nc"></i>
+                  </span>
+                </a>
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="SA - 相同方式共享">
+                    <i class="iconfont icon-cc-sa"></i>
+                  </span>
+                </a>
+              
+            
+          </div>
+        </div>
+      
+    </div>
+    <div class="license-icon iconfont"></div>
+  </div>
+
+
+
+              
+                <div class="post-prevnext my-3">
+                  <article class="post-prev col-6">
+                    
+                    
+                      <a href="/fu_language/" title="fu_language">
+                        <i class="iconfont icon-arrowleft"></i>
+                        <span class="hidden-mobile">fu_language</span>
+                        <span class="visible-mobile">上一篇</span>
+                      </a>
+                    
+                  </article>
+                  <article class="post-next col-6">
+                    
+                    
+                      <a href="/%E9%BD%90%E6%B3%BD%E5%85%8B/" title="齐泽克">
+                        <span class="hidden-mobile">齐泽克</span>
+                        <span class="visible-mobile">下一篇</span>
+                        <i class="iconfont icon-arrowright"></i>
+                      </a>
+                    
+                  </article>
+                </div>
+              
+            </div>
+
+            
+  
+  
+    <article id="comments" lazyload>
+      
+  <div id="gitalk-container"></div>
+  <script type="text/javascript">
+    Fluid.utils.loadComments('#gitalk-container', function() {
+      Fluid.utils.createCssLink('/css/gitalk.css')
+      Fluid.utils.createScript('https://lib.baomitu.com/gitalk/1.8.0/gitalk.min.js', function() {
+        var options = Object.assign(
+          {"clientID":"Ov23li7OaD73tEtrAJvi","clientSecret":"b8a7c9f9755ceb7cc4c3dacc74317693425e1ca8","repo":"blog_comments","owner":"shun-dong","admin":["Kaelvio"],"language":"zh-CN","labels":["Gitalk"],"perPage":10,"pagerDirection":"last","distractionFreeMode":false,"createIssueManually":false,"proxy":"https://cors-anywhere.azm.workers.dev/https://github.com/login/oauth/access_token"},
+          {
+            id: 'dc50eb573ea8ae8c1a0841bcfdd68f22'
+          }
+        )
+        var gitalk = new Gitalk(options);
+        gitalk.render('gitalk-container');
+      });
+    });
+  </script>
+  <noscript>Please enable JavaScript to view the comments</noscript>
+
+
+    </article>
+  
+
+
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+  <aside class="sidebar" style="margin-left: -1rem">
+    <div id="toc">
+  <p class="toc-header">
+    <i class="iconfont icon-list"></i>
+    <span>目录</span>
+  </p>
+  <div class="toc-body" id="toc-body"></div>
+</div>
+
+
+
+  </aside>
+
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+  
+  
+
+
+
+
+
+
+
+
+
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+       <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a> <i class="iconfont icon-love"></i> <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a> 
+    </div>
+  
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/js/events.js" ></script>
+<script  src="/js/plugins.js" ></script>
+
+
+  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
+  <script>
+    (function (window, document) {
+      var typing = Fluid.plugins.typing;
+      var subtitle = document.getElementById('subtitle');
+      if (!subtitle || !typing) {
+        return;
+      }
+      var text = subtitle.getAttribute('data-typed-text');
+      
+        typing(text);
+      
+    })(window, document);
+  </script>
+
+
+
+
+  
+    <script  src="/js/img-lazyload.js" ></script>
+  
+
+
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/tocbot/4.20.1/tocbot.min.js', function() {
+    var toc = jQuery('#toc');
+    if (toc.length === 0 || !window.tocbot) { return; }
+    var boardCtn = jQuery('#board-ctn');
+    var boardTop = boardCtn.offset().top;
+
+    window.tocbot.init(Object.assign({
+      tocSelector     : '#toc-body',
+      contentSelector : '.markdown-body',
+      linkClass       : 'tocbot-link',
+      activeLinkClass : 'tocbot-active-link',
+      listClass       : 'tocbot-list',
+      isCollapsedClass: 'tocbot-is-collapsed',
+      collapsibleClass: 'tocbot-is-collapsible',
+      scrollSmooth    : true,
+      includeTitleTags: true,
+      headingsOffset  : -boardTop,
+    }, CONFIG.toc));
+    if (toc.find('.toc-list-item').length > 0) {
+      toc.css('visibility', 'visible');
+    }
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('tocbot' in window) {
+        tocbot.refresh();
+        var toc = jQuery('#toc');
+        if (toc.length === 0 || !tocbot) {
+          return;
+        }
+        if (toc.find('.toc-list-item').length > 0) {
+          toc.css('visibility', 'visible');
+        }
+      }
+    });
+  });
+</script>
+
+
+  <script src=https://lib.baomitu.com/clipboard.js/2.0.11/clipboard.min.js></script>
+
+  <script>Fluid.plugins.codeWidget();</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/anchor-js/5.0.0/anchor.min.js', function() {
+    window.anchors.options = {
+      placement: CONFIG.anchorjs.placement,
+      visible  : CONFIG.anchorjs.visible
+    };
+    if (CONFIG.anchorjs.icon) {
+      window.anchors.options.icon = CONFIG.anchorjs.icon;
+    }
+    var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+    var res = [];
+    for (var item of el) {
+      res.push('.markdown-body > ' + item.trim());
+    }
+    if (CONFIG.anchorjs.placement === 'left') {
+      window.anchors.options.class = 'anchorjs-link-left';
+    }
+    window.anchors.add(res.join(', '));
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('anchors' in window) {
+        anchors.removeAll();
+        var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+        var res = [];
+        for (var item of el) {
+          res.push('.markdown-body > ' + item.trim());
+        }
+        if (CONFIG.anchorjs.placement === 'left') {
+          anchors.options.class = 'anchorjs-link-left';
+        }
+        anchors.add(res.join(', '));
+      }
+    });
+  });
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.js', function() {
+    Fluid.plugins.fancyBox();
+  });
+</script>
+
+
+  <script>Fluid.plugins.imageCaption();</script>
+
+  
+      <script>
+        if (!window.MathJax) {
+          window.MathJax = {
+            tex    : {
+              inlineMath: { '[+]': [['$', '$']] }
+            },
+            loader : {
+              load: ['ui/lazy']
+            },
+            options: {
+              renderActions: {
+                insertedScript: [200, () => {
+                  document.querySelectorAll('mjx-container').forEach(node => {
+                    let target = node.parentNode;
+                    if (target.nodeName.toLowerCase() === 'li') {
+                      target.parentNode.classList.add('has-jax');
+                    }
+                  });
+                }, '', false]
+              }
+            }
+          };
+        } else {
+          MathJax.startup.document.state(0);
+          MathJax.texReset();
+          MathJax.typeset();
+          MathJax.typesetPromise();
+        }
+
+        Fluid.events.registerRefreshCallback(function() {
+          if ('MathJax' in window && MathJax.startup.document && typeof MathJax.startup.document.state === 'function') {
+            MathJax.startup.document.state(0);
+            MathJax.texReset();
+            MathJax.typeset();
+            MathJax.typesetPromise();
+          }
+        });
+      </script>
+    
+
+  <script id="mathjax-mathtools">
+(function () {
+  var math = window.MathJax;
+  if (!math || (math.startup && math.startup.document)) return;
+  math.loader = math.loader || {};
+  math.loader.load = Array.from(new Set((math.loader.load || []).concat('[tex]/mathtools')));
+  math.tex = math.tex || {};
+  var packages = math.tex.packages;
+  if (Array.isArray(packages)) {
+    math.tex.packages = Array.from(new Set(packages.concat('mathtools')));
+  } else {
+    packages = math.tex.packages = packages || {};
+    packages['[+]'] = Array.from(new Set((packages['[+]'] || []).concat('mathtools')));
+  }
+})();
+</script>
+<script  src="https://lib.baomitu.com/mathjax/3.2.2/es5/tex-mml-chtml.js" ></script>
+
+  <script  src="/js/local-search.js" ></script>
+
+
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/js/boot.js" ></script>
+
+
+  
+
+  <noscript>
+    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
+  </noscript>
+</body>
+</html>
