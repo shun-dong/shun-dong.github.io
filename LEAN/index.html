@@ -28,7 +28,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="http://kaelvio.com/images/Pasted_image_20261112114356.png">
 <meta property="article:published_time" content="2026-11-01T10:13:48.254Z">
-<meta property="article:modified_time" content="2026-11-18T12:23:46.192Z">
+<meta property="article:modified_time" content="2026-12-02T17:18:14.195Z">
 <meta property="article:author" content="采薇">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="http://kaelvio.com/images/Pasted_image_20261112114356.png">
@@ -236,7 +236,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          3.3k 字
+          3.9k 字
         
       </span>
     
@@ -247,7 +247,7 @@
         
         
         
-          28 分钟
+          33 分钟
         
       </span>
     
@@ -289,7 +289,7 @@
               <p id="updated-time" class="note note-info" style="">
                 
                   
-                    本文最后更新于 2026年11月18日 晚上
+                    本文最后更新于 2026年12月3日 凌晨
                   
                 
               </p>
@@ -670,7 +670,17 @@
 <p>Calculational Proofs</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs lean">import Mathlib.Data.Nat.Basic<br><br>theorem nat_ineq (a b : ℕ) : a^2 + b^2 ≥ a * b := by<br>  calc<br>    a^2 + b^2<br>      = (a - b)^2 + 2 * a * b := by ring<br>  _ ≥ 0 + 2 * a * b           := by gcongr; apply sq_nonneg<br>  _ ≥ 0 + a * b               := by gcongr; linarith<br>  _ = a * b                   := by ring<br></code></pre></td></tr></table></figure>
 
-
+<h2 id="协作"><a href="#协作" class="headerlink" title="协作"></a>协作</h2><h3 id="架构"><a href="#架构" class="headerlink" title="架构"></a>架构</h3><p>一般还是需要自然语言产生架构, 规划出证明的方向, 中间目标<br>这样可以有效剪枝<br>(这里直观说明一下证明空间的大小)</p>
+<p>目标不一定是证明某个著名问题, 还可以发展某些理论</p>
+<p>对于某个目标, 可能的具体任务不只是证明, 同样也需要尝试证伪 或者 找出条件证明 ($A&#92;wedge B&#92;implies goal$)</p>
+<p>一些传统数学的技巧也能派上用场, 比如计算小规模的例子尝试找到规律<br>(这里需要更详细)</p>
+<p>之前的研究结构可以帮助划分大体方向<br>而一些已知的障碍也可以用来判断需要放弃某些方向, 不过这和传统研究一样实际上是有风险的<br>(这里需要更详细, 可以有具体例子)</p>
+<p>对于基于 lean 的合作还需要参与者将自然语言的命题翻译成 lean 语言, 验证 lean 语言陈述和自然语言是否一致</p>
+<h3 id="众包"><a href="#众包" class="headerlink" title="众包"></a>众包</h3><p>领取 lean 任务, 证明编译通过后即可提交<br>发布者可以提供难度等级等信息</p>
+<p>对于一个已经形成的定理库, 如 mathlib, 结构类似有向无环图,<br>而对于这样的探索型项目, 一个定理的入边可能是几组 or 关系的<br>(结合图讲解)</p>
+<p>调度机制: 租约<br>(这里讲一下具体结构)</p>
+<p>pequalnp 项目的一些参与者批量解决任务, 可能是发现了某者更上层的结构<br>(~ 之前讨论班 muti-agent 的讲解)<br>实际上这样分工的方式的信息传递并不是无损的<br>有的时候知道加构层为什么产生这个任务对任务的解决是有指引作用的<br>而某些证明过程实际上对整体可能有帮助<br>这其实考验反馈机制</p>
+<p>积分 ~ 难度, 对后续研究的价值<br>共享 credit, 在这些项目中一个有意思的说法, credit 由 github 账号所有 (回避了 人 和 agent 关于 credit 的纠纷)<br>(当然 对 pnp, 还有 $1,000,000)</p>
 <h2 id="元编程"><a href="#元编程" class="headerlink" title="元编程"></a>元编程</h2><p>宏</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs lean">macro &quot;simp_add&quot; : tactic =&gt; `(tactic|(<br>  simp only [add_assoc, add_left_comm, add_comm]))<br></code></pre></td></tr></table></figure>
 
@@ -719,7 +729,7 @@
       
         <div class="license-meta-item license-meta-date">
           <div>更新于</div>
-          <div>2026年11月18日</div>
+          <div>2026年12月3日</div>
         </div>
       
       

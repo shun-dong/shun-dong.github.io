@@ -30,7 +30,7 @@
 <meta property="og:image" content="http://kaelvio.com/images/Pasted_image_20260122114057.png">
 <meta property="og:image" content="http://kaelvio.com/images/Pasted_image_20260122114122.png">
 <meta property="article:published_time" content="2026-10-13T11:35:49.366Z">
-<meta property="article:modified_time" content="2026-11-14T09:39:51.667Z">
+<meta property="article:modified_time" content="2026-12-03T07:23:24.295Z">
 <meta property="article:author" content="采薇">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="http://kaelvio.com/images/poster.png">
@@ -291,7 +291,7 @@
               <p id="updated-time" class="note note-info" style="">
                 
                   
-                    本文最后更新于 2026年11月14日 下午
+                    本文最后更新于 2026年12月3日 下午
                   
                 
               </p>
@@ -521,7 +521,7 @@
 </li>
 </ol>
 <p>这两张图是仔细写出来的样子 ($F&#92;omega$ 的部分), 更贴近工程实践, 但我们将用更简单的方式讲解<br><img src="/images/Pasted_image_20260122114057.png" srcset="/img/loading.gif" lazyload alt="Pasted image 20260122114057.png"><br><img src="/images/Pasted_image_20260122114122.png" srcset="/img/loading.gif" lazyload alt="Pasted image 20260122114122.png"></p>
-<h2 id="universe"><a href="#universe" class="headerlink" title="universe"></a>universe</h2><p>我们可以用如下规则概括之前直谓性一节的讨论，其中的 $&#92;mathcal&#123;S&#125;$ 就是类型的宇宙 (universe of types)<br>$$&#10;&#40;sort&#41;&#10;&#92;begin&#123;align&#125;&#10;&#92;varnothing&#92;vdash &#92;mathcal&#123;S&#95;n&#125;:&#92;mathcal&#123;S&#125;&#95;&#123;succ&#40;n&#41;&#125;  &#92;&#92;&#10;&#92;dfrac &#123;&#92;Gamma&#92;vdash T:&#92;mathcal&#123;S&#95;n&#125;&#125;&#123;&#92;Gamma&#92;vdash T:&#92;mathcal&#123;S&#125;&#95;&#123;m&#125;&#125;&#92;text&#123; for m&#62;n&#125; &#92;&#92;&#10;&#92;dfrac&#123;&#92;Gamma&#92;vdash T:&#92;mathcal&#123;S&#95;m&#125;&#92;quad &#92;Gamma&#92;vdash M:&#92;mathcal&#123;S&#95;n&#125; &#125;&#123;&#92;Gamma&#92;vdash T&#92;to M:&#92;mathcal&#123;S&#95;&#123;max&#40;m,n&#41;&#125;&#125;&#125;&#10;&#92;end&#123;align&#125;&#10;$$<br>第一条保证了给所有对象都分配一个宇宙；<br>第二条称为累积性 (cumulativity)，保证我们总能够把所有东西放在足够大的宇宙进行讨论，<br>实际上我们可以定义 $&#92;mathcal&#123;S&#95;&#92;omega&#125;&#92;equiv&#92;bigcup&#95;&#123;n&#92;in &#92;mathbb&#123;N&#125;&#125;&#92;mathcal&#123;S&#95;n&#125;$,  注意这里的 $&#92;omega$ 是序数 (ordinal)，并<strong>没有</strong> $&#92;mathcal&#123;S&#125;&#95;&#92;omega:&#92;mathcal&#123;S&#125;&#95;&#92;omega$, 不会引起悖论. 以下我将省略脚标的自然数, 于是全部内容总可以看成在 $&#92;mathcal&#123;S&#125;&#95;&#123;&#92;omega&#125;$ 中讨论.<br>等价地, 也可以看成 $t:T::&#92;mathcal&#123;S&#95;n&#125;,S&#95;0::S&#95;1:: S&#95;2&#92;dots$, 然后认为 :: 有传递性；<br>第三条就是直谓性 (predicativity)。</p>
+<h2 id="universe"><a href="#universe" class="headerlink" title="universe"></a>universe</h2><p>我们可以用如下规则概括之前直谓性一节的讨论，其中的 $&#92;mathcal&#123;S&#125;$ 就是类型的宇宙 (universe of types)<br>$$&#10;&#92;begin&#123;align&#125;&#10;&#92;varnothing&#92;vdash &#92;mathcal&#123;S&#95;n&#125;:&#92;mathcal&#123;S&#125;&#95;&#123;succ&#40;n&#41;&#125;  &#92;&#92;&#10;&#92;dfrac &#123;&#92;Gamma&#92;vdash T:&#92;mathcal&#123;S&#95;n&#125;&#125;&#123;&#92;Gamma&#92;vdash T:&#92;mathcal&#123;S&#125;&#95;&#123;m&#125;&#125;&#92;text&#123; for m&#62;n&#125; &#92;&#92;&#10;&#92;dfrac&#123;&#92;Gamma&#92;vdash T:&#92;mathcal&#123;S&#95;m&#125;&#92;quad &#92;Gamma&#92;vdash M:&#92;mathcal&#123;S&#95;n&#125; &#125;&#123;&#92;Gamma&#92;vdash T&#92;to M:&#92;mathcal&#123;S&#95;&#123;max&#40;m,n&#41;&#125;&#125;&#125;&#10;&#92;end&#123;align&#125;&#10;$$<br>第一条保证了给所有对象都分配一个宇宙；<br>第二条称为累积性 (cumulativity)，保证我们总能够把所有东西放在足够大的宇宙进行讨论，<br>实际上我们可以定义 $&#92;mathcal&#123;S&#95;&#92;omega&#125;&#92;equiv&#92;bigcup&#95;&#123;n&#92;in &#92;mathbb&#123;N&#125;&#125;&#92;mathcal&#123;S&#95;n&#125;$,  注意这里的 $&#92;omega$ 是序数 (ordinal)，并<strong>没有</strong> $&#92;mathcal&#123;S&#125;&#95;&#92;omega:&#92;mathcal&#123;S&#125;&#95;&#92;omega$, 不会引起悖论. 以下我将省略脚标的自然数, 于是全部内容总可以看成在 $&#92;mathcal&#123;S&#125;&#95;&#123;&#92;omega&#125;$ 中讨论.<br>等价地, 也可以看成 $t:T::&#92;mathcal&#123;S&#95;n&#125;,S&#95;0::S&#95;1:: S&#95;2&#92;dots$, 然后认为 :: 有传递性；<br>第三条就是直谓性 (predicativity)。</p>
 <blockquote>
 <p>[!remark] *同伦层级<br>$$&#10;&#92;dfrac&#123;&#92;Gamma&#92;vdash T:&#92;mathcal&#123;S&#125;&#95;0&#92;quad&#92;Gamma&#92;vdash a&#126;b:T&#125;&#123;&#92;Gamma&#92;vdash a&#92;equiv b&#125;&#10;$$<br>我们可以加入这一条可缩的公理来确保 $&#92;mathcal&#123;S&#125;&#95;0$ 确实就是所需的最底层. 大部分用于证明的语言把这层叫做 <code>Prop</code>, 而把 $&#92;mathcal&#123;S&#125;&#95;1$ 叫做 <code>Set</code>, 本质上是由于把命题放在这一层, 所有的证明就自然视为相同的, 符合直觉, 而 $&#92;mathcal&#123;S&#125;&#95;1$ 正是像我们平时集合论中操作的对象所在的层, 类中有不同的元素, 但类型都不复杂.</p>
 <p>在同伦类型论 (Homotopy Type Theory, HoTT) 中，有一个相容的根据类型的同伦结构的自然分层方法, 这一层相当于有平凡的同伦结构, 而 $&#92;mathcal&#123;S&#125;&#95;n$ 层的元素间有n层同伦结构</p>
@@ -671,7 +671,7 @@
       
         <div class="license-meta-item license-meta-date">
           <div>更新于</div>
-          <div>2026年11月14日</div>
+          <div>2026年12月3日</div>
         </div>
       
       
