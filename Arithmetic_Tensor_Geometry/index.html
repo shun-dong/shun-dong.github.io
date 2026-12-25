@@ -27,7 +27,7 @@
 <meta property="og:description" content="$$&#92;newcommand&#123;&#92;rank&#125;&#123;&#92;operatorname&#123;rank&#125;&#125;$$ Tensor~[[线性代数]] Notice that $U&#92;otimes V$ itself is a vector space with a basis $e&#95;i&#92;otimes e&#95;j$, s">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-12-23T16:41:20.053Z">
-<meta property="article:modified_time" content="2026-12-23T16:41:20.053Z">
+<meta property="article:modified_time" content="2026-12-24T02:22:30.675Z">
 <meta property="article:author" content="采薇">
 <meta name="twitter:card" content="summary_large_image">
   
@@ -234,7 +234,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          2.1k 字
+          2.7k 字
         
       </span>
     
@@ -245,7 +245,7 @@
         
         
         
-          18 分钟
+          23 分钟
         
       </span>
     
@@ -284,6 +284,14 @@
           <article class="post-content mx-auto">
             <h1 id="seo-header">Arithmetic_Tensor_Geometry</h1>
             
+              <p id="updated-time" class="note note-info" style="">
+                
+                  
+                    本文最后更新于 2026年12月24日 上午
+                  
+                
+              </p>
+            
             
               <div class="markdown-body">
                 
@@ -311,17 +319,22 @@
 </blockquote>
 <p>^def-special-commutative-frobenius-algebra</p>
 <blockquote>
-<p>[!theorem] Spider Theorem<br>Every connected diagram built from $&#92;mu,&#92;eta,&#92;Delta,&#92;varepsilon$ by tensor products, composition and permutations of legs depends only on the numbers $q$ of inputs and $p$ of outputs. It represents the <em>spider</em> $&#92;delta&#40;p,q&#41;$</p>
+<p>[!theorem] Spider Theorem<br>Every connected diagram built from $&#92;mu,&#92;eta,&#92;Delta,&#92;varepsilon$ by tensor products, composition and permutations of legs depends only on the numbers $q$ of inputs and $p$ of outputs. It represents the <em>spider</em> $&#92;delta&#40;p,q&#41;.$</p>
 </blockquote>
 <p>^thm-spider</p>
 <blockquote>
 <p>[!theorem] Orthonormal bases and $&#92;dagger$-SCFAs<br>On a fixed $d$-dimensional complex Hilbert space $V$, there is a bijection<br>$$&#92;&#123;&#92;text&#123;unordered orthonormal bases of &#125;V&#92;&#125;&#92;cong&#92;&#123;&#92;dagger&#92;text&#123;&#45;SCFAs on &#125;V&#92;&#125;.$$</p>
 </blockquote>
 <p>^thm-orthonormal-bases-dagger-scfa</p>
-<p>An orthonormal basis $&#92;mathcal B&#61;&#92;&#123;e&#95;1,&#92;dots,e&#95;d&#92;&#125;$ determines the structure by<br>$$&#92;Delta&#40;e&#95;i&#41;&#61;e&#95;i&#92;otimes e&#95;i,&#92;qquad &#92;varepsilon&#40;e&#95;i&#41;&#61;1,&#92;qquad &#92;mu&#61;&#92;Delta^&#92;dagger,&#92;qquad &#92;eta&#61;&#92;varepsilon^&#92;dagger.$$<br>In this basis, the spider with $q$ inputs and $p$ outputs is $&#92;delta&#40;p,q;d&#41;$. Conversely, the basis is recovered as the set of vectors that can be copied and deleted:<br>$$&#92;mathcal B&#61;&#92;&#123;v&#92;in V:&#92;Delta&#40;v&#41;&#61;v&#92;otimes v,&#92; &#92;varepsilon&#40;v&#41;&#61;1&#92;&#125;.$$</p>
+<p>$Proof.$ An orthonormal basis $&#92;mathcal B&#61;&#92;&#123;e&#95;1,&#92;dots,e&#95;d&#92;&#125;$ determines the structure by<br>$$&#92;Delta&#40;e&#95;i&#41;&#61;e&#95;i&#92;otimes e&#95;i,&#92;qquad &#92;varepsilon&#40;e&#95;i&#41;&#61;1,&#92;qquad &#92;mu&#61;&#92;Delta^&#92;dagger,&#92;qquad &#92;eta&#61;&#92;varepsilon^&#92;dagger.$$<br>In this basis, the spider with $q$ inputs and $p$ outputs is $&#92;delta&#40;p,q;d&#41;$. Conversely, the basis is recovered as the set of vectors that can be copied and deleted:<br>$$&#92;mathcal B&#61;&#92;&#123;v&#92;in V:&#92;Delta&#40;v&#41;&#61;v&#92;otimes v,&#92; &#92;varepsilon&#40;v&#41;&#61;1&#92;&#125;.$$<br>$&#92;blacksquare$</p>
 <p>The operators of a $&#92;dagger$-SCFA have natural information theoretic meanings. This can explain why we discuss with a basis. </p>
 <p>A <em>shared label</em> with $d$ values $D&#95;&#123;&#92;mathcal&#123;I&#125;&#125;&#40;d&#41;:&#61;&#92;sum&#95;&#123;i&#61;1&#125;^d&#92;bigotimes&#95;&#123;S&#92;in &#92;mathcal&#123;I&#125;&#125; &#40;e&#95;i&#41;&#95;S$<br>A shared label between 2 sits is called a <em>wire</em>.</p>
 <p>For example, 2 wires of sites $AB,BC$ with $d$ values separately $&#40;e&#95;i&#41;&#95;A&#40;e&#95;ie&#95;j&#41;&#95;B&#40;e&#95;j&#41;&#95;C.$<br>Notice that $&#40;e&#95;i&#41;&#95;A&#40;e&#95;i&#41;&#95;B&#40;e&#95;i&#41;&#95;C&#61;&#40;&#92;delta^&#123;jk&#125;&#95;i&#41;&#95;B&#40;e&#95;j&#41;&#95;A&#40;e&#95;je&#95;k&#41;&#95;B&#40;e&#95;k&#41;&#95;C,$ so $D&#95;&#123;ABC&#125;&#40;d&#41;&#92;preceq D&#95;&#123;AB&#125;&#40;d&#41;D&#95;&#123;BC&#125;&#40;d&#41;.$</p>
+<blockquote>
+<p>[!theorem] Local test on a star<br>For any relation $R&#92;subseteq&#92;prod&#95;&#123;s&#61;1&#125;^n X&#95;s$ on finite nonempty sets,<br>$$T&#95;R:&#61;&#92;sum&#95;&#123;x&#92;in R&#125;&#92;prod&#95;&#123;s&#61;1&#125;^n&#40;e&#95;&#123;x&#95;s&#125;&#41;&#95;&#123;A&#95;s&#125;&#92;preceq&#92;prod&#95;&#123;s&#61;1&#125;^n D&#95;&#123;A&#95;sB&#125;&#40;|X&#95;s|&#41;.$$</p>
+</blockquote>
+<p>^thm-star-relation-tensor</p>
+<p>$Proof.$ At $B$, apply $e&#95;&#123;x&#95;1&#125;&#92;otimes&#92;cdots&#92;otimes e&#95;&#123;x&#95;n&#125;&#92;mapsto&#92;mathbf 1&#95;R&#40;x&#95;1,&#92;dots,x&#95;n&#41;$. $&#92;blacksquare$</p>
 <blockquote>
 <p>[!proposition]<br>Place a dimension-$d$ wire on each edge of a connected graph. Their tensor product restricts to a single dimension-$d$ label shared by all vertices.</p>
 </blockquote>
@@ -346,7 +359,7 @@
 <blockquote>
 <p>[!remark] Tensor ranks<br>The following ranks minimize the number of summands in a decomposition of $T$. They differ in what counts as one summand:</p>
 <ul>
-<li><strong>Tensor rank</strong> $&#92;mathrm R&#40;T&#41;$: a pure tensor $u&#95;Av&#95;Bw&#95;C$.</li>
+<li><strong>Tensor rank</strong> $&#92;mathrm R&#40;T&#41;$: a simple tensor $u&#95;Av&#95;Bw&#95;C$.</li>
 <li><strong>Cut rank</strong> $&#92;rank&#95;A T$: a tensor $u&#95;AM&#95;&#123;BC&#125;$, with the same cut $A|BC$ for every summand.</li>
 <li><strong>Slice rank</strong> $&#92;operatorname&#123;sr&#125;&#40;T&#41;$: a tensor $u&#95;AM&#95;&#123;BC&#125;$, $v&#95;BN&#95;&#123;AC&#125;$ or $w&#95;CP&#95;&#123;AB&#125;$. The cut may vary from term to term. Notice that the slice rank <em>does not</em> have multiplicity.</li>
 </ul>
@@ -360,11 +373,21 @@
 </blockquote>
 <p>^rmk-identical-cut-ranks</p>
 <blockquote>
+<p>[!proposition] Rank of the addition tensor<br>Let $m,n&#92;geq 1$ and suppose $K$ contains at least $r&#61;m&#43;n&#45;1$ distinct elements. The addition tensor<br>$$T&#40;m,n&#41;:&#61;&#92;sum&#95;&#123;i&#61;0&#125;^&#123;m&#45;1&#125;&#92;sum&#95;&#123;j&#61;0&#125;^&#123;n&#45;1&#125;e&#95;i&#92;otimes e&#95;j&#92;otimes e&#95;&#123;i&#43;j&#125;$$<br>has tensor rank $&#92;mathrm R&#40;T&#40;m,n&#41;&#41;&#61;m&#43;n&#45;1$.</p>
+</blockquote>
+<p>^prop-addition-tensor-rank</p>
+<p>$Proof.$ In the flattening at $C$, row $k$ is supported on the pairs $&#40;i,j&#41;$ with $i&#43;j&#61;k$. These $r$ supports are nonempty and pairwise disjoint, so $&#92;mathrm R&#40;T&#40;m,n&#41;&#41;&#92;geq&#92;rank&#95;C T&#40;m,n&#41;&#61;r$.</p>
+<p>For the reverse inequality, identify the output space $K^r$ with $K&#91;t&#93;&#95;&#123;&#60;r&#125;$ via $e&#95;k&#92;leftrightarrow t^k$. Choose distinct $t&#95;1,&#92;dots,t&#95;r&#92;in K$ and let<br>$$L&#95;&#92;ell&#40;t&#41;&#61;&#92;prod&#95;&#123;s&#92;neq&#92;ell&#125;&#92;frac&#123;t&#45;t&#95;s&#125;&#123;t&#95;&#92;ell&#45;t&#95;s&#125;.$$<br>Since $i&#43;j&#60;r$, Lagrange interpolation gives $t^&#123;i&#43;j&#125;&#61;&#92;sum&#95;&#123;&#92;ell&#61;1&#125;^r t&#95;&#92;ell^i t&#95;&#92;ell^j L&#95;&#92;ell&#40;t&#41;$. Substituting this for $e&#95;&#123;i&#43;j&#125;$ separates the two input indices:<br>$$T&#40;m,n&#41;&#61;&#92;sum&#95;&#123;&#92;ell&#61;1&#125;^r&#92;left&#40;&#92;sum&#95;&#123;i&#61;0&#125;^&#123;m&#45;1&#125;t&#95;&#92;ell^i e&#95;i&#92;right&#41;&#92;otimes&#92;left&#40;&#92;sum&#95;&#123;j&#61;0&#125;^&#123;n&#45;1&#125;t&#95;&#92;ell^j e&#95;j&#92;right&#41;&#92;otimes L&#95;&#92;ell.$$<br>This is a sum of $r$ simple tensors. $&#92;blacksquare$</p>
+<blockquote>
+<p>[!remark] Algebraic complexity theory<br>The tensor rank of a bilinear map $B:U&#92;times V&#92;to W$ is the least number of products $f&#95;&#92;ell&#40;x&#41;g&#95;&#92;ell&#40;y&#41;$ in a bilinear algorithm<br>$$B&#40;x,y&#41;&#61;&#92;sum&#95;&#123;&#92;ell&#61;1&#125;^s f&#95;&#92;ell&#40;x&#41;g&#95;&#92;ell&#40;y&#41;w&#95;&#92;ell,&#92;qquad f&#95;&#92;ell&#92;in U^&#42;,&#92;quad g&#95;&#92;ell&#92;in V^&#42;,&#92;quad w&#95;&#92;ell&#92;in W.$$<br>Linear operations are free in this model. Contracting the first two legs of $T&#40;m,n&#41;$ against coefficient rows $a,b$ gives $c&#95;k&#61;&#92;sum&#95;&#123;i&#43;j&#61;k&#125;a&#95;i b&#95;j$, the coefficients of the polynomial product. Thus the decomposition above is an optimal bilinear algorithm: evaluate, multiply pointwise, then interpolate. With $E&#95;s:K&#91;t&#93;&#95;&#123;&#60;s&#125;&#92;to K^r$ denoting evaluation at the $r$ chosen points and $&#92;mu&#61;&#92;delta&#40;1,2;r&#41;$, polynomial multiplication factors as<br>$$M&#61;E&#95;r^&#123;&#45;1&#125;&#92;circ&#92;mu&#92;circ&#40;E&#95;m&#92;otimes E&#95;n&#41;.$$<br>For $m&#61;n&#61;2$, Karatsuba’s identity $ad&#43;bc&#61;&#40;a&#43;b&#41;&#40;c&#43;d&#41;&#45;ac&#45;bd$ recovers all three coefficients of $&#40;a&#43;bt&#41;&#40;c&#43;dt&#41;$ from just three products.</p>
+</blockquote>
+<p>^rmk-bilinear-complexity</p>
+<h3 id="Integral-Cur-Rank"><a href="#Integral-Cur-Rank" class="headerlink" title="Integral Cur Rank"></a>Integral Cur Rank</h3><h2 id="Asymptotic-Spectrum"><a href="#Asymptotic-Spectrum" class="headerlink" title="Asymptotic Spectrum"></a>Asymptotic Spectrum</h2><blockquote>
 <p>[!remark] Asymptotic spectrum<br>Take <em>all</em> order-preserving unital semiring homomorphisms $&#92;phi:&#92;mathcal T&#95;&#123;&#92;mathcal S&#125;&#92;to&#92;mathbb R&#95;&#123;&#92;geq 0&#125;.$ These are the <em>spectral points</em>, and their collection is Strassen’s <em>asymptotic spectrum</em>.</p>
 <p>Each point satisfies $&#92;phi&#40;T^&#123;&#92;otimes n&#125;&#41;&#61;&#92;phi&#40;T&#41;^n$ and $&#92;phi&#40;T^&#123;&#92;oplus m&#125;&#41;&#61;m&#92;phi&#40;T&#41;$. Thus a subexponential number of direct-sum copies has no effect on the exponential rate. Strassen’s duality theorem says that these points together characterize <em>asymptotic restriction</em>:<br>$$X&#92;lesssim Y&#92;iff &#92;phi&#40;X&#41;&#92;leq&#92;phi&#40;Y&#41;&#92;quad&#92;text&#123;for every spectral point &#125;&#92;phi,$$<br>where $X&#92;lesssim Y$ means $X^&#123;&#92;otimes n&#125;&#92;preceq &#40;Y^&#123;&#92;otimes n&#125;&#41;^&#123;&#92;oplus m&#95;n&#125;$ for all sufficiently large $n$, with $&#92;log m&#95;n&#61;o&#40;n&#41;$.</p>
 </blockquote>
 <p>^rmk-asymptotic-spectrum-motivation</p>
-<h2 id=""><a href="#" class="headerlink" title=""></a></h2>
+
                 
               </div>
             
@@ -397,6 +420,11 @@
           <div>2026年12月24日</div>
         </div>
       
+      
+        <div class="license-meta-item license-meta-date">
+          <div>更新于</div>
+          <div>2026年12月24日</div>
+        </div>
       
       
         <div class="license-meta-item">
