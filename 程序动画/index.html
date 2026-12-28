@@ -19,21 +19,21 @@
   <meta name="author" content="采薇">
   <meta name="keywords" content="">
   
-    <meta name="description" content="Wolves Without Teeth 手书制作技术报告.">
+    <meta name="description" content="骨骼【[argonaut][中字]一种简单的程序动画技术】 https:&#x2F;&#x2F;www.bilibili.com&#x2F;video&#x2F;BV1si4oefExA&#x2F;?share_source&#x3D;copy_web&amp;vd_source&#x3D;55f83207e6b9bcb77f93e22aac3e082aargonautcode&#x2F;animal-proc-anim链:距离约束,和顺序有关半径-身体各部分的大小">
 <meta property="og:type" content="article">
-<meta property="og:title" content="And_I_run_from_wolves">
-<meta property="og:url" content="http://kaelvio.com/And_I_run_from_wolves/index.html">
+<meta property="og:title" content="程序动画">
+<meta property="og:url" content="http://kaelvio.com/%E7%A8%8B%E5%BA%8F%E5%8A%A8%E7%94%BB/index.html">
 <meta property="og:site_name" content="采薇的博客">
-<meta property="og:description" content="Wolves Without Teeth 手书制作技术报告.">
+<meta property="og:description" content="骨骼【[argonaut][中字]一种简单的程序动画技术】 https:&#x2F;&#x2F;www.bilibili.com&#x2F;video&#x2F;BV1si4oefExA&#x2F;?share_source&#x3D;copy_web&amp;vd_source&#x3D;55f83207e6b9bcb77f93e22aac3e082aargonautcode&#x2F;animal-proc-anim链:距离约束,和顺序有关半径-身体各部分的大小">
 <meta property="og:locale" content="zh_CN">
-<meta property="article:published_time" content="2026-12-27T11:00:14.121Z">
-<meta property="article:modified_time" content="2026-12-27T11:00:14.121Z">
+<meta property="article:published_time" content="2026-12-27T15:14:41.946Z">
+<meta property="article:modified_time" content="2026-12-27T15:14:41.946Z">
 <meta property="article:author" content="采薇">
 <meta name="twitter:card" content="summary_large_image">
   
   
   
-  <title>And_I_run_from_wolves - 采薇的博客</title>
+  <title>程序动画 - 采薇的博客</title>
 
   <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
 
@@ -211,7 +211,7 @@
       <div class="banner-text text-center fade-in-up">
         <div class="h2">
           
-            <span id="subtitle" data-typed-text="And_I_run_from_wolves"></span>
+            <span id="subtitle" data-typed-text="程序动画"></span>
           
         </div>
 
@@ -222,7 +222,7 @@
     
       <span class="post-meta">
         <i class="iconfont icon-date-fill" aria-hidden="true"></i>
-        <time datetime="2026-12-27 19:00" pubdate>
+        <time datetime="2026-12-27 23:14" pubdate>
           2026年12月27日 晚上
         </time>
       </span>
@@ -234,7 +234,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          2.1k 字
+          302 字
         
       </span>
     
@@ -245,7 +245,7 @@
         
         
         
-          18 分钟
+          3 分钟
         
       </span>
     
@@ -282,98 +282,17 @@
       <div class="container nopadding-x-md" id="board-ctn">
         <div id="board">
           <article class="post-content mx-auto">
-            <h1 id="seo-header">And_I_run_from_wolves</h1>
+            <h1 id="seo-header">程序动画</h1>
             
             
               <div class="markdown-body">
                 
-                <p><a target="_blank" rel="noopener" href="https://media.kaelvio.com/videos/20261227-134055-Kaelvio-Moebius-Wolves-W-7b30.mp4">And I run from wolves</a> 是一支以采薇为主角的手书, 使用 Codex 辅助编程. 配乐取自 Of Monsters and Men 的 <em>Wolves Without Teeth</em>, 选段从 02:30.352 到 03:35.727. 角色与构思由 Kaelvio 完成, 程序由 Astra 编写.</p>
-<p>片尾, 采薇回过头, 胸针上牵出的红线划过狼影, 狼的身体像纸一样裂开, 碎片被风卷走.</p>
-<p><strong>采薇是三维模型, 狼是二维绘画.</strong> 红线的一端由三维模型决定, 线本身则画在二维平面上. 如何把这两种动画接在一起, 是制作这支手书时要解决的主要问题.</p>
-<h2 id="音乐与分镜"><a href="#音乐与分镜" class="headerlink" title="音乐与分镜"></a>音乐与分镜</h2><p>开头借采薇自己的羽翼表现悬浮, 水面漫过身体, 动作从主动振翅变成被水流带走. 进入追逐后, 狼有时出现在采薇身后, 有时和采薇背向而立, 后来又映进了瞳孔. 红线从胸前牵到指尖, 越绷越紧, 最后成了撕开狼影的那一笔.</p>
-<p>先对音乐做短时[[傅立叶级数&amp;变换]], 结合低频能量和频谱的突然变化标出可能的重拍. 编排时更关心动作的哪个瞬间该落在拍上.</p>
-<ul>
-<li><strong>38.33 秒</strong> 切入展翼镜头, 比 38.46 秒的强拍提前 3 帧. 观众先看到起势, 重音落在翅膀张开的过程中.</li>
-<li><strong>53.38 秒</strong> 切入近景, 采薇在转头途中短暂闭眼. 到 53.95 秒附近的低频重音, 眼睛已经睁开, 第一笔裂痕才划过狼影.</li>
-<li><strong>54.83 秒</strong> 切到山间远景, 音乐从这里渐弱. 采薇跑出画面后, 留约 0.8 秒空镜, 再写出致谢, 让余下的乐句陪着署名结束.</li>
-</ul>
-<h2 id="三维角色与二维绘画"><a href="#三维角色与二维绘画" class="headerlink" title="三维角色与二维绘画"></a>三维角色与二维绘画</h2><h3 id="采薇的表演"><a href="#采薇的表演" class="headerlink" title="采薇的表演"></a>采薇的表演</h3><p>采薇在 Blender 中完成建模、贴图和骨骼绑定, 本片沿用 <a href="/artwork/" title="artwork">莫比斯版采薇</a>. 在 Unity 中用 C# 编写动作曲线, 按帧计算骨骼的旋转、面部形态键的权重和摄影机的位置. 这套做法叫[[程序动画]] (procedural animation). 转头时, 视线、头部、肩膀各有自己的起止时间, 耳朵和手臂再跟着身体的转动做出反应.</p>
-<p>片尾的跑步剪影很容易暴露滑步. 身体向前移时, 支撑脚要相对身体向后走, 才能让落脚点留在地面上. 蹬地时, 支点还会从脚掌移向趾尖. 先确定脚掌的运动轨迹, 再根据大腿和小腿的实际长度反求膝盖的位置, 这就是逆向运动学 (IK). 最后检查蒙皮后脚掌的最低点, 因为真正碰到地面的是脚掌表面, 脚踝骨的位置还要高出一截.</p>
-<h3 id="狼的奔跑与撕裂"><a href="#狼的奔跑与撕裂" class="headerlink" title="狼的奔跑与撕裂"></a>狼的奔跑与撕裂</h3><p>狼的长吻、白颊、耳朵和毛发用贝塞尔曲线画成. 奔跑时, 前后腿各有一组伸展、着地、回收的关键姿势. 左右两侧错开一点时间, 肩和髋交替靠近和分离, 背部也随之收缩和舒展. 每帧根据这些位置重新画出轮廓.</p>
-<p>撕裂时取狼腾跃的一瞬作为剪影蒙版. 沿切口生成一批边缘彼此吻合的多边形, 每块只保留落在狼影里面的部分. 先让切口上下错开, 再让各块以不同的延迟、速度和转角散开. 这样能看清狼从完整的形体裂成碎片的过程.</p>
-<h3 id="红线如何跟住胸针"><a href="#红线如何跟住胸针" class="headerlink" title="红线如何跟住胸针"></a>红线如何跟住胸针</h3><p>Unity 每帧输出一张带透明通道的 RGBA 角色底片, 同时把双眼、指尖、翼尖等 30 个定位点投影到画面上. 每帧的坐标在 TSV 表中占一行, 这样就能按帧号找到和底片配套的位置数据.</p>
-<p>胸针是其中比较特殊的一个点. 披肩随骨骼变形后, 取珠子所有顶点的包围盒中心, 再将这个点投影到画面上.</p>
-<p>合成时先画山、风和狼, 再叠上角色底片, 最后从胸针所在的位置向画外牵出红线. 线的两端确定后, 让中段起伏, 改变振幅就能表现松弛和绷紧. 同一套坐标也能让红线绕住指尖, 跟随镜头一起移动.</p>
-<h2 id="手绘感与抽帧"><a href="#手绘感与抽帧" class="headerlink" title="手绘感与抽帧"></a>手绘感与抽帧</h2><p>画面分两遍处理. 第一遍在 Unity 中给模型描边, 在阴影里叠加几组方向不同的细线. 这些排线随身体转动. 第二遍在整幅画面上叠加纸纹、断墨和轻微的套色偏移, 并压低采薇的饱和度. 轮廓的抖动跟着角色换姿势, 纸张的纤维则留在原处.</p>
-<p>成片保持 24 fps, 采薇可以每帧换一个姿势 (一拍一), 也可以让同一姿势占两帧或三帧 (一拍二或一拍三). 排帧程序根据手脚、头部和翼尖在画面中的位移估计动作幅度. 眼神细微变化时保留中间帧, 甩翼、失足、翻滚时拉大相邻姿势的差距, 同时保住落脚、眨眼和动作转折的关键姿势.</p>
-<p>回头的镜头有 <strong>35 帧, 采薇用了 28 个姿势</strong>. 从镜头第一帧数起, 第 15 帧和第 16 帧共用第 10 个姿势. 逐帧看这两帧, 采薇的姿势没换, 狼身上的裂口却在继续张开. 镜头移动、红线和碎片都可以按自己的节奏更新.</p>
-<h2 id="工具栈"><a href="#工具栈" class="headerlink" title="工具栈"></a>工具栈</h2><pre><code class=" mermaid">flowchart TD
-    U[&quot;Unity / 三维表演&quot;] --&gt; A[&quot;透明角色底片&quot;]
-    U --&gt; P[&quot;屏幕上的 30 个定位点&quot;]
-    P --&gt; D[&quot;排帧表与镜头位移&quot;]
-    D --&gt; R[&quot;选择姿势, 平移底片&quot;]
-    A --&gt; R
-    P --&gt; C[&quot;Cairo / 狼, 山景与红线&quot;]
-    D --&gt; C
-    R --&gt; G[&quot;GLSL / 分层合成与纸纹&quot;]
-    C --&gt; G
-    G --&gt; F[&quot;FFmpeg / 成片&quot;]
-    M[&quot;原曲选段&quot;] --&gt; F
-</code></pre>
-
-<table>
-<thead>
-<tr>
-<th>环节</th>
-<th>工具</th>
-<th>在本片中的用途</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>角色制作</td>
-<td>Blender</td>
-<td>建模、UV、贴图、骨骼权重与表情形态键</td>
-</tr>
-<tr>
-<td>三维动画</td>
-<td>Unity 2022.3.22f1, C#, ShaderLab &#x2F; HLSL</td>
-<td>控制表演和运镜, 输出三渲二画面和定位点</td>
-</tr>
-<tr>
-<td>分镜与排帧</td>
-<td>Python 3.13, NumPy, SciPy</td>
-<td>分析音乐, 编排镜头, 计算轨迹和姿势的保留时长</td>
-</tr>
-<tr>
-<td>二维绘画</td>
-<td>Pycairo, fontTools</td>
-<td>绘制狼、风景、笔触和手写致谢, 读取署名字形轮廓</td>
-</tr>
-<tr>
-<td>画面合成</td>
-<td>OpenCV, ModernGL, GLSL</td>
-<td>定位虹膜, 通过 GPU 合成前后景, 处理排线与纸纹</td>
-</tr>
-<tr>
-<td>剪辑与输出</td>
-<td>FFmpeg, PyAV</td>
-<td>拼接镜头、编码音视频, 检查帧序和音画同步</td>
-</tr>
-</tbody></table>
-<p>最终成片为 1920 × 1080, 共 1,569 帧, 时长 65.375 秒. 分层制作也方便局部返工. 最后一次修改跑姿时, 只需重算山间远景的角色动作, 之前的追逐、狼影撕裂和后面的署名都能沿用.</p>
-<h2 id="Source"><a href="#Source" class="headerlink" title="Source"></a>Source</h2><p>以下路径相对于 <code>blender</code> 工程根目录. 定稿为 <code>kaelvio/预览/Moebius/MV/And-I-Run-From-Wolves.mp4</code>, 重出步骤见 <code>output/kaelvio-undertow/README.md</code>.</p>
-<h3 id="三维表演与分色"><a href="#三维表演与分色" class="headerlink" title="三维表演与分色"></a>三维表演与分色</h3><ul>
-<li><code>Kaelvio-VRChat/Assets/KaelvioMoebius/Ink.shader</code> 在模型表面绘制轮廓和随动作转动的排线.</li>
-<li><code>Kaelvio-VRChat/Assets/Editor/KaelvioWolves/Undertow/UndertowFilm.cs</code> 同步输出透明角色底片和 30 个定位点. 同目录的 <code>UndertowActing.cs</code> 编排表演和运镜, <code>UndertowRun.cs</code> 处理追逐中的步态, <code>CodaStep.cs</code> 处理片尾剪影的落脚和蹬地.</li>
-<li>同目录的 <code>UndertowPlates.cs</code> 从原贴图分离花纹, 让调色范围随角色一起变形.</li>
-</ul>
-<h3 id="排帧、绘制与合成"><a href="#排帧、绘制与合成" class="headerlink" title="排帧、绘制与合成"></a>排帧、绘制与合成</h3><ul>
-<li><code>output/kaelvio-undertow/meter.py</code> 标出音乐中可能的重拍. 同目录的 <code>timing.py</code> 根据动作幅度排帧, 保留落脚、眨眼和动作转折.</li>
-<li><code>output/kaelvio-undertow/ink.py</code> 绘制狼的侧脸和红线. 同目录的 <code>pack.py</code> 控制狼的奔跑, <code>tearaway.py</code> 让狼影沿切口撕裂飞散.</li>
-<li><code>output/kaelvio-undertow/paint.py</code> 按定位点对齐各层, 同目录的 <code>press.glsl</code> 处理纸纹、断墨和套色偏移.</li>
-<li><code>output/kaelvio-undertow/violet/mauve/pattern.glsl</code> 只调整玫紫花纹, 保留米白肤色和蓝灰毛色. 定稿的饱和度参数和合成入口在 <code>output/kaelvio-undertow/violet/mauve/rose7/soften.py</code>.</li>
-<li><code>output/kaelvio-undertow/curtain/lettering.py</code> 绘制手写致谢和署名. <code>output/kaelvio-undertow/curtain/coda/mix.py</code> 让音乐从山间远景开始渐弱. <code>output/kaelvio-undertow/violet/print.py</code> 按时间戳拼接正片和片尾, 再配上完整音轨.</li>
-</ul>
+                <h1 id="骨骼"><a href="#骨骼" class="headerlink" title="骨骼"></a>骨骼</h1><p>【[argonaut][中字]一种简单的程序动画技术】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1si4oefExA/?share_source=copy_web&vd_source=55f83207e6b9bcb77f93e22aac3e082a">https://www.bilibili.com/video/BV1si4oefExA/?share_source=copy_web&amp;vd_source=55f83207e6b9bcb77f93e22aac3e082a</a><br><a target="_blank" rel="noopener" href="https://github.com/argonautcode/animal-proc-anim">argonautcode&#x2F;animal-proc-anim</a><br>链:距离约束,和顺序有关<br>半径-身体各部分的大小<br>轮廓:找左右点相连<br>角度约束</p>
+<p>身体附加的元素关联身体曲值</p>
+<p>腿:正向运动学-&gt;反向运动学<br>fabric:反复逼近</p>
+<h1 id="软体"><a href="#软体" class="headerlink" title="软体"></a>软体</h1><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=GXh0Vxg7AnQ&ab_channel=argonaut">Soft body procedural animation</a><br>trapez formula -&gt;area,<br>用旁边的点计算膨胀或收缩,多次迭代-&gt;更硬<br>processing 库</p>
+<h1 id="平滑"><a href="#平滑" class="headerlink" title="平滑"></a>平滑</h1><p><a href="Mathhttps://www.youtube.com/watch?v=KPoeNZZ6H4s&ab_channel=t3ssel8r">Giving Personality to Procedural Animations using </a><br>$y&#43;&#92;frac&#123;&#92;zeta&#125;&#123;&#92;pi f&#125; &#92;dot&#123;y&#125;&#43;&#92;frac&#123;1&#125;&#123;&#40;2 &#92;pi f&#41;^&#123;2&#125;&#125; &#92;ddot&#123;y&#125;&#61;x&#43;&#92;frac&#123;r &#92;zeta&#125;&#123;2 &#92;pi f&#125; &#92;dot&#123;x&#125;$<br>f: frequency<br>$&#92;zeta$: damping coefficent<br>r: initial reaction</p>
+<p>$$&#92;begin&#123;array&#125;&#123;l&#125;&#10;y&#91;n&#43;1&#93;&#61;y&#91;n&#93;&#43;T &#92;dot&#123;y&#125;&#91;n&#93; &#92;&#92;&#10;&#92;dot&#123;y&#125;&#91;n&#43;1&#93;&#61;&#92;dot&#123;y&#125;&#91;n&#93;&#43;T&#92;left&#40;x&#91;n&#43;1&#93;&#43;k&#95;&#123;3&#125; &#92;dot&#123;x&#125;&#91;n&#43;1&#93;&#45;y&#91;n&#43;1&#93;&#45;k&#95;&#123;1&#125; &#92;dot&#123;y&#125;&#91;n&#93;&#92;right&#41; &#x2F; k&#95;&#123;2&#125;&#10;&#92;end&#123;array&#125;$$<br>euler method<br>semi-implicit Euler method<br>verlet integration</p>
 
                 
               </div>
@@ -391,8 +310,8 @@
 
   <div class="license-box my-3">
     <div class="license-title">
-      <div>And_I_run_from_wolves</div>
-      <div>http://kaelvio.com/And_I_run_from_wolves/</div>
+      <div>程序动画</div>
+      <div>http://kaelvio.com/程序动画/</div>
     </div>
     <div class="license-meta">
       
@@ -452,8 +371,8 @@
                   <article class="post-next col-6">
                     
                     
-                      <a href="/Arithmetic_Tensor_Geometry/" title="Arithmetic_Tensor_Geometry">
-                        <span class="hidden-mobile">Arithmetic_Tensor_Geometry</span>
+                      <a href="/And_I_Run_From_Wolves/" title="And_I_Run_From_Wolves">
+                        <span class="hidden-mobile">And_I_Run_From_Wolves</span>
                         <span class="visible-mobile">下一篇</span>
                         <i class="iconfont icon-arrowright"></i>
                       </a>
@@ -476,7 +395,7 @@
         var options = Object.assign(
           {"clientID":"Ov23li7OaD73tEtrAJvi","clientSecret":"b8a7c9f9755ceb7cc4c3dacc74317693425e1ca8","repo":"blog_comments","owner":"shun-dong","admin":["Kaelvio"],"language":"zh-CN","labels":["Gitalk"],"perPage":10,"pagerDirection":"last","distractionFreeMode":false,"createIssueManually":false,"proxy":"https://cors-anywhere.azm.workers.dev/https://github.com/login/oauth/access_token"},
           {
-            id: '1c780cc15e0dbf51ac07574b3b91d8b8'
+            id: 'c36298c31d07eb952b5d58e699fb2861'
           }
         )
         var gitalk = new Gitalk(options);

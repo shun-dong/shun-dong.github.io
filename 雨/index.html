@@ -27,7 +27,7 @@
 <meta property="og:description" content="Use, maintain and iterate Kaelvio&#39;s personal knowledge base.">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-10-13T11:35:50.964Z">
-<meta property="article:modified_time" content="2026-12-23T05:05:16.606Z">
+<meta property="article:modified_time" content="2026-12-27T14:49:41.799Z">
 <meta property="article:author" content="采薇">
 <meta name="twitter:card" content="summary_large_image">
   
@@ -287,7 +287,7 @@
               <p id="updated-time" class="note note-info" style="">
                 
                   
-                    本文最后更新于 2026年12月23日 下午
+                    本文最后更新于 2026年12月27日 晚上
                   
                 
               </p>
@@ -307,7 +307,7 @@
 <p>例如, 在某个雨循环中, 某些与具体项目相关的内容也记录在关注时的雨循环笔记中, 并可以用 <code>&lt;[[&#123;具体篇目&#125;]]</code> 标注, 而在对应笔记中可以标注 <code>&gt;[[&#123;关注的雨循环&#125;]]...</code><br>结束某个雨循环后,  将与具体项目有关的内容整理到相应篇目, 在雨循环笔记中标注 <code>&lt;[[&#123;具体篇目&#125;]]</code>, 在相应篇目中整理笔记并标注 <code>&gt;[[&#123;关注的雨循环&#125;]]...</code>; 对于需要继续在新的雨循环中关注的内容, 在旧的雨循环笔记中标注 <code>&gt;[[&#123;新的雨循环&#125;]]</code>, 在新的雨循环中包括 <code>&lt;[[&#123;旧的雨循环&#125;]]</code></p>
 <figure class="highlight markdown"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br></pre></td><td class="code"><pre><code class="hljs markdown">---雨循环(n-1) xx.md<br><span class="hljs-bullet">-</span> [x] 关于 A 的任务的准备 &gt;[[A]]<br><span class="hljs-bullet">-</span> [-] 关于 A 的任务 &lt;[[A]]&gt;[[雨循环n xx]]<br><span class="hljs-bullet">-</span> [-] 任务 B &gt;[[雨循环n xx]]<br><span class="hljs-bullet">-</span> [ ] 任务 C, 对后面不是很重要<br><br>---A.md<br><span class="hljs-section"># Process</span><br><span class="hljs-bullet">-</span> [-] 关于 A 的另一工作 &gt;[[雨循环n xx]]<br>这里可以记录也可以不记录, 因为还在进行<br><span class="hljs-section"># Source</span><br><span class="hljs-bullet">-</span> 关于 A 的任务的准备 &lt;[[雨循环(n-1) xx]]<br>这里可以记录关于 A 的任务也可以不记录, 因为还在进行<br><br>---雨循环n xx.md<br><span class="hljs-bullet">-</span> [ ] 任务 A &lt;[[A]], [[雨循环(n-1) xx]]<br>这里可以记录[[雨循环(n-1) xx]]也可以不记录, 因为是中间过程<br><span class="hljs-bullet">-</span> [ ] 任务 B &lt;[[雨循环(n-1) xx]]<br><span class="hljs-bullet">-</span> [ ] 关于 A 的另一工作 &lt;[[A]]<br></code></pre></td></tr></table></figure>
 
-<h2 id="文章结构"><a href="#文章结构" class="headerlink" title="文章结构"></a>文章结构</h2><p>文稿 YAML 头: 文稿的元数据, 如别名, 类别<br>一般包含用英文填写的 name 和 description, 这统一了统一 skill 和 工程文档, 后续通常不再设置摘要等标题, description 中可以用 wiki 链接或 Latex 公式等简单的 markdown 语法</p>
+<h2 id="文章结构"><a href="#文章结构" class="headerlink" title="文章结构"></a>文章结构</h2><p>文稿 YAML 头: 文稿的元数据, 如别名, 类别<br>一般包含用英文填写的 name 和 description, 这统一了统一 skill 和 工程文档, 后续通常不再设置摘要等标题,<br>name 采用 kebab-case<br>description 中可以用 wiki 链接或 Latex 公式等简单的 markdown 语法</p>
 <p>每篇正文一般从二级标题开始<br>可以有的标题结构 (并不强制):</p>
 <ul>
 <li>进程 或 Process 标题: 待办, 零散笔记</li>
@@ -373,7 +373,7 @@
       
         <div class="license-meta-item license-meta-date">
           <div>更新于</div>
-          <div>2026年12月23日</div>
+          <div>2026年12月27日</div>
         </div>
       
       

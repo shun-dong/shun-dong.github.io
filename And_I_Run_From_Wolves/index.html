@@ -1,0 +1,816 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-CN" data-default-color-scheme=auto>
+
+
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel="apple-touch-icon" sizes="76x76" href="/img/only.ico">
+  <link rel="icon" href="/img/only.ico">
+  
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+  <meta name="theme-color" content="#2f4154">
+  <meta name="author" content="采薇">
+  <meta name="keywords" content="">
+  
+    <meta name="description" content="A technical report of animation *And I Run from Wolves*.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="And_I_Run_From_Wolves">
+<meta property="og:url" content="http://kaelvio.com/And_I_Run_From_Wolves/index.html">
+<meta property="og:site_name" content="采薇的博客">
+<meta property="og:description" content="A technical report of animation *And I Run from Wolves*.">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-12-27T14:51:36.580Z">
+<meta property="article:modified_time" content="2026-12-27T14:51:36.580Z">
+<meta property="article:author" content="采薇">
+<meta name="twitter:card" content="summary_large_image">
+  
+  
+  
+  <title>And_I_Run_From_Wolves - 采薇的博客</title>
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
+
+
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/github-markdown-css/4.0.0/github-markdown.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/hint.css/2.7.0/hint.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.css" />
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1749284_5i9bdhy70f8.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1736178_k526ubmyhba.css">
+
+
+<link  rel="stylesheet" href="/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="/css/highlight-dark.css" />
+  
+
+
+
+
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    Fluid.ctx = Object.assign({}, Fluid.ctx)
+    var CONFIG = {"hostname":"kaelvio.com","root":"/","version":"1.9.8","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+
+    if (CONFIG.web_analytics.follow_dnt) {
+      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
+    }
+  </script>
+  <script  src="/js/utils.js" ></script>
+  <script  src="/js/color-schema.js" ></script>
+  
+
+
+  
+<meta name="generator" content="Hexo 7.3.0"></head>
+
+
+<body>
+  
+
+  <header>
+    
+
+<div class="header-inner" style="height: 70vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <strong>采薇的博客</strong>
+    </a>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
+
+    <!-- Collapsible content -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/" target="_self">
+                <i class="iconfont icon-home-fill"></i>
+                <span>主页Home</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/archives/" target="_self">
+                <i class="iconfont icon-archive-fill"></i>
+                <span>归档Archive</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/playground/" target="_self">
+                <i class="iconfont icon-exp-fill"></i>
+                <span>演示playground</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/artwork/" target="_self">
+                <i class="iconfont icon-brush"></i>
+                <span>画廊artwork</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/about/" target="_self">
+                <i class="iconfont icon-user-fill"></i>
+                <span>关于采薇Kaelvio</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/links/" target="_self">
+                <i class="iconfont icon-link-fill"></i>
+                <span>友链links</span>
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  
+
+<div id="banner" class="banner" parallax=true
+     style="background: url('/img/default.png') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle" data-typed-text="And_I_Run_From_Wolves"></span>
+          
+        </div>
+
+        
+          
+  <div class="mt-3">
+    
+    
+      <span class="post-meta">
+        <i class="iconfont icon-date-fill" aria-hidden="true"></i>
+        <time datetime="2026-12-27 22:51" pubdate>
+          2026年12月27日 晚上
+        </time>
+      </span>
+    
+  </div>
+
+  <div class="mt-1">
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-chart"></i>
+        
+          1.8k 字
+        
+      </span>
+    
+
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-clock-fill"></i>
+        
+        
+        
+          16 分钟
+        
+      </span>
+    
+
+    
+    
+  </div>
+
+
+        
+      </div>
+
+      
+    </div>
+  </div>
+</div>
+
+</div>
+
+  </header>
+
+  <main>
+    
+      
+
+<div class="container-fluid nopadding-x">
+  <div class="row nomargin-x">
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+
+    </div>
+
+    <div class="col-lg-8 nopadding-x-md">
+      <div class="container nopadding-x-md" id="board-ctn">
+        <div id="board">
+          <article class="post-content mx-auto">
+            <h1 id="seo-header">And_I_Run_From_Wolves</h1>
+            
+            
+              <div class="markdown-body">
+                
+                <p><a target="_blank" rel="noopener" href="https://media.kaelvio.com/videos/20261227-190334-And-I-Run-From-Wolves-7644.mp4">And I run from wolves</a> 是一支以采薇为主角的手书, 使用 Codex 辅助编程. 配乐取自 Of Monsters and Men 的 <em>Wolves Without Teeth</em>, 选段从 02:30.352 到 03:35.727. 角色与构思由 Kaelvio 完成, 程序由 Astra 编写.</p>
+<p>片尾, 采薇回过头, 胸针上牵出的红线划过狼影, 狼的身体像纸一样裂开, 碎片被风卷走.</p>
+<p><strong>采薇是三维模型, 狼是二维绘画.</strong> 红线的一端由三维模型决定, 线本身则画在二维平面上. 如何把这两种动画接在一起, 是制作这支手书时要解决的主要问题.</p>
+<h2 id="音乐与分镜"><a href="#音乐与分镜" class="headerlink" title="音乐与分镜"></a>音乐与分镜</h2><p>开头借采薇自己的羽翼表现悬浮, 水面漫过身体, 动作从主动振翅变成被水流带走. 进入追逐后, 狼有时出现在采薇身后, 有时和采薇背向而立, 后来又映进了瞳孔. 红线从胸前牵到指尖, 越绷越紧, 最后成了撕开狼影的那一笔.</p>
+<p>先对音乐做短时[[傅立叶级数&amp;变换]], 结合低频能量和频谱的突然变化标出可能的重拍. 编排时更关心动作的哪个瞬间该落在拍上.</p>
+<ul>
+<li><strong>38.33 秒</strong> 切入展翼镜头, 比 38.46 秒的强拍提前 3 帧. 观众先看到起势, 重音落在翅膀张开的过程中.</li>
+<li><strong>53.38 秒</strong> 切入近景, 采薇在转头途中短暂闭眼. 到 53.95 秒附近的低频重音, 眼睛已经睁开, 第一笔裂痕才划过狼影.</li>
+<li><strong>54.83 秒</strong> 切到山间远景, 音乐从这里渐弱. 采薇跑出画面后, 留约 0.8 秒空镜, 再写出致谢, 让余下的乐句陪着署名结束.</li>
+</ul>
+<h2 id="三维角色与二维绘画"><a href="#三维角色与二维绘画" class="headerlink" title="三维角色与二维绘画"></a>三维角色与二维绘画</h2><h3 id="采薇的表演"><a href="#采薇的表演" class="headerlink" title="采薇的表演"></a>采薇的表演</h3><p>采薇在 Blender 中完成建模、贴图和骨骼绑定, 本片沿用 <a href="/artwork/" title="artwork">莫比斯版采薇</a>. 在 Unity 中用 C# 编写动作曲线, 按帧计算骨骼的旋转、面部形态键的权重和摄影机的位置. 这套做法叫<a href="/%E7%A8%8B%E5%BA%8F%E5%8A%A8%E7%94%BB/" title="程序动画">程序动画</a> (procedural animation). 转头时, 视线、头部、肩膀各有自己的起止时间, 耳朵和手臂再跟着身体的转动做出反应.</p>
+<p>片尾的跑步剪影很容易暴露滑步. 身体向前移时, 支撑脚要相对身体向后走, 才能让落脚点留在地面上. 蹬地时, 支点还会从脚掌移向趾尖. 先确定脚掌的运动轨迹, 再根据大腿和小腿的实际长度反求膝盖的位置, 这就是逆向运动学 (IK). 最后检查蒙皮后脚掌的最低点, 因为真正碰到地面的是脚掌表面, 脚踝骨的位置还要高出一截.</p>
+<h3 id="狼的奔跑与撕裂"><a href="#狼的奔跑与撕裂" class="headerlink" title="狼的奔跑与撕裂"></a>狼的奔跑与撕裂</h3><p>狼的长吻、白颊、耳朵和毛发用贝塞尔曲线画成. 奔跑时, 前后腿各有一组伸展、着地、回收的关键姿势. 左右两侧错开一点时间, 肩和髋交替靠近和分离, 背部也随之收缩和舒展. 每帧根据这些位置重新画出轮廓.</p>
+<p>撕裂时取狼腾跃的一瞬作为剪影蒙版. 沿切口生成一批边缘彼此吻合的多边形, 每块只保留落在狼影里面的部分. 先让切口上下错开, 再让各块以不同的延迟、速度和转角散开. 这样能看清狼从完整的形体裂成碎片的过程.</p>
+<h3 id="红线如何跟住胸针"><a href="#红线如何跟住胸针" class="headerlink" title="红线如何跟住胸针"></a>红线如何跟住胸针</h3><p>Unity 每帧输出一张带透明通道的 RGBA 角色底片, 同时把双眼、指尖、翼尖等 30 个定位点投影到画面上. 每帧的坐标在 TSV 表中占一行, 这样就能按帧号找到和底片配套的位置数据.</p>
+<p>胸针是其中比较特殊的一个点. 披肩随骨骼变形后, 取珠子所有顶点的包围盒中心, 再将这个点投影到画面上.</p>
+<p>合成时先画山、风和狼, 再叠上角色底片, 最后从胸针所在的位置向画外牵出红线. 线的两端确定后, 让中段起伏, 改变振幅就能表现松弛和绷紧. 同一套坐标也能让红线绕住指尖, 跟随镜头一起移动.</p>
+<h2 id="手绘感与抽帧"><a href="#手绘感与抽帧" class="headerlink" title="手绘感与抽帧"></a>手绘感与抽帧</h2><p>画面分两遍处理. 第一遍在 Unity 中给模型描边, 在阴影里叠加几组方向不同的细线. 这些排线随身体转动. 第二遍在整幅画面上叠加纸纹、断墨和轻微的套色偏移, 并压低采薇的饱和度. 轮廓的抖动跟着角色换姿势, 纸张的纤维则留在原处.</p>
+<p>成片保持 24 fps, 采薇可以每帧换一个姿势 (一拍一), 也可以让同一姿势占两帧或三帧 (一拍二或一拍三). 排帧程序根据手脚、头部和翼尖在画面中的位移估计动作幅度. 眼神细微变化时保留中间帧, 甩翼、失足、翻滚时拉大相邻姿势的差距, 同时保住落脚、眨眼和动作转折的关键姿势.</p>
+<p>回头的镜头有 <strong>35 帧, 采薇用了 28 个姿势</strong>. 从镜头第一帧数起, 第 15 帧和第 16 帧共用第 10 个姿势. 逐帧看这两帧, 采薇的姿势没换, 狼身上的裂口却在继续张开. 镜头移动、红线和碎片都可以按自己的节奏更新.</p>
+<p>参考 <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=BBoVomEOKbc">Why is “Choppy” Animation Better?</a></p>
+<h2 id="工具栈"><a href="#工具栈" class="headerlink" title="工具栈"></a>工具栈</h2><pre><code class=" mermaid">flowchart TD
+    U[&quot;Unity / 三维表演&quot;] --&gt; A[&quot;透明角色底片&quot;]
+    U --&gt; P[&quot;屏幕上的 30 个定位点&quot;]
+    P --&gt; D[&quot;排帧表与镜头位移&quot;]
+    D --&gt; R[&quot;选择姿势, 平移底片&quot;]
+    A --&gt; R
+    P --&gt; C[&quot;Cairo / 狼, 山景与红线&quot;]
+    D --&gt; C
+    R --&gt; G[&quot;GLSL / 分层合成与纸纹&quot;]
+    C --&gt; G
+    G --&gt; F[&quot;FFmpeg / 成片&quot;]
+    M[&quot;原曲选段&quot;] --&gt; F
+</code></pre>
+
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>工具</th>
+<th>在本片中的用途</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>角色制作</td>
+<td>Blender</td>
+<td>建模、UV、贴图、骨骼权重与表情形态键</td>
+</tr>
+<tr>
+<td>三维动画</td>
+<td>Unity 2022.3.22f1, C#, ShaderLab &#x2F; HLSL</td>
+<td>控制表演和运镜, 输出三渲二画面和定位点</td>
+</tr>
+<tr>
+<td>分镜与排帧</td>
+<td>Python 3.13, NumPy, SciPy</td>
+<td>分析音乐, 编排镜头, 计算轨迹和姿势的保留时长</td>
+</tr>
+<tr>
+<td>二维绘画</td>
+<td>Pycairo, fontTools</td>
+<td>绘制狼、风景、笔触和手写致谢, 读取署名字形轮廓</td>
+</tr>
+<tr>
+<td>画面合成</td>
+<td>OpenCV, ModernGL, GLSL</td>
+<td>定位虹膜, 通过 GPU 合成前后景, 处理排线与纸纹</td>
+</tr>
+<tr>
+<td>剪辑与输出</td>
+<td>FFmpeg, PyAV</td>
+<td>拼接镜头、编码音视频, 检查帧序和音画同步</td>
+</tr>
+</tbody></table>
+<p>最终成片为 1920 × 1080, 共 1,569 帧, 时长 65.375 秒. 分层制作也方便局部返工. 最后一次修改跑姿时, 只需重算山间远景的角色动作, 之前的追逐、狼影撕裂和后面的署名都能沿用.</p>
+<h2 id="Source"><a href="#Source" class="headerlink" title="Source"></a>Source</h2><p>以下路径相对于 <code>blender</code> 工程根目录.</p>
+<ul>
+<li><code>Kaelvio-VRChat/Assets/KaelvioMoebius/Ink.shader</code> 保留了莫比斯风格的轮廓、排线和笔触处理.</li>
+<li><code>Kaelvio-VRChat/Assets/Editor/KaelvioWolves/Undertow/UndertowFilm.cs</code> 演示如何同步导出透明底片和屏幕坐标.</li>
+<li><code>output/kaelvio-undertow/timing.py</code> 根据动作幅度排帧. 换镜头时需要重新指定分镜边界和要保留的关键姿势.</li>
+<li><code>output/kaelvio-undertow/ink.py</code> 和同目录的 <code>press.glsl</code> 分别提供二维笔触和整幅画面的纸墨效果.</li>
+</ul>
+
+                
+              </div>
+            
+            <hr/>
+            <div>
+              <div class="post-metas my-3">
+  
+  
+</div>
+
+
+              
+  
+
+  <div class="license-box my-3">
+    <div class="license-title">
+      <div>And_I_Run_From_Wolves</div>
+      <div>http://kaelvio.com/And_I_Run_From_Wolves/</div>
+    </div>
+    <div class="license-meta">
+      
+        <div class="license-meta-item">
+          <div>作者</div>
+          <div>采薇</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>发布于</div>
+          <div>2026年12月27日</div>
+        </div>
+      
+      
+      
+        <div class="license-meta-item">
+          <div>许可协议</div>
+          <div>
+            
+              
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="BY - 署名">
+                    <i class="iconfont icon-cc-by"></i>
+                  </span>
+                </a>
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="NC - 非商业性使用">
+                    <i class="iconfont icon-cc-nc"></i>
+                  </span>
+                </a>
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="SA - 相同方式共享">
+                    <i class="iconfont icon-cc-sa"></i>
+                  </span>
+                </a>
+              
+            
+          </div>
+        </div>
+      
+    </div>
+    <div class="license-icon iconfont"></div>
+  </div>
+
+
+
+              
+                <div class="post-prevnext my-3">
+                  <article class="post-prev col-6">
+                    
+                    
+                      <a href="/%E7%A8%8B%E5%BA%8F%E5%8A%A8%E7%94%BB/" title="程序动画">
+                        <i class="iconfont icon-arrowleft"></i>
+                        <span class="hidden-mobile">程序动画</span>
+                        <span class="visible-mobile">上一篇</span>
+                      </a>
+                    
+                  </article>
+                  <article class="post-next col-6">
+                    
+                    
+                      <a href="/Arithmetic_Tensor_Geometry/" title="Arithmetic_Tensor_Geometry">
+                        <span class="hidden-mobile">Arithmetic_Tensor_Geometry</span>
+                        <span class="visible-mobile">下一篇</span>
+                        <i class="iconfont icon-arrowright"></i>
+                      </a>
+                    
+                  </article>
+                </div>
+              
+            </div>
+
+            
+  
+  
+    <article id="comments" lazyload>
+      
+  <div id="gitalk-container"></div>
+  <script type="text/javascript">
+    Fluid.utils.loadComments('#gitalk-container', function() {
+      Fluid.utils.createCssLink('/css/gitalk.css')
+      Fluid.utils.createScript('https://lib.baomitu.com/gitalk/1.8.0/gitalk.min.js', function() {
+        var options = Object.assign(
+          {"clientID":"Ov23li7OaD73tEtrAJvi","clientSecret":"b8a7c9f9755ceb7cc4c3dacc74317693425e1ca8","repo":"blog_comments","owner":"shun-dong","admin":["Kaelvio"],"language":"zh-CN","labels":["Gitalk"],"perPage":10,"pagerDirection":"last","distractionFreeMode":false,"createIssueManually":false,"proxy":"https://cors-anywhere.azm.workers.dev/https://github.com/login/oauth/access_token"},
+          {
+            id: '274794cc7420108aed7832e6cb1ebef6'
+          }
+        )
+        var gitalk = new Gitalk(options);
+        gitalk.render('gitalk-container');
+      });
+    });
+  </script>
+  <noscript>Please enable JavaScript to view the comments</noscript>
+
+
+    </article>
+  
+
+
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+  <aside class="sidebar" style="margin-left: -1rem">
+    <div id="toc">
+  <p class="toc-header">
+    <i class="iconfont icon-list"></i>
+    <span>目录</span>
+  </p>
+  <div class="toc-body" id="toc-body"></div>
+</div>
+
+
+
+  </aside>
+
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+  
+  
+
+
+
+
+
+
+
+
+
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+       <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a> <i class="iconfont icon-love"></i> <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a> 
+    </div>
+  
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/js/events.js" ></script>
+<script  src="/js/plugins.js" ></script>
+
+
+  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
+  <script>
+    (function (window, document) {
+      var typing = Fluid.plugins.typing;
+      var subtitle = document.getElementById('subtitle');
+      if (!subtitle || !typing) {
+        return;
+      }
+      var text = subtitle.getAttribute('data-typed-text');
+      
+        typing(text);
+      
+    })(window, document);
+  </script>
+
+
+
+
+  
+    <script  src="/js/img-lazyload.js" ></script>
+  
+
+
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/tocbot/4.20.1/tocbot.min.js', function() {
+    var toc = jQuery('#toc');
+    if (toc.length === 0 || !window.tocbot) { return; }
+    var boardCtn = jQuery('#board-ctn');
+    var boardTop = boardCtn.offset().top;
+
+    window.tocbot.init(Object.assign({
+      tocSelector     : '#toc-body',
+      contentSelector : '.markdown-body',
+      linkClass       : 'tocbot-link',
+      activeLinkClass : 'tocbot-active-link',
+      listClass       : 'tocbot-list',
+      isCollapsedClass: 'tocbot-is-collapsed',
+      collapsibleClass: 'tocbot-is-collapsible',
+      scrollSmooth    : true,
+      includeTitleTags: true,
+      headingsOffset  : -boardTop,
+    }, CONFIG.toc));
+    if (toc.find('.toc-list-item').length > 0) {
+      toc.css('visibility', 'visible');
+    }
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('tocbot' in window) {
+        tocbot.refresh();
+        var toc = jQuery('#toc');
+        if (toc.length === 0 || !tocbot) {
+          return;
+        }
+        if (toc.find('.toc-list-item').length > 0) {
+          toc.css('visibility', 'visible');
+        }
+      }
+    });
+  });
+</script>
+
+
+  <script src=https://lib.baomitu.com/clipboard.js/2.0.11/clipboard.min.js></script>
+
+  <script>Fluid.plugins.codeWidget();</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/anchor-js/5.0.0/anchor.min.js', function() {
+    window.anchors.options = {
+      placement: CONFIG.anchorjs.placement,
+      visible  : CONFIG.anchorjs.visible
+    };
+    if (CONFIG.anchorjs.icon) {
+      window.anchors.options.icon = CONFIG.anchorjs.icon;
+    }
+    var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+    var res = [];
+    for (var item of el) {
+      res.push('.markdown-body > ' + item.trim());
+    }
+    if (CONFIG.anchorjs.placement === 'left') {
+      window.anchors.options.class = 'anchorjs-link-left';
+    }
+    window.anchors.add(res.join(', '));
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('anchors' in window) {
+        anchors.removeAll();
+        var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+        var res = [];
+        for (var item of el) {
+          res.push('.markdown-body > ' + item.trim());
+        }
+        if (CONFIG.anchorjs.placement === 'left') {
+          anchors.options.class = 'anchorjs-link-left';
+        }
+        anchors.add(res.join(', '));
+      }
+    });
+  });
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.js', function() {
+    Fluid.plugins.fancyBox();
+  });
+</script>
+
+
+  <script>Fluid.plugins.imageCaption();</script>
+
+  
+      <script>
+        if (!window.MathJax) {
+          window.MathJax = {
+            tex    : {
+              inlineMath: { '[+]': [['$', '$']] }
+            },
+            loader : {
+              load: ['ui/lazy']
+            },
+            options: {
+              renderActions: {
+                insertedScript: [200, () => {
+                  document.querySelectorAll('mjx-container').forEach(node => {
+                    let target = node.parentNode;
+                    if (target.nodeName.toLowerCase() === 'li') {
+                      target.parentNode.classList.add('has-jax');
+                    }
+                  });
+                }, '', false]
+              }
+            }
+          };
+        } else {
+          MathJax.startup.document.state(0);
+          MathJax.texReset();
+          MathJax.typeset();
+          MathJax.typesetPromise();
+        }
+
+        Fluid.events.registerRefreshCallback(function() {
+          if ('MathJax' in window && MathJax.startup.document && typeof MathJax.startup.document.state === 'function') {
+            MathJax.startup.document.state(0);
+            MathJax.texReset();
+            MathJax.typeset();
+            MathJax.typesetPromise();
+          }
+        });
+      </script>
+    
+
+  <script id="mathjax-mathtools">
+(function () {
+  var math = window.MathJax;
+  if (!math || (math.startup && math.startup.document)) return;
+  math.loader = math.loader || {};
+  math.loader.load = Array.from(new Set((math.loader.load || []).concat('[tex]/mathtools')));
+  math.tex = math.tex || {};
+  var packages = math.tex.packages;
+  if (Array.isArray(packages)) {
+    math.tex.packages = Array.from(new Set(packages.concat('mathtools')));
+  } else {
+    packages = math.tex.packages = packages || {};
+    packages['[+]'] = Array.from(new Set((packages['[+]'] || []).concat('mathtools')));
+  }
+})();
+</script>
+<script  src="https://lib.baomitu.com/mathjax/3.2.2/es5/tex-mml-chtml.js" ></script>
+
+  <script  src="/js/local-search.js" ></script>
+
+
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/js/boot.js" ></script>
+
+
+  
+
+  <noscript>
+    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
+  </noscript>
+</body>
+</html>
